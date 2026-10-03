@@ -1,0 +1,97 @@
+import { services } from "@/lib/services";
+import { areas } from "@/lib/areas";
+import { site } from "@/lib/site";
+
+export const BUSINESS_ID = `${site.url}/#business`;
+
+// Renders any schema.org object as a JSON-LD script tag. `<` is escaped so a
+// string in the data can never close the script element.
+export default function JsonLd({ data }: { data: object }) {
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
+    />
+  );
+}
+
+const telephone = site.phoneHref.replace("tel:", "");
+
+// Site-wide business + website entities, rendered once in the root layout.
+// Page-level schemas (Service, FAQPage, BreadcrumbList) reference BUSINESS_ID.
+export function BusinessJsonLd() {
+  return (
+    <JsonLd
+      data={{
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "HVACBusiness",
+            "@id": BUSINESS_ID,
+            name: site.name,
+            alternateName: site.shortName,
+            sameAs: [site.parentSite],
+            description: site.description,
+            url: site.url,
+            logo: `${site.url}/assets/img/logo.png`,
+            image: `${site.url}/opengraph-image.jpg`,
+            telephone,
+            email: site.email,
+            address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: site.country },
+            areaServed: [
+              { "@type": "City", name: site.city },
+              ...areas.map((a) => ({ "@type": "Place", name: `${a.name}, ${site.city}` })),
+            ],
+            contactPoint: {
+              "@type": "ContactPoint",
+              telephone,
+              contactType: "customer service",
+              areaServed: site.country,
+              availableLanguage: ["English"],
+            },
+            hasOfferCatalog: {
+              "@type": "OfferCatalog",
+              name: "AC Services in Dubai",
+              itemListElement: services.map((s) => ({
+                "@type": "Offer",
+                itemOffered: { "@type": "Service", name: s.h1, url: `${site.url}/services/${s.slug}` },
+              })),
+            },
+          },
+          {
+            "@type": "WebSite",
+            "@id": `${site.url}/#website`,
+            url: site.url,
+            name: site.name,
+            publisher: { "@id": BUSINESS_ID },
+            inLanguage: "en-AE",
+          },
+        ],
+      }}
+    />
+  );
+}
+
+export function faqSchema(faqs: { q: string; a: string }[], url: string) {
+  return {
+    "@type": "FAQPage",
+    "@id": `${url}#faq`,
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
+
+export function breadcrumbSchema(items: { name: string; href: string }[]) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: `${site.url}${item.href === "/" ? "" : item.href}`,
+    })),
+  };
+}

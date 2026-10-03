@@ -1,0 +1,763 @@
+// Content for /services/[slug]. Each page targets one keyword cluster so pages
+// don't compete with each other in search results.
+
+export type Faq = { q: string; a: string };
+
+export type Service = {
+  slug: string;
+  name: string; // short label for menus, cards and form select
+  h1: string;
+  metaTitle: string; // <= 60 characters
+  metaDescription: string; // <= 160 characters
+  keywords: string[];
+  icon: string; // /assets/img/icon/*
+  image: { src: string; alt: string; width: number; height: number };
+  cardText: string;
+  intro: string[];
+  includesTitle: string;
+  includes: string[];
+  sections: { heading: string; body: string[] }[];
+  faqs: Faq[];
+  related: string[];
+};
+
+const img = {
+  about: { src: "/assets/img/normal/about_2_1.jpg", width: 737, height: 543 },
+  hero1: { src: "/assets/img/hero/hero_bg_2_1.jpg", width: 1600, height: 708 },
+  hero2: { src: "/assets/img/hero/hero_bg_2_2.jpg", width: 1600, height: 708 },
+  hero3: { src: "/assets/img/hero/hero_bg_2_3.jpg", width: 1600, height: 708 },
+};
+
+export const services: Service[] = [
+  {
+    slug: "ac-repair-dubai",
+    name: "AC Repair",
+    h1: "AC Repair in Dubai",
+    metaTitle: "AC Repair Dubai | Fast & Affordable AC Repair Service",
+    metaDescription:
+      "Expert AC repair in Dubai for homes and offices. Trained technicians fix cooling, noise, leaks and electrical faults fast. Call +971 52 440 9422.",
+    keywords: [
+      "ac repair dubai",
+      "ac repair service dubai",
+      "best ac repair dubai",
+      "ac repair company in dubai",
+      "home ac repair dubai",
+      "air conditioner repair",
+      "ac repair near me",
+    ],
+    icon: "service_box_4.svg",
+    image: { ...img.hero1, alt: "AC technician repairing a split air conditioner in a Dubai home" },
+    cardText: "Fast diagnosis and repair for breakdowns, weak cooling, noises and electrical faults.",
+    intro: [
+      "When your air conditioner stops cooling in the Dubai heat, you need a fix the same day, not next week. Our AC repair service sends trained technicians to homes, villas, apartments and offices across Dubai to diagnose the fault and repair it on the spot wherever possible.",
+      "We repair every common AC type, including split, window, ducted, cassette and central systems, from all major brands. Whether it's a house AC repair or a commercial unit, you get an upfront explanation of the problem before any work starts.",
+    ],
+    includesTitle: "AC problems we fix",
+    includes: [
+      "AC not cooling or blowing warm air",
+      "AC not turning on or tripping the breaker",
+      "Water leaking from the indoor unit",
+      "Loud, rattling or buzzing noises",
+      "Bad smells from the vents",
+      "Faulty thermostats and remote controls",
+      "Compressor, capacitor and fan motor faults",
+      "Frozen coils and refrigerant (gas) leaks",
+    ],
+    sections: [
+      {
+        heading: "How our AC repair service works",
+        body: [
+          "Call or WhatsApp us, or send the form below. We confirm a time that suits you and a technician arrives with the tools and common spare parts needed for most repairs. After inspecting the system, they explain what's wrong and what it will take to fix it.",
+          "Once you approve the work, we repair the unit and test it until it's cooling properly again. If a part needs to be ordered, we tell you how long it will take and keep you updated. For urgent breakdowns, our emergency AC repair team prioritises your call.",
+        ],
+      },
+      {
+        heading: "Why choose us as your AC repair company in Dubai",
+        body: [
+          "With over 12 years of experience, our air conditioning technicians have seen almost every fault Dubai's climate can cause. We focus on fixing the root cause, not just the symptom, so the same problem doesn't come back a week later.",
+          "We give transparent pricing, arrive when we say we will, and treat your home with care. To stop the same fault coming back, we also recommend routine maintenance every few months. It's why so many customers call us first when they search for the best AC repair in Dubai.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does AC repair cost in Dubai?",
+        a: "The cost depends on the fault, the type of AC and whether any parts are needed. Our technician inspects the unit first and gives you a clear price before starting any work, so there are no surprises. Contact us for a free quote.",
+      },
+      {
+        q: "Can you repair my AC on the same day?",
+        a: "In most cases, yes. Our technicians carry common spare parts, so many repairs are finished during the first visit. If a specific part must be ordered, we'll let you know the timeline.",
+      },
+      {
+        q: "Which AC brands do you repair?",
+        a: "We repair all major brands and AC types, including split, window, ducted, cassette and central air conditioning systems.",
+      },
+    ],
+    related: ["ac-maintenance-dubai", "ac-gas-refill-dubai", "ac-water-leak-repair-dubai"],
+  },
+  {
+    slug: "ac-maintenance-dubai",
+    name: "AC Service & Maintenance",
+    h1: "AC Service & Maintenance in Dubai",
+    metaTitle: "AC Service & Maintenance Dubai | Affordable AC Servicing",
+    metaDescription:
+      "Affordable AC service and maintenance in Dubai. Filter and coil cleaning, gas checks and full system tune-ups for homes and offices. Book a technician.",
+    keywords: [
+      "ac maintenance dubai",
+      "ac service dubai",
+      "air conditioner maintenance in dubai",
+      "home ac maintenance dubai",
+      "ac maintenance services dubai",
+      "cheap ac service in dubai",
+      "ac service near me",
+    ],
+    icon: "service_box_2.svg",
+    image: { ...img.hero2, alt: "Technician servicing an air conditioner filter during AC maintenance" },
+    cardText: "Regular AC servicing that keeps cooling strong, bills low and breakdowns away.",
+    intro: [
+      "Dubai's long summers and fine desert dust put air conditioners under heavy strain. Regular AC service and maintenance keeps your system cooling efficiently, lowers electricity bills and catches small problems before they turn into expensive breakdowns.",
+      "Our AC maintenance services cover homes, villas, apartments and commercial spaces across Dubai. Every service is carried out by trained technicians using a thorough checklist, at prices designed to be affordable.",
+    ],
+    includesTitle: "What's included in our AC service",
+    includes: [
+      "Cleaning or replacing air filters",
+      "Cleaning the indoor evaporator coil and blower",
+      "Washing the outdoor condenser coil",
+      "Flushing and clearing the drain line",
+      "Checking refrigerant (gas) pressure",
+      "Inspecting electrical connections and capacitors",
+      "Testing the thermostat and cooling performance",
+      "A report of anything that needs attention",
+    ],
+    sections: [
+      {
+        heading: "Why regular air conditioner maintenance matters in Dubai",
+        body: [
+          "Dust builds up on filters and coils much faster here than in milder climates. A clogged system works harder, cools less and uses more electricity, and the extra strain shortens the life of the compressor.",
+          "A routine service restores airflow and efficiency, improves indoor air quality and helps your unit last for years longer. For most homes in Dubai, we recommend servicing every 3 to 4 months.",
+        ],
+      },
+      {
+        heading: "Affordable AC servicing without cutting corners",
+        body: [
+          "Cheap AC service shouldn't mean a rushed job. We keep our prices competitive while following the same complete checklist on every visit. For regular servicing at a fixed yearly cost, ask about our annual maintenance contracts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How often should I service my AC in Dubai?",
+        a: "We recommend servicing your AC every 3 to 4 months because of the heat, dust and long cooling season. Units that run all day, or homes with pets, may benefit from more frequent filter cleaning.",
+      },
+      {
+        q: "How much does AC service cost in Dubai?",
+        a: "The cost of AC servicing depends on the number of units, the type of system and the level of cleaning required. Contact us with your details and we'll give you a free, no-obligation quote.",
+      },
+      {
+        q: "How long does an AC service take?",
+        a: "A standard service for a split unit usually takes around 45 to 60 minutes. Ducted and central systems, or a deep clean, can take longer.",
+      },
+    ],
+    related: ["ac-cleaning-dubai", "ac-annual-maintenance-contract-dubai", "ac-gas-refill-dubai"],
+  },
+  {
+    slug: "ac-installation-dubai",
+    name: "AC Installation",
+    h1: "AC Installation in Dubai",
+    metaTitle: "AC Installation Dubai | Split AC & Unit Installation",
+    metaDescription:
+      "Professional AC installation in Dubai: split AC install, outdoor unit fitting, ducted and window units. Neat, efficient work by trained technicians.",
+    keywords: [
+      "ac installation service",
+      "air conditioning installation",
+      "split ac installation dubai",
+      "split ac install",
+      "ac unit installation",
+      "split ac outdoor unit fitting",
+      "تركيب مكيف الهواء",
+    ],
+    icon: "service_box_1.svg",
+    image: { ...img.about, alt: "AC technician installing an outdoor air conditioning unit in Dubai" },
+    cardText: "Neat, professional installation of split, window and ducted AC systems.",
+    intro: [
+      "A correctly installed air conditioner cools better, uses less power and lasts longer. Our AC installation service covers everything from a single split AC install in a bedroom to complete systems for villas and offices across Dubai.",
+      "We handle AC unit installation from start to finish: choosing the right position, mounting the indoor and outdoor units, running copper pipes and drain lines, and testing the system before we leave. (تركيب مكيف الهواء في دبي)",
+    ],
+    includesTitle: "Our AC installation services",
+    includes: [
+      "Split AC installation (wall-mounted units)",
+      "Split AC outdoor unit fitting and brackets",
+      "Ducted and concealed AC installation",
+      "Window and portable AC setup",
+      "AC relocation and reinstallation",
+      "Copper piping, insulation and drain lines",
+      "Gas charging and leak testing",
+      "Removal and disposal of old units",
+    ],
+    sections: [
+      {
+        heading: "Choosing the right AC for your space",
+        body: [
+          "An oversized unit cycles on and off and fails to remove humidity, while an undersized one runs constantly and still can't keep up. Our technicians look at the room size, sun exposure and usage to recommend the right capacity and type of system.",
+        ],
+      },
+      {
+        heading: "Split AC installation done properly",
+        body: [
+          "Most cooling problems in new units come from poor installation: badly sloped drain lines, unsealed pipe joints or an outdoor unit placed where it can't release heat. We follow manufacturer guidelines, vacuum the lines before charging and pressure-test for leaks, so your new AC performs as it should from day one. Regular servicing every few months keeps it that way.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does a split AC installation take?",
+        a: "A standard split AC install usually takes 2 to 4 hours, depending on the pipe length, wall type and where the outdoor unit is fitted.",
+      },
+      {
+        q: "Can you install an AC I bought myself?",
+        a: "Yes. We install units purchased from any store or brand and make sure they're set up and tested correctly.",
+      },
+      {
+        q: "Do you remove old AC units?",
+        a: "Yes, we can remove your old air conditioner, install the new one in the same place or a better position, and take the old unit away.",
+      },
+    ],
+    related: ["split-ac-services-dubai", "ac-maintenance-dubai", "hvac-services-dubai"],
+  },
+  {
+    slug: "ac-cleaning-dubai",
+    name: "AC Cleaning",
+    h1: "AC Cleaning Services in Dubai",
+    metaTitle: "AC Cleaning Dubai | Coil, Filter & Deep AC Cleaning",
+    metaDescription:
+      "Professional AC cleaning in Dubai: coil cleaning, filter replacement and deep cleaning for cleaner air and lower bills. Book AC cleaning at home today.",
+    keywords: [
+      "ac cleaning dubai",
+      "ac cleaning services dubai",
+      "ac coil cleaning dubai",
+      "ac filter replacement service dubai",
+      "ac filter cleaning at home",
+      "hvac cleaning service",
+      "ac cleaning service near me dubai",
+    ],
+    icon: "service_box_3.svg",
+    image: { ...img.hero3, alt: "Technician deep cleaning an AC unit's coils and filters" },
+    cardText: "Deep cleaning of coils, filters and vents for fresher air and lower energy bills.",
+    intro: [
+      "Dust, sand and humidity mean air conditioners in Dubai get dirty fast. A professional AC cleaning removes the dirt, mould and bacteria that build up inside your unit, so you breathe cleaner air and your system cools more efficiently.",
+      "Our AC cleaning services are carried out at your home or office with minimal mess. We protect your furniture and floors, clean every part of the system and leave it running fresh.",
+    ],
+    includesTitle: "Our AC cleaning services",
+    includes: [
+      "AC coil cleaning (indoor evaporator and outdoor condenser)",
+      "AC filter cleaning at home and filter replacement",
+      "Blower wheel and fan cleaning",
+      "Drain pan and drain line cleaning",
+      "Vent, grille and diffuser cleaning",
+      "Anti-bacterial treatment to reduce odours",
+      "Ducted and HVAC cleaning service for larger systems",
+    ],
+    sections: [
+      {
+        heading: "Why AC coil cleaning makes a difference",
+        body: [
+          "Dirty coils can't absorb or release heat properly, so your AC runs longer to reach the same temperature and uses more electricity. Cleaning the coils restores that heat transfer, often making a noticeable difference to both cooling and your DEWA bill.",
+        ],
+      },
+      {
+        heading: "Signs your AC needs cleaning",
+        body: [
+          "Musty smells, weak airflow, visible dust around the vents, water leaks indoors or allergy symptoms that get worse at home are all signs the system needs attention. If it's been more than three or four months since the last clean, it's time to book.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How often should I get my AC cleaned in Dubai?",
+        a: "Filters should be cleaned every few weeks during heavy use, and a full professional AC cleaning is recommended every 3 to 4 months. An annual maintenance contract makes it easy to keep on schedule.",
+      },
+      {
+        q: "Do you replace AC filters?",
+        a: "Yes. We clean reusable filters and replace damaged or disposable filters as part of our AC filter replacement service.",
+      },
+      {
+        q: "Will AC cleaning make a mess in my home?",
+        a: "No. Our technicians cover the area around the unit and use proper cleaning equipment to collect water and dirt, leaving your home clean.",
+      },
+    ],
+    related: ["ac-maintenance-dubai", "ac-water-leak-repair-dubai", "ac-annual-maintenance-contract-dubai"],
+  },
+  {
+    slug: "ac-gas-refill-dubai",
+    name: "AC Gas Filling",
+    h1: "AC Gas Filling & Refill in Dubai",
+    metaTitle: "AC Gas Filling Dubai | AC Gas Refill & Leak Repair",
+    metaDescription:
+      "AC gas filling and refill in Dubai with leak detection. Restore cold air in split and central units. Trained technicians, honest advice. Call today.",
+    keywords: [
+      "ac gas filling",
+      "ac gas filling near me",
+      "home ac gas refill",
+      "a c gas refill",
+      "ac gas refill dubai",
+    ],
+    icon: "service_box_2.svg",
+    image: { ...img.about, alt: "Technician checking AC refrigerant gas pressure with gauges" },
+    cardText: "Leak detection and correct refrigerant gas refill to bring back cold air.",
+    intro: [
+      "If your AC runs but the air isn't cold, low refrigerant gas is one of the most common causes. Our AC gas filling service checks your system's pressure, finds out why the gas is low and refills it to the manufacturer's specification.",
+      "We provide home AC gas refill for split, window and ducted units, and gas charging for commercial systems across Dubai.",
+    ],
+    includesTitle: "Our AC gas refill service includes",
+    includes: [
+      "Refrigerant pressure check",
+      "Leak detection on pipes, joints and coils",
+      "Repair of leaking joints and flare nuts",
+      "Vacuuming the system before recharging",
+      "Gas filling with the correct refrigerant type",
+      "Cooling performance test after refill",
+    ],
+    sections: [
+      {
+        heading: "Why we check for leaks before filling gas",
+        body: [
+          "An air conditioner is a sealed system, so it shouldn't lose gas in normal use. If the level is low, there's almost always a leak. Simply topping up without fixing the leak means paying for another refill soon. We locate and repair the leak first, so the refill lasts.",
+        ],
+      },
+      {
+        heading: "Signs your AC needs a gas refill",
+        body: [
+          "Warm or only slightly cool air, ice forming on the indoor coil or copper pipes, a hissing sound, or an AC that runs constantly without reaching the set temperature can all point to low refrigerant. Dirty filters and coils can cause similar symptoms, so we check those too and recommend coil cleaning if needed.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I know if my AC needs gas?",
+        a: "Common signs are weak or warm airflow, ice on the pipes or coil, and the unit running for long periods without cooling the room. A technician can confirm by checking the system pressure.",
+      },
+      {
+        q: "How often does an AC need a gas refill?",
+        a: "A healthy AC shouldn't need regular gas refills. If yours needs gas often, it has a leak that our AC repair team should fix.",
+      },
+      {
+        q: "Do you refill all refrigerant types?",
+        a: "We work with the common refrigerants used in residential and commercial AC systems, and always use the type specified for your unit.",
+      },
+    ],
+    related: ["ac-repair-dubai", "ac-maintenance-dubai", "split-ac-services-dubai"],
+  },
+  {
+    slug: "split-ac-services-dubai",
+    name: "Split AC Services",
+    h1: "Split AC Repair, Service & Maintenance in Dubai",
+    metaTitle: "Split AC Repair & Service Dubai | Split AC Maintenance",
+    metaDescription:
+      "Split AC repair, service and maintenance in Dubai. Cleaning, gas refill, outdoor unit fitting and fault repair for all split AC brands. Book now.",
+    keywords: [
+      "split ac repair dubai",
+      "split ac service dubai",
+      "split ac maintenance dubai",
+      "split ac installation dubai",
+      "split ac outdoor unit fitting",
+    ],
+    icon: "feature_card_3.svg",
+    image: { ...img.hero1, alt: "Split AC indoor unit being serviced by a technician" },
+    cardText: "Repair, servicing and maintenance for wall-mounted split AC units of every brand.",
+    intro: [
+      "Split air conditioners are the most common type in Dubai apartments and villas. Our split AC services cover everything they need: routine servicing, deep cleaning, gas refills, repairs and outdoor unit fitting.",
+      "Whether one bedroom unit has stopped cooling or you need every split AC in the house serviced before summer, our technicians get it done quickly and neatly.",
+    ],
+    includesTitle: "Split AC services we offer",
+    includes: [
+      "Split AC repair for cooling, noise and leak problems",
+      "Split AC service and filter cleaning",
+      "Split AC maintenance and coil deep cleaning",
+      "Indoor unit drain and pump repair",
+      "Outdoor unit fitting, brackets and relocation",
+      "Gas leak detection and refill",
+      "PCB, sensor and remote control faults",
+    ],
+    sections: [
+      {
+        heading: "Common split AC problems in Dubai",
+        body: [
+          "The issues we see most often are water dripping from the indoor unit due to a blocked drain, weak cooling from dirty coils or low gas, and outdoor units that overheat in direct sun. Most of these are quick to fix when caught early.",
+        ],
+      },
+      {
+        heading: "Split AC maintenance keeps every room comfortable",
+        body: [
+          "Because each split unit serves its own room, one neglected unit can leave part of your home uncomfortable. Servicing all units together every few months keeps cooling even and helps prevent mid-summer breakdowns.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my split AC leaking water inside?",
+        a: "Usually the drain line or drain pan is blocked with dust and algae, or the unit isn't level. Cleaning the drain and checking the installation normally solves it.",
+      },
+      {
+        q: "Can you move my split AC outdoor unit?",
+        a: "Yes. We relocate and refit outdoor units, including new brackets, piping and a gas check after the move.",
+      },
+      {
+        q: "How often should a split AC be serviced?",
+        a: "Every 3 to 4 months in Dubai, with filters cleaned more often during peak summer.",
+      },
+    ],
+    related: ["ac-installation-dubai", "ac-repair-dubai", "ac-cleaning-dubai"],
+  },
+  {
+    slug: "central-ac-chiller-services-dubai",
+    name: "Central AC & Chiller",
+    h1: "Central AC Maintenance & Chiller Service in Dubai",
+    metaTitle: "Central AC Maintenance & Chiller Service Dubai",
+    metaDescription:
+      "Central AC maintenance and chiller service in Dubai for villas, buildings and commercial sites. Ducted systems, AHUs, FCUs and chillers serviced.",
+    keywords: [
+      "central ac maintenance",
+      "chiller service dubai",
+      "air central air conditioning",
+      "central ac repair dubai",
+      "ducted ac maintenance dubai",
+    ],
+    icon: "feature_card_1.svg",
+    image: { ...img.hero2, alt: "Technician maintaining a central air conditioning system" },
+    cardText: "Maintenance and repair for ducted central AC, AHUs, fan coil units and chillers.",
+    intro: [
+      "Central air conditioning keeps whole villas, offices and buildings cool from a single system, so a fault affects everyone. Our central AC maintenance service keeps ducted systems, air handling units (AHUs) and fan coil units (FCUs) running reliably.",
+      "We also provide chiller service in Dubai for commercial and residential buildings, helping property managers avoid costly downtime during the hottest months.",
+    ],
+    includesTitle: "Central AC & chiller services",
+    includes: [
+      "Ducted and concealed AC maintenance",
+      "Air handling unit (AHU) servicing",
+      "Fan coil unit (FCU) cleaning and repair",
+      "Chiller inspection and preventive maintenance",
+      "Thermostat and controls troubleshooting",
+      "Duct inspection and diffuser cleaning",
+      "Drain, pump and valve repairs",
+    ],
+    sections: [
+      {
+        heading: "Preventive central AC maintenance",
+        body: [
+          "Large systems are expensive to repair and disruptive when they fail. Scheduled preventive maintenance, including coil cleaning, belt and motor checks, filter changes and performance testing, catches wear early and keeps energy use under control.",
+        ],
+      },
+      {
+        heading: "Chiller service for buildings",
+        body: [
+          "For buildings that rely on chilled-water systems, we inspect and service the equipment, check operating pressures and temperatures, and maintain the connected FCUs and AHUs, so cooling stays consistent across every floor.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you service central AC in villas?",
+        a: "Yes. Many villas in Dubai use ducted central systems. We service the indoor units, ducts, diffusers and outdoor units together.",
+      },
+      {
+        q: "Can you maintain fan coil units in apartments with district cooling?",
+        a: "Yes. We clean and repair FCUs, thermostats, valves and drain lines in apartments and offices connected to chilled-water systems.",
+      },
+      {
+        q: "Do you offer maintenance contracts for buildings?",
+        a: "Yes. We offer annual maintenance contracts with scheduled visits for villas, buildings and commercial properties.",
+      },
+    ],
+    related: ["hvac-services-dubai", "ac-annual-maintenance-contract-dubai", "ac-maintenance-dubai"],
+  },
+  {
+    slug: "hvac-services-dubai",
+    name: "HVAC Services",
+    h1: "HVAC Services in Dubai",
+    metaTitle: "HVAC Services Dubai | HVAC Company & Technicians",
+    metaDescription:
+      "HVAC company in Dubai providing HVAC repair, maintenance and installation for homes and businesses. Experienced HVAC technicians. Get a free quote.",
+    keywords: [
+      "hvac services dubai",
+      "hvac company in dubai",
+      "hvac repair",
+      "hvac technicians near me",
+      "hvac service companies",
+      "hvac technician uae",
+      "air hvac services",
+    ],
+    icon: "why_feature_1.svg",
+    image: { ...img.hero3, alt: "HVAC technicians working on an air conditioning system in Dubai" },
+    cardText: "Complete heating, ventilation and air conditioning services for homes and businesses.",
+    intro: [
+      "Heating, ventilation and air conditioning (HVAC) systems control the comfort and air quality of your home or business. As an HVAC company in Dubai, we install, repair and maintain the full range of systems, from single split units to ducted and central plant.",
+      "Our HVAC technicians are trained to diagnose problems across the whole system, including cooling, airflow, ventilation and controls, so you get one reliable team for everything.",
+    ],
+    includesTitle: "Our HVAC services",
+    includes: [
+      "HVAC repair and troubleshooting",
+      "Preventive HVAC maintenance",
+      "HVAC installation and upgrades",
+      "Ventilation and fresh air system servicing",
+      "Ductwork inspection and cleaning",
+      "Thermostat and control system setup",
+      "Commercial and residential HVAC contracts",
+    ],
+    sections: [
+      {
+        heading: "Residential and commercial HVAC",
+        body: [
+          "We work in villas, apartments, offices, shops, restaurants and warehouses, servicing everything from split units to central air conditioning and chillers. Commercial clients benefit from annual maintenance contracts that keep systems efficient and running during business hours.",
+        ],
+      },
+      {
+        heading: "Why choose our HVAC service company",
+        body: [
+          "With more than 12 years in the UAE market, we combine experienced HVAC technicians, transparent pricing and fast response times. We explain every recommendation clearly, so you only pay for work that's actually needed.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the difference between AC and HVAC services?",
+        a: "AC services focus on cooling equipment. HVAC services cover the wider system, including ventilation, air distribution, ductwork and controls, as well as cooling.",
+      },
+      {
+        q: "Do you provide HVAC services for businesses?",
+        a: "Yes. We provide HVAC repair, maintenance and installation for offices, retail, hospitality and other commercial properties.",
+      },
+      {
+        q: "Are your HVAC technicians experienced?",
+        a: "Yes. Our team has over 12 years of experience with residential and commercial HVAC systems in the UAE.",
+      },
+    ],
+    related: ["central-ac-chiller-services-dubai", "ac-installation-dubai", "ac-annual-maintenance-contract-dubai"],
+  },
+  {
+    slug: "ac-annual-maintenance-contract-dubai",
+    name: "AC Maintenance Contract",
+    h1: "AC Annual Maintenance Contract in Dubai",
+    metaTitle: "AC Annual Maintenance Contract Dubai | AMC Plans",
+    metaDescription:
+      "AC annual maintenance contract in Dubai for villas, apartments and communities. Scheduled servicing, priority repairs and fixed yearly costs.",
+    keywords: [
+      "ac annual maintenance contract dubai",
+      "annual ac maintenance contract dubai",
+      "community home maintenance ac maintenance and repair",
+      "ac maintenance company",
+      "ac amc dubai",
+    ],
+    icon: "about_feature_2.svg",
+    image: { ...img.about, alt: "AC technician carrying out a scheduled maintenance visit" },
+    cardText: "Scheduled yearly servicing with priority repairs and predictable costs.",
+    intro: [
+      "An AC annual maintenance contract (AMC) takes the hassle out of keeping your air conditioning in good shape. We schedule your services throughout the year, remind you before each visit, and prioritise your calls if something goes wrong.",
+      "Our annual AC maintenance contracts suit villas, apartments, offices and entire communities, and we tailor each plan to the number and type of units you have.",
+    ],
+    includesTitle: "What an AMC typically includes",
+    includes: [
+      "Scheduled preventive services through the year",
+      "Filter, coil and drain line cleaning",
+      "Gas pressure and electrical checks",
+      "Priority response for breakdowns",
+      "Service records for every unit",
+      "Plans for single homes, buildings and communities",
+    ],
+    sections: [
+      {
+        heading: "Benefits of an annual maintenance contract",
+        body: [
+          "Regular servicing extends the life of your equipment, keeps energy bills down and greatly reduces the chance of a breakdown in mid-summer. With a contract, you also get predictable yearly costs and don't have to remember when the next service is due.",
+        ],
+      },
+      {
+        heading: "Community and home maintenance",
+        body: [
+          "For property managers and community associations, we provide AC maintenance and repair across multiple homes or buildings, with clear reporting so you always know the status of every unit.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many visits are included in an AC maintenance contract?",
+        a: "Most plans include three or four scheduled services a year, which suits Dubai's climate. We can adjust the frequency to your needs.",
+      },
+      {
+        q: "Are repairs included in the AMC?",
+        a: "Plans include priority response for breakdowns. What's covered for parts and labour depends on the plan you choose, and we explain it clearly before you sign.",
+      },
+      {
+        q: "Do you offer contracts for buildings and communities?",
+        a: "Yes. We create maintenance plans for multiple units, buildings and residential communities.",
+      },
+    ],
+    related: ["ac-maintenance-dubai", "central-ac-chiller-services-dubai", "ac-cleaning-dubai"],
+  },
+  {
+    slug: "emergency-ac-repair-dubai",
+    name: "Emergency AC Repair",
+    h1: "Emergency AC Repair in Dubai",
+    metaTitle: "Emergency AC Repair Dubai | Urgent AC Technician",
+    metaDescription:
+      "AC broke down in the heat? Our emergency AC technicians in Dubai respond fast to restore cooling at homes and businesses. Call +971 52 440 9422.",
+    keywords: [
+      "emergency ac repair",
+      "emergency ac technician dubai",
+      "urgent ac repair dubai",
+      "ac breakdown dubai",
+    ],
+    icon: "service_box_4.svg",
+    image: { ...img.hero1, alt: "Emergency AC technician arriving to repair a broken air conditioner" },
+    cardText: "Fast response when your AC breaks down and you can't wait for cooling.",
+    intro: [
+      "An AC breakdown in Dubai's summer isn't just uncomfortable, it can be a real risk for children, elderly family members, pets and sensitive equipment. Our emergency AC repair service is built for exactly these moments.",
+      "Call or WhatsApp us and an emergency AC technician will be on the way as quickly as possible, equipped to diagnose and fix the most common breakdowns on the first visit.",
+    ],
+    includesTitle: "Emergencies we handle",
+    includes: [
+      "AC completely stopped working",
+      "Unit tripping the electrics or burning smell",
+      "Major water leaks from the indoor unit",
+      "Compressor or fan motor failure",
+      "Server rooms and businesses without cooling",
+      "Breakdowns in homes with babies or elderly residents",
+    ],
+    sections: [
+      {
+        heading: "What to do while you wait",
+        body: [
+          "If you smell burning or the unit keeps tripping the breaker, switch it off at the isolator and don't restart it. For water leaks, turn the unit off and place a towel or bucket underneath. Keep curtains closed and use fans to keep rooms cooler until the technician arrives.",
+        ],
+      },
+      {
+        heading: "Fast, honest emergency service",
+        body: [
+          "Even in an emergency, we explain the problem and the price before starting work. If a part can't be replaced immediately, we'll do everything possible to get you some cooling while the part is sourced.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How fast can an emergency AC technician arrive?",
+        a: "We prioritise emergency calls and dispatch the nearest available technician. Call us directly for the fastest response.",
+      },
+      {
+        q: "Is emergency AC repair more expensive?",
+        a: "We always give you the price before starting. Contact us and we'll explain the cost for your specific situation.",
+      },
+      {
+        q: "Should I keep running my AC if it smells like burning?",
+        a: "No. Switch it off at the isolator immediately and call a technician. A burning smell can indicate an electrical fault, such as a failing fan motor or capacitor.",
+      },
+    ],
+    related: ["ac-repair-dubai", "ac-water-leak-repair-dubai", "ac-motor-portable-ac-repair-dubai"],
+  },
+  {
+    slug: "ac-water-leak-repair-dubai",
+    name: "AC Water Leak Repair",
+    h1: "AC Water Leak Repair in Dubai",
+    metaTitle: "AC Water Leak Repair Dubai | Fix Leaking AC Fast",
+    metaDescription:
+      "AC leaking water in Dubai? We fix blocked drains, faulty pumps and frozen coils to stop leaks and protect your walls and ceilings. Book a technician.",
+    keywords: [
+      "ac water leak repair dubai",
+      "ac leaking water dubai",
+      "ac dripping water fix",
+      "ac drain line cleaning dubai",
+    ],
+    icon: "about_feature_1.svg",
+    image: { ...img.hero2, alt: "Technician fixing a water leak from an AC indoor unit" },
+    cardText: "Stop dripping and leaking AC units before they damage walls and ceilings.",
+    intro: [
+      "Water dripping from your air conditioner can stain walls, damage ceilings and furniture, and encourage mould. Dubai's humidity means AC units produce a lot of condensation, so a small blockage quickly turns into a leak.",
+      "Our AC water leak repair service finds the cause, fixes it properly and cleans the drainage system so the leak doesn't come back.",
+    ],
+    includesTitle: "Causes of AC leaks we fix",
+    includes: [
+      "Blocked or algae-clogged drain lines",
+      "Cracked or overflowing drain pans",
+      "Faulty condensate pumps",
+      "Frozen evaporator coils from low gas or dirty filters",
+      "Incorrectly sloped or disconnected drain pipes",
+      "Damaged insulation causing pipe sweating",
+    ],
+    sections: [
+      {
+        heading: "Why AC leaks are common in Dubai",
+        body: [
+          "High humidity, especially near the coast, means your AC removes a lot of moisture from the air. Dust and algae build up in the drain line over time until the water has nowhere to go but out of the indoor unit. Regular drain cleaning as part of routine AC maintenance is the best prevention, especially in waterfront areas like Dubai Marina and Palm Jumeirah.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a leaking AC dangerous?",
+        a: "The water itself isn't usually dangerous, but it can damage walls, ceilings and electrics and lead to mould. Switch the unit off and book a repair as soon as possible.",
+      },
+      {
+        q: "Can I unblock the AC drain myself?",
+        a: "Some light blockages can be cleared, but the drain line often runs inside walls or ceilings. A technician can flush it properly and check for other causes such as a frozen coil or low gas.",
+      },
+      {
+        q: "How long does an AC leak repair take?",
+        a: "Most leak repairs, such as clearing a blocked drain, take under an hour.",
+      },
+    ],
+    related: ["ac-cleaning-dubai", "split-ac-services-dubai", "ac-repair-dubai"],
+  },
+  {
+    slug: "ac-motor-portable-ac-repair-dubai",
+    name: "AC Motor & Portable AC Repair",
+    h1: "AC Motor Repair & Portable AC Fixing in Dubai",
+    metaTitle: "AC Motor Repair & Portable AC Fixing Dubai",
+    metaDescription:
+      "AC fan motor and compressor repair, plus portable AC fixing in Dubai. Fast diagnosis, quality parts and honest pricing. Book a technician today.",
+    keywords: [
+      "ac motor repair near me",
+      "portable ac fixing",
+      "ac fan motor repair dubai",
+      "ac compressor repair dubai",
+      "ac fixing",
+    ],
+    icon: "feature_card_2.svg",
+    image: { ...img.about, alt: "Technician repairing an air conditioner fan motor" },
+    cardText: "Fan motor, compressor and portable AC repairs with quality replacement parts.",
+    intro: [
+      "Motors are the moving heart of every air conditioner. When an indoor blower motor, outdoor fan motor or compressor fails, cooling stops. Our technicians diagnose motor faults accurately and repair or replace them with quality parts.",
+      "We also offer portable AC fixing, so the units many people use in rented apartments or offices get back to cooling quickly, alongside repairs for window and split units.",
+    ],
+    includesTitle: "What we repair",
+    includes: [
+      "Indoor blower and fan motor repair",
+      "Outdoor condenser fan motor replacement",
+      "Compressor diagnosis and replacement",
+      "Capacitor and relay faults",
+      "Portable AC fixing and servicing",
+      "Window AC motor and fan repairs",
+    ],
+    sections: [
+      {
+        heading: "Signs of an AC motor problem",
+        body: [
+          "A humming noise without the fan spinning, a fan that starts slowly or stops, grinding or squealing sounds, or an outdoor unit that runs hot are all common signs. Faulty capacitors often cause these symptoms and are a quick, low-cost fix.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is it worth repairing an AC motor?",
+        a: "Usually yes. Replacing a fan motor or capacitor costs far less than a new air conditioner. Our technician will tell you honestly if a new AC installation makes more sense.",
+      },
+      {
+        q: "Do you repair portable air conditioners?",
+        a: "Yes. We repair and service portable AC units, including cooling, drainage and fan problems.",
+      },
+      {
+        q: "How long does a motor replacement take?",
+        a: "Most fan motor replacements are completed in one visit once the correct part is available.",
+      },
+    ],
+    related: ["ac-repair-dubai", "emergency-ac-repair-dubai", "split-ac-services-dubai"],
+  },
+];
+
+export const getService = (slug: string) => services.find((s) => s.slug === slug);

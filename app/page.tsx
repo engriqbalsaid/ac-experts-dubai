@@ -1,69 +1,470 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import type { CSSProperties } from "react";
+import { preload } from "react-dom";
+import EnquirySection from "@/components/EnquirySection";
+import FaqAccordion from "@/components/FaqAccordion";
+import JsonLd, { faqSchema } from "@/components/JsonLd";
+import { SectionTitle, TitleShape } from "@/components/ui";
+import { areas } from "@/lib/areas";
+import { createLinker } from "@/lib/linker";
+import { partnerUrl } from "@/lib/partner";
+import { pageMetadata } from "@/lib/seo";
+import { faqs, homeServices, site } from "@/lib/site";
+
+export const metadata = pageMetadata({
+  title: site.title,
+  description: site.description,
+  path: "/",
+});
+
+const WHATSAPP = site.whatsapp;
+const HERO_IMAGE = "/assets/img/hero/hero_bg_2_1.jpg";
+
+// Background images are rendered on the server (instead of waiting for
+// main.js to apply `data-bg-src`) so they show up immediately, which helps LCP.
+const bg = (src: string): CSSProperties => ({ backgroundImage: `url(${src})` });
+
+const heroSlides = [
+  {
+    bg: HERO_IMAGE,
+    sub: "Where you can find",
+    title: "Best Affordable AC Maintenance Services in ",
+    accent: "Dubai",
+    text: "Discover top-notch AC maintenance services in Dubai that won’t break the bank. Our affordable solutions keep your cooling system running efficiently all year round.",
+    cta: "Book A Technician",
+  },
+  {
+    bg: "/assets/img/hero/hero_bg_2_2.jpg",
+    sub: "We Have",
+    title: "Exceptional Air Conditioning Maintenance ",
+    accent: "Services",
+    text: "Premier air conditioning maintenance in Dubai by skilled professionals. We keep your AC system in peak condition for optimal performance and comfort.",
+    cta: "Contact Us Now",
+  },
+  {
+    bg: "/assets/img/hero/hero_bg_2_3.jpg",
+    sub: "We Have An",
+    title: "Expert Team For AC Maintenance ",
+    accent: "Service",
+    text: "From installing a new air conditioning system to repairing and maintaining your equipment, our experienced team handles it all.",
+    cta: "Book A Technician",
+  },
+];
+
+const features = [
+  {
+    icon: "feature_card_1.svg",
+    title: "Fast and Effective",
+    text: "Rapid, efficient air conditioning service from our expert team. Quick, reliable repairs and maintenance keep your AC running smoothly.",
+  },
+  {
+    icon: "feature_card_2.svg",
+    title: "Trained AC Technicians",
+    text: "Our trained AC technicians bring extensive knowledge and skills to every job, ensuring precise and reliable service for your air conditioning needs.",
+  },
+  {
+    icon: "feature_card_3.svg",
+    title: "Fixing and Installation",
+    text: "Specialists in both repairing and installing air conditioning systems, we provide complete solutions for all your AC needs.",
+  },
+];
+
+const projects = [
+  { n: 1, sub: "Cleaning", title: "AC Dust Cleaning", text: "Deep cleaning of filters, coils and vents for fresher, healthier air." },
+  { n: 2, sub: "Installation", title: "AC Installation", text: "Neat, efficient installation of new split and ducted AC units." },
+  { n: 3, sub: "Maintenance", title: "AC Checking", text: "Full system inspection to catch problems before they become costly." },
+  { n: 4, sub: "Repair", title: "AC Repairing", text: "Fast diagnosis and repair to get your cooling back on track." },
+];
 
 export default function Home() {
+  preload(HERO_IMAGE, { as: "image", fetchPriority: "high" });
+  const link = createLinker("/", 8);
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <>
+      <JsonLd data={{ "@context": "https://schema.org", ...faqSchema(faqs, `${site.url}/`) }} />
+
+      {/* Hero Area */}
+      <div className="themeholy-hero-wrapper hero-2" id="hero">
+        <div className="hero-slider-2 themeholy-carousel" data-fade="true" data-slide-show="1" data-md-slide-show="1">
+          {heroSlides.map((s, i) => {
+            // Only the first slide carries the page's single <h1>.
+            const Heading = i === 0 ? "h1" : "h2";
+            return (
+              <div className="themeholy-hero-slide" key={s.bg}>
+                <div className="themeholy-hero-bg background-image" style={bg(s.bg)}>
+                  <img src="/assets/img/hero/hero_overlay_2.webp" alt="" />
+                </div>
+                <div className="container">
+                  <div className="hero-style1 hero-style2">
+                    <span className="sub-title" data-ani="slideinleft" data-ani-delay="0.1s">
+                      <TitleShape />
+                      {s.sub}
+                    </span>
+                    <Heading className="hero-title" data-ani="slideinleft" data-ani-delay="0.3s">
+                      {s.title}
+                      <span>{s.accent}</span>
+                    </Heading>
+                    <p className="hero-text" data-ani="slideinleft" data-ani-delay="0.5s">
+                      {s.text}
+                    </p>
+                    <div className="btn-group" data-ani="slideinleft" data-ani-delay="0.7s">
+                      <a href={WHATSAPP} className="themeholy-btn">
+                        {s.cta}
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+        <div className="icon-box-wrap">
+          <div className="container position-relative">
+            <div className="icon-box has-right-line">
+              <button data-slick-prev=".hero-slider-2" className="slick-arrow default" aria-label="Previous slide">
+                <i className="far fa-arrow-left"></i>
+              </button>
+              <button data-slick-next=".hero-slider-2" className="slick-arrow default" aria-label="Next slide">
+                <i className="far fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Feature Area */}
+      <section className="space" aria-labelledby="features-title">
+        <div className="shape-mockup spin" data-top="18px" data-left="21px">
+          <img src="/assets/img/shape/fan_1.png" alt="" loading="lazy" />
+        </div>
+        <div className="shape-mockup" data-top="0" data-left="0">
+          <img src="/assets/img/shape/fan_circle.png" alt="" loading="lazy" />
+        </div>
+        <div className="shape-mockup moving" data-bottom="0" data-right="0">
+          <img src="/assets/img/shape/man_shape_3.png" alt="" loading="lazy" />
+        </div>
+        <div className="container">
+          <SectionTitle sub="Our Features" title="Why Dubai Trusts Our AC Specialists" id="features-title" center />
+          <div className="row g-4">
+            {features.map((f) => (
+              <div className="col-lg-4 d-flex" key={f.icon}>
+                <div className="feature-card">
+                  <div className="feature-card_icon">
+                    <img src={`/assets/img/icon/${f.icon}`} alt="" loading="lazy" />
+                  </div>
+                  <h3 className="box-title">{f.title}</h3>
+                  <p className="feature-card_text">{link(f.text)}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* About Area */}
+      <section className="overflow-hidden bg-smoke space" id="about-sec" aria-labelledby="about-title">
+        <div className="shape-mockup jump-reverse" data-bottom="0" data-right="0">
+          <img src="/assets/img/shape/line_shape_5.png" alt="" loading="lazy" />
+        </div>
+        <div className="container">
+          <div className="row">
+            <div className="col-xl-6 mb-30 mb-xl-0">
+              <div className="img-box3">
+                <div className="img1">
+                  <img
+                    src="/assets/img/normal/about_2_1.jpg"
+                    alt="AC technician repairing an outdoor air conditioner unit in Dubai"
+                    width={737}
+                    height={543}
+                    loading="lazy"
+                  />
+                </div>
+                <div className="img2">
+                  <img src="/assets/img/normal/about_2_2.jpg" alt="Technician checking an AC control panel" width={223} height={203} loading="lazy" />
+                </div>
+                <div className="choose-box">
+                  <div className="choose-box_number">{site.yearsExperience}</div>
+                  <span className="choose-box_text">
+                    Years Experience <br /> Maintenance Services
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div className="col-xl-6">
+              <SectionTitle sub="About Us" title="Trusted AC Repair & Installation Company in Dubai" id="about-title" className="mb-30" />
+              <p className="mt-n2 mb-30">
+                {link(
+                  "We are a professional air conditioning repair and maintenance company serving residential and commercial customers across Dubai. Our experienced air conditioning technicians have the knowledge and tools to handle every AC brand and system type, from a single split unit to complete HVAC systems.",
+                )}
+              </p>
+              <p className="mb-30">
+                We&apos;re the air conditioning team of{" "}
+                <a href={partnerUrl()} target="_blank" rel="noopener" className="inline-link">
+                  Top Tier Technical Services
+                </a>
+                , which also provides electrical, plumbing and complete property maintenance across Dubai.
+              </p>
+              <div className="about-feature-wrap">
+                <div className="about-feature">
+                  <div className="about-feature_icon">
+                    <img src="/assets/img/icon/about_feature_1.svg" alt="" loading="lazy" />
+                  </div>
+                  <div className="media-body">
+                    <h3 className="about-feature_title">Quality Workmanship</h3>
+                    <p className="about-feature_text">Every job is done carefully, following proven best practices.</p>
+                  </div>
+                </div>
+                <div className="about-feature">
+                  <div className="about-feature_icon">
+                    <img src="/assets/img/icon/about_feature_2.svg" alt="" loading="lazy" />
+                  </div>
+                  <div className="media-body">
+                    <h3 className="about-feature_title">Customer Satisfaction</h3>
+                    <p className="about-feature_text">Committed to complete customer satisfaction with every service.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="btn-group">
+                <a href="/services" className="themeholy-btn">
+                  Explore Our Services
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Service Area */}
+      <section className="overflow-hidden space" id="service-sec" aria-labelledby="services-title">
+        <div className="shape-mockup" data-top="10%" data-left="7%">
+          <img src="/assets/img/shape/home_fan.svg" alt="" loading="lazy" />
+        </div>
+        <div className="shape-mockup spin" data-bottom="6%" data-right="3%">
+          <img src="/assets/img/shape/shape_icon_1.svg" alt="" loading="lazy" />
+        </div>
+        <div className="container">
+          <div className="row justify-content-center">
+            <div className="col-xl-3 col-md-8 text-center text-xl-start">
+              <SectionTitle sub="Our Services" title="Our AC Services in Dubai" id="services-title" className="mb-30" />
+              <p className="mt-n2 mb-30">
+                Excellent customer service, transparent pricing and fast, reliable work, so your home or business stays cool.
+              </p>
+              <div className="icon-box has-right-line">
+                <button data-slick-prev="#serviceSlide2" className="slick-arrow default" aria-label="Previous service">
+                  <i className="far fa-arrow-left"></i>
+                </button>
+                <button data-slick-next="#serviceSlide2" className="slick-arrow default" aria-label="Next service">
+                  <i className="far fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+            <div className="col-xl-9 mt-40 mt-xl-0">
+              <div className="service-box-slide">
+                <div
+                  className="row slider-shadow themeholy-carousel"
+                  id="serviceSlide2"
+                  data-slide-show="3"
+                  data-lg-slide-show="3"
+                  data-md-slide-show="2"
+                  data-sm-slide-show="2"
+                  data-xs-slide-show="1"
+                >
+                  {homeServices.map((s) => (
+                    <div className="col-md-6 col-lg-4" key={s.href}>
+                      <div
+                        className={`service-box background-image${s.opensPopup ? " openFormButton" : ""}`}
+                        style={bg(`/assets/img/service/service_box_${s.n}.jpg`)}
+                      >
+                        <div className="service-box_icon">
+                          <img src={`/assets/img/icon/service_box_${s.n}.svg`} alt="" />
+                        </div>
+                        <h3 className="box-title">
+                          <a href={s.href}>{s.title}</a>
+                        </h3>
+                        <p className="service-box_text">{s.text}</p>
+                        <a href={s.href} className="themeholy-btn" aria-label={`Learn more about ${s.title}`}>
+                          Learn More
+                        </a>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Project Area */}
+      <section className="overflow-hidden space" aria-labelledby="projects-title">
+        <div className="shape-mockup d-none d-xl-block" data-top="-120px" data-left="0">
+          <img src="/assets/img/shape/square_shape_1.jpg" alt="" loading="lazy" />
+        </div>
+        <div className="container">
+          <div className="row justify-content-end">
+            <div className="col-xl-8">
+              <div className="row justify-content-md-between justify-content-center align-items-center ps-xl-5">
+                <div className="col-md">
+                  <SectionTitle sub="Latest Projects" title="Our Completed Projects" id="projects-title" className="text-center text-md-start" />
+                </div>
+                <div className="col-md-auto">
+                  <div className="sec-btn">
+                    <div className="icon-box">
+                      <button data-slick-prev="#projectSlide2" className="slick-arrow default" aria-label="Previous project">
+                        <i className="far fa-arrow-left"></i>
+                      </button>
+                      <button data-slick-next="#projectSlide2" className="slick-arrow default" aria-label="Next project">
+                        <i className="far fa-arrow-right"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="themeholy-container2">
+          <div
+            className="row themeholy-carousel"
+            id="projectSlide2"
+            data-slide-show="3"
+            data-lg-slide-show="3"
+            data-md-slide-show="2"
+            data-sm-slide-show="1"
+            data-focuson-select="false"
+          >
+            {projects.map((p) => (
+              <div className="col-xl-4 col-md-6" key={p.n}>
+                <div className="project-grid">
+                  <div className="project-grid_img">
+                    <img
+                      src={`/assets/img/project/project_2_${p.n}.jpg`}
+                      alt={`${p.title} project by our Dubai AC technicians`}
+                      width={387}
+                      height={490}
+                    />
+                  </div>
+                  <div className="content-wrap">
+                    <div className="project-grid_content">
+                      <div className="media-body">
+                        <p className="project-grid_subtitle">{p.sub}</p>
+                        <h3 className="box-title">{p.title}</h3>
+                      </div>
+                      <p className="project-grid_text">{p.text}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us Area */}
+      <section className="position-relative bg-smoke background-image" style={bg("/assets/img/bg/why_bg_1.png")} aria-labelledby="why-title">
+        <div className="container space">
+          <div className="row align-items-center gy-5">
+            <div className="col-xl-6">
+              <SectionTitle
+                sub="Why Choose Us"
+                title={`Over ${site.yearsExperience} Years of Experience in Air Conditioning Services`}
+                id="why-title"
+                className="mb-30"
+              />
+              <p className="mt-n2 mb-30">
+                {link(
+                  "We are committed to excellent customer service, transparent pricing and fast, reliable work, from routine maintenance to emergency AC repair. We understand how important it is to keep your home or business cool and comfortable, so you stay cool all summer long.",
+                )}
+              </p>
+              <div className="choose-box-wrap">
+                <div className="why-feature-wrap">
+                  <div className="why-feature">
+                    <div className="why-feature_icon">
+                      <img src="/assets/img/icon/why_feature_1.svg" alt="" loading="lazy" />
+                    </div>
+                    <div className="media-body">
+                      <h3 className="why-feature_title">Experienced Team</h3>
+                      <p className="why-feature_text">Skilled AC professionals with years of expertise.</p>
+                    </div>
+                  </div>
+                  <div className="why-feature">
+                    <div className="why-feature_icon">
+                      <img src="/assets/img/icon/why_feature_2.svg" alt="" loading="lazy" />
+                    </div>
+                    <div className="media-body">
+                      <h3 className="why-feature_title">Good Quality Work</h3>
+                      <p className="why-feature_text">Top-notch quality on every air conditioning project.</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="choose-box">
+                  <div className="choose-box_number">24</div>
+                  <span className="choose-box_text">Hours Support</span>
+                  <a href={WHATSAPP} className="themeholy-btn">
+                    Contact Us Now
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="col-xl-6">
+              <div className="why-img">
+                <img
+                  src="/assets/img/normal/why_choose.jpg"
+                  alt="Experienced AC technician repairing a split air conditioner in a Dubai home"
+                  width={1040}
+                  height={708}
+                  loading="lazy"
+                />
+                <div className="why-img_badge">
+                  <span className="why-img_badge-icon">
+                    <i className="fas fa-user-helmet-safety" aria-hidden="true"></i>
+                  </span>
+                  <span>
+                    <strong>Trained Technicians</strong>
+                    <small>Homes &amp; businesses across Dubai</small>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Areas Area */}
+      <section className="space" id="areas-sec" aria-labelledby="areas-title">
+        <div className="container">
+          <SectionTitle sub="Areas We Serve" title="AC Services Across Dubai" id="areas-title" center />
+          <p className="text-center mt-n2 mb-40 areas-intro">
+            Our technicians cover communities all over Dubai. Find AC repair and maintenance near you:
           </p>
+          <div className="area-grid">
+            {areas.map((a) => (
+              <a key={a.slug} href={`/areas/${a.slug}`} className="area-link">
+                <i className="fas fa-location-dot" aria-hidden="true"></i>
+                <span>AC Services in {a.name}</span>
+              </a>
+            ))}
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* FAQ Area */}
+      <section className="space bg-smoke faq-sec" id="faq-sec" aria-labelledby="faq-title">
+        <div className="container">
+          <div className="row justify-content-center">
+            <div className="col-xl-8 col-lg-10">
+              <SectionTitle sub="FAQ" title="Frequently Asked Questions" id="faq-title" center />
+              <FaqAccordion faqs={faqs} link={link} />
+            </div>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <EnquirySection
+        source="/"
+        title="Looking for AC Services in Dubai? Contact Us Now!"
+        intro="Searching for reliable AC repair in Dubai? You've found the right team. Our skilled technicians handle everything from minor repairs to major installations, for homes and businesses alike."
+      />
+    </>
   );
 }
