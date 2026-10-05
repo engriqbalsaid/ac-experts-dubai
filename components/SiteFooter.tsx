@@ -16,19 +16,15 @@ export default function SiteFooter() {
                   <div className="footer-logo">
                     <img src="/assets/img/logo-ac-expert-white.svg" alt={`${site.name} logo`} width={393} height={100} loading="lazy" className="brand-logo" />
                   </div>
+                  {/* The operator is named and linked once here (repeated footer
+                      links to the same site add nothing for SEO). */}
                   <p className="footer-text">
-                    {site.name} is a specialist air conditioning service brand operated by{" "}
+                    {site.name} provides AC repair, maintenance, installation and cleaning for homes and businesses across {site.city}. It is a
+                    specialist brand operated by{" "}
                     <a href={partnerUrl()} target="_blank" rel="noopener" className="footer-operator">
                       {site.operator.name}
-                    </a>{" "}
-                    in {site.city}, providing AC repair, maintenance, installation and cleaning for homes and businesses.
-                  </p>
-                  <p className="footer-text footer-partner">
-                    Need electrical, plumbing or full property maintenance? Visit{" "}
-                    <a href={partnerUrl()} target="_blank" rel="noopener">
-                      Top Tier Technical Services
                     </a>
-                    .
+                    , which also handles electrical, plumbing and full property maintenance.
                   </p>
                   <address className="themeholy-widget-contact mb-0" style={{ fontStyle: "normal" }}>
                     <div className="info-box">
@@ -98,11 +94,7 @@ export default function SiteFooter() {
         <div className="copyright-wrap">
           <div className="container">
             <p className="copyright-text">
-              Copyright <i className="fal fa-copyright"></i> {new Date().getFullYear()} {site.name}. Operated by{" "}
-              <a href={partnerUrl()} target="_blank" rel="noopener">
-                {site.operator.name}
-              </a>
-              . All Rights Reserved.
+              Copyright <i className="fal fa-copyright"></i> {new Date().getFullYear()} {site.name}. All Rights Reserved.
             </p>
           </div>
         </div>
