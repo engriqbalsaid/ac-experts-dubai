@@ -3,12 +3,12 @@
 import { useEffect } from "react";
 
 // Loads Google Tag Manager on the visitor's first interaction (scroll, tap,
-// click, key press) or 6 s after the page has loaded, whichever comes first.
-// GTM + the Google Ads tag are the largest script on the page; keeping them
-// off the critical path improves mobile PageSpeed. Calls, WhatsApp clicks and
-// form submissions all involve an interaction, so conversions are still tracked.
+// click, key press, mouse movement). GTM + the Google Ads tag are the largest
+// script on the page; keeping them off page load improves PageSpeed. Calls,
+// WhatsApp clicks and form submissions all involve an interaction, so
+// conversions are still tracked. Visitors who never interact aren't counted.
 
-const EVENTS = ["scroll", "pointerdown", "keydown", "touchstart"] as const;
+const EVENTS = ["scroll", "pointerdown", "pointermove", "keydown", "touchstart", "wheel"] as const;
 let loaded = false;
 
 export default function GtmLoader({ id }: { id: string }) {
@@ -27,9 +27,7 @@ export default function GtmLoader({ id }: { id: string }) {
     };
 
     EVENTS.forEach((e) => window.addEventListener(e, load, { once: true, passive: true }));
-    const startTimer = () => window.setTimeout(load, 6000);
-    if (document.readyState === "complete") startTimer();
-    else window.addEventListener("load", startTimer, { once: true });
+    return () => EVENTS.forEach((e) => window.removeEventListener(e, load));
   }, [id]);
 
   return null;

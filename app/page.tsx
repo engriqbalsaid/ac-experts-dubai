@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import { imgSize } from "@/lib/image-sizes";
 import EnquirySection from "@/components/EnquirySection";
 import FaqAccordion from "@/components/FaqAccordion";
 import HeroSlider from "@/components/HeroSlider";
@@ -145,13 +146,13 @@ export default function Home() {
       {/* Feature Area */}
       <section className="space" aria-labelledby="features-title">
         <div className="shape-mockup spin" data-top="18px" data-left="21px" style={{ top: "18px", left: "21px" }}>
-          <img src="/assets/img/shape/fan_1.png" alt="" loading="lazy" />
+          <img src="/assets/img/shape/fan_1.png" {...imgSize("/assets/img/shape/fan_1.png")} alt="" loading="lazy" />
         </div>
         <div className="shape-mockup" data-top="0" data-left="0" style={{ top: "0", left: "0" }}>
-          <img src="/assets/img/shape/fan_circle.png" alt="" loading="lazy" />
+          <img src="/assets/img/shape/fan_circle.png" {...imgSize("/assets/img/shape/fan_circle.png")} alt="" loading="lazy" />
         </div>
         <div className="shape-mockup moving" data-bottom="0" data-right="0" style={{ bottom: "0", right: "0" }}>
-          <img src="/assets/img/shape/man_shape_3.png" alt="" loading="lazy" />
+          <img src="/assets/img/shape/man_shape_3.png" {...imgSize("/assets/img/shape/man_shape_3.png")} alt="" loading="lazy" />
         </div>
         <div className="container">
           <SectionTitle sub={site.name} title={`Specialist AC Services Operated by ${site.operator.name}`} id="features-title" center className="mb-3" />
@@ -163,7 +164,7 @@ export default function Home() {
               <div className="col-lg-4 d-flex" key={f.icon}>
                 <div className="feature-card">
                   <div className="feature-card_icon">
-                    <img src={`/assets/img/icon/${f.icon}`} alt="" loading="lazy" />
+                    <img src={`/assets/img/icon/${f.icon}`} {...imgSize(`/assets/img/icon/${f.icon}`)} alt="" loading="lazy" />
                   </div>
                   <h3 className="box-title">{f.title}</h3>
                   <p className="feature-card_text">{link(f.text)}</p>
@@ -177,7 +178,7 @@ export default function Home() {
       {/* About Area */}
       <section className="overflow-hidden bg-smoke space" id="about-sec" aria-labelledby="about-title">
         <div className="shape-mockup jump-reverse" data-bottom="0" data-right="0" style={{ bottom: "0", right: "0" }}>
-          <img src="/assets/img/shape/line_shape_5-v2.png" alt="" loading="lazy" />
+          <img src="/assets/img/shape/line_shape_5-v2.png" {...imgSize("/assets/img/shape/line_shape_5-v2.png")} alt="" loading="lazy" />
         </div>
         <div className="container">
           <div className="row">
@@ -222,7 +223,7 @@ export default function Home() {
               <div className="about-feature-wrap">
                 <div className="about-feature">
                   <div className="about-feature_icon">
-                    <img src="/assets/img/icon/about_feature_1.svg" alt="" loading="lazy" />
+                    <img src="/assets/img/icon/about_feature_1.svg" {...imgSize("/assets/img/icon/about_feature_1.svg")} alt="" loading="lazy" />
                   </div>
                   <div className="media-body">
                     <h3 className="about-feature_title">Quality Workmanship</h3>
@@ -231,7 +232,7 @@ export default function Home() {
                 </div>
                 <div className="about-feature">
                   <div className="about-feature_icon">
-                    <img src="/assets/img/icon/about_feature_2.svg" alt="" loading="lazy" />
+                    <img src="/assets/img/icon/about_feature_2.svg" {...imgSize("/assets/img/icon/about_feature_2.svg")} alt="" loading="lazy" />
                   </div>
                   <div className="media-body">
                     <h3 className="about-feature_title">Customer Satisfaction</h3>
@@ -252,10 +253,10 @@ export default function Home() {
       {/* Service Area */}
       <section className="overflow-hidden space" id="service-sec" aria-labelledby="services-title">
         <div className="shape-mockup" data-top="10%" data-left="7%" style={{ top: "10%", left: "7%" }}>
-          <img src="/assets/img/shape/home_fan.svg" alt="" loading="lazy" />
+          <img src="/assets/img/shape/home_fan.svg" {...imgSize("/assets/img/shape/home_fan.svg")} alt="" loading="lazy" />
         </div>
         <div className="shape-mockup spin" data-bottom="6%" data-right="3%" style={{ bottom: "6%", right: "3%" }}>
-          <img src="/assets/img/shape/shape_icon_1.svg" alt="" loading="lazy" />
+          <img src="/assets/img/shape/shape_icon_1.svg" {...imgSize("/assets/img/shape/shape_icon_1.svg")} alt="" loading="lazy" />
         </div>
         <div className="container">
           <div className="row justify-content-center">
@@ -291,14 +292,14 @@ export default function Home() {
                         style={bg(`/assets/img/service/service_box_${s.n}.webp`)}
                       >
                         <div className="service-box_icon">
-                          <img src={`/assets/img/icon/service_box_${s.n}.svg`} alt="" loading="lazy" />
+                          <img src={`/assets/img/icon/service_box_${s.n}.svg`} {...imgSize(`/assets/img/icon/service_box_${s.n}.svg`)} alt="" loading="lazy" />
                         </div>
                         <h3 className="box-title">
                           <a href={s.href}>{s.title}</a>
                         </h3>
                         <p className="service-box_text">{s.text}</p>
-                        <a href={s.href} className="themeholy-btn" aria-label={`Learn more about ${s.title}`}>
-                          Learn More
+                        <a href={s.href} className="themeholy-btn">
+                          Learn More<span className="visually-hidden"> about {s.title}</span>
                         </a>
                       </div>
                     </div>
@@ -313,7 +314,7 @@ export default function Home() {
       {/* Project Area */}
       <section className="overflow-hidden space" aria-labelledby="projects-title">
         <div className="shape-mockup d-none d-xl-block" data-top="-120px" data-left="0" style={{ top: "-120px", left: "0" }}>
-          <img src="/assets/img/shape/square_shape_1.jpg" alt="" loading="lazy" />
+          <img src="/assets/img/shape/square_shape_1.jpg" {...imgSize("/assets/img/shape/square_shape_1.jpg")} alt="" loading="lazy" />
         </div>
         <div className="container">
           <div className="row justify-content-end">
@@ -398,7 +399,7 @@ export default function Home() {
                 <div className="why-feature-wrap">
                   <div className="why-feature">
                     <div className="why-feature_icon">
-                      <img src="/assets/img/icon/why_feature_1.svg" alt="" loading="lazy" />
+                      <img src="/assets/img/icon/why_feature_1.svg" {...imgSize("/assets/img/icon/why_feature_1.svg")} alt="" loading="lazy" />
                     </div>
                     <div className="media-body">
                       <h3 className="why-feature_title">Experienced Team</h3>
@@ -407,7 +408,7 @@ export default function Home() {
                   </div>
                   <div className="why-feature">
                     <div className="why-feature_icon">
-                      <img src="/assets/img/icon/why_feature_2.svg" alt="" loading="lazy" />
+                      <img src="/assets/img/icon/why_feature_2.svg" {...imgSize("/assets/img/icon/why_feature_2.svg")} alt="" loading="lazy" />
                     </div>
                     <div className="media-body">
                       <h3 className="why-feature_title">Tested Before We Leave</h3>

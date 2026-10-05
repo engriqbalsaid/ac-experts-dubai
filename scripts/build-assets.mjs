@@ -19,6 +19,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { PurgeCSS } from "purgecss";
 import subsetFont from "subset-font";
+import { minify } from "terser";
 
 const root = path.resolve(import.meta.dirname, "..");
 const r = (...p) => path.join(root, ...p);
@@ -154,13 +155,20 @@ const slickA11y = `;(function(){
   }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["aria-hidden", "tabindex"] });
 })();`;
 
-const js = [
+const jsSource = [
   read("site-assets/js/vendor/jquery-3.6.0.min.js"),
   read("site-assets/js/slick.min.js"),
   stubs,
   read("site-assets/js/main.js"),
   slickA11y,
 ].join("\n;\n");
+
+// Minify the whole bundle (main.js and the small helpers ship unminified).
+const { code: js } = await minify(jsSource, {
+  compress: { passes: 2 },
+  mangle: true,
+  format: { comments: /^!|@license|@preserve/ },
+});
 
 const hash = crypto.createHash("sha256").update(js).digest("hex").slice(0, 10);
 const jsName = `site.${hash}.js`;

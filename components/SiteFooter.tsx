@@ -1,4 +1,5 @@
 import { areas } from "@/lib/areas";
+import { imgSize } from "@/lib/image-sizes";
 import { services } from "@/lib/services";
 import { partnerUrl } from "@/lib/partner";
 import { nav, site } from "@/lib/site";
@@ -99,10 +100,10 @@ export default function SiteFooter() {
           </div>
         </div>
         <div className="shape-mockup" data-top="0%" data-left="0%" style={{ top: "0%", left: "0%" }}>
-          <img src="/assets/img/shape/footer_shape_1.png" alt="" loading="lazy" />
+          <img src="/assets/img/shape/footer_shape_1.png" {...imgSize("/assets/img/shape/footer_shape_1.png")} alt="" loading="lazy" />
         </div>
         <div className="shape-mockup" data-bottom="0%" data-right="0%" style={{ bottom: "0%", right: "0%" }}>
-          <img src="/assets/img/shape/footer_shape_2.png" alt="" loading="lazy" />
+          <img src="/assets/img/shape/footer_shape_2.png" {...imgSize("/assets/img/shape/footer_shape_2.png")} alt="" loading="lazy" />
         </div>
       </footer>
 
