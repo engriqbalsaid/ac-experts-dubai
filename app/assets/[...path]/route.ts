@@ -21,12 +21,11 @@ const TYPES: Record<string, string> = {
   ".json": "application/json",
 };
 
-// Only what the site actually requests: images, the hashed script bundle and
-// the subset icon fonts (not the theme's source CSS/JS or full font files).
+// Only what the site actually requests: images and the hashed script bundle
+// (not the theme's source CSS/JS or fonts; icon fonts are embedded in the CSS).
 function isServed(rel: string) {
   if (rel.startsWith("img/")) return true;
   if (/^js\/site\.[0-9a-f]+\.js$/.test(rel)) return true;
-  if (/^fonts\/fontawesome\/fa-[a-z]+-\d+\.[0-9a-f]{8}\.woff2$/.test(rel)) return true;
   return false;
 }
 

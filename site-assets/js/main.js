@@ -37,7 +37,7 @@
     });
 
     $(window).on('resize', function () {
-        $(".slick-slider").slick("refresh");
+        $(".slick-initialized").slick("refresh");
     });
 
     /*---------- 02. Preloader ----------*/
@@ -221,7 +221,22 @@
         var i = (currentSlide ? currentSlide : 0) + 1;
     });
     
-    $(".themeholy-carousel").each(function () {
+    // Arrow buttons: bound once (the theme re-bound every button once per
+    // carousel, so a click could advance several slides).
+    $("[data-slick-next]").on("click", function (e) {
+        e.preventDefault();
+        var $t = $($(this).data("slick-next"));
+        if ($t.hasClass("slick-initialized")) $t.slick("slickNext");
+    });
+    $("[data-slick-prev]").on("click", function (e) {
+        e.preventDefault();
+        var $t = $($(this).data("slick-prev"));
+        if ($t.hasClass("slick-initialized")) $t.slick("slickPrev");
+    });
+
+    // Carousels start when they come near the viewport, not all at page load
+    // (each start-up measures the layout, which PageSpeed reports as reflow).
+    function themeholyInitCarousel() {
         var themeholySlide = $(this);
 
         // Collect Data
@@ -238,21 +253,6 @@
                 '<button type="button" class="slick-next"><i class="' +
                 d("next-arrow") +
                 '"></i></button>';
-
-        // Function For Custom Arrow Btn
-        $("[data-slick-next]").each(function () {
-            $(this).on("click", function (e) {
-                e.preventDefault();
-                $($(this).data("slick-next")).slick("slickNext");
-            });
-        });
-
-        $("[data-slick-prev]").each(function () {
-            $(this).on("click", function (e) {
-                e.preventDefault();
-                $($(this).data("slick-prev")).slick("slickPrev");
-            });
-        });
 
         // Check for arrow wrapper
         if (d("arrows") == true) {
@@ -376,7 +376,20 @@
                 // instead of a settings object
             ],
         });
-    });
+    }
+
+    if ("IntersectionObserver" in window) {
+        var carouselObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                carouselObserver.unobserve(entry.target);
+                themeholyInitCarousel.call(entry.target);
+            });
+        }, { rootMargin: "400px 0px" });
+        $(".themeholy-carousel").each(function () { carouselObserver.observe(this); });
+    } else {
+        $(".themeholy-carousel").each(themeholyInitCarousel);
+    }
 
     
     /*----------- 08. Custom Animaiton For Slider ----------*/
@@ -566,7 +579,7 @@
     });
 
     $(".popup-content").on("click", function () {
-        $(".slick-slider").slick("refresh");
+        $(".slick-initialized").slick("refresh");
     });
 
     /*---------- 13. Section Position ----------*/

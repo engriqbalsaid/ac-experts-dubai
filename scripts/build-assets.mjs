@@ -11,7 +11,8 @@
 //      (lightbox, counters, isotope, imagesLoaded, range slider) are replaced
 //      by no-op stubs instead of shipping ~90 KB of unused code.
 // Fonts: the Font Awesome Pro fonts (~1.1 MB) are subset to only the icons
-//      the site uses (fa-* classes in the code + icon glyphs in the CSS).
+//      the site uses (fa-* classes in the code + icon glyphs in the CSS) and
+//      embedded in the CSS as data URIs (~11 KB), so no font requests at all.
 
 import crypto from "node:crypto";
 import fs from "node:fs";
@@ -96,20 +97,18 @@ for (const sheet of [purged.css, read("app/styles/custom.css")]) {
 }
 
 const glyphs = String.fromCodePoint(...[...codepoints].sort((a, b) => a - b));
-const glyphHash = crypto.createHash("sha256").update(glyphs).digest("hex").slice(0, 8);
 const fontDir = "site-assets/fonts/fontawesome";
 let fontCss = purged.css;
 const fontReport = [];
 for (const base of ["fa-brands-400", "fa-light-300", "fa-regular-400", "fa-solid-900"]) {
   const original = fs.readFileSync(r(fontDir, `${base}.woff2`));
   const subset = await subsetFont(original, glyphs, { targetFormat: "woff2" });
-  const name = `${base}.${glyphHash}.woff2`;
-  fs.writeFileSync(r(fontDir, name), subset);
-  fontCss = fontCss.replaceAll(`/assets/fonts/fontawesome/${base}.woff2`, `/assets/fonts/fontawesome/${name}`);
+  fontCss = fontCss.replaceAll(`/assets/fonts/fontawesome/${base}.woff2`, `data:font/woff2;base64,${subset.toString("base64")}`);
   fontReport.push(`${base} ${(original.length / 1024).toFixed(0)}->${(subset.length / 1024).toFixed(1)} KB`);
 }
+// Remove subset files from earlier builds (fonts are now embedded).
 for (const f of fs.readdirSync(r(fontDir))) {
-  if (/^fa-[a-z]+-\d+\.[0-9a-f]{8}\.woff2$/.test(f) && !f.includes(`.${glyphHash}.`)) fs.rmSync(r(fontDir, f));
+  if (/^fa-[a-z]+-\d+\.[0-9a-f]{8}\.woff2$/.test(f)) fs.rmSync(r(fontDir, f));
 }
 
 const css = [

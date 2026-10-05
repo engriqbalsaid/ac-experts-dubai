@@ -1651,13 +1651,50 @@ summary:focus-visible {
   overflow: hidden;
 }
 
-.hero-slider-2:not(.slick-initialized) > .themeholy-hero-slide {
-  flex: 0 0 100%;
-  max-width: 100%;
+/* Home hero fade slider (components/HeroSlider.tsx): slides stacked in one
+   grid cell, so the hero is as tall as the tallest slide and nothing moves. */
+.hero-fade {
+  display: grid;
 }
 
-.hero-slider-2:not(.slick-initialized) > .themeholy-hero-slide:not(:first-child) {
-  display: none;
+.hero-fade > .themeholy-hero-slide {
+  grid-area: 1 / 1;
+  position: relative;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1s ease, visibility 0s linear 1s;
+}
+
+.hero-fade > .themeholy-hero-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+  transition: opacity 1s ease, visibility 0s;
+}
+
+@keyframes hero-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(-70px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero-fade .animate .hero-anim {
+  animation: hero-slide-in 1s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-fade > .themeholy-hero-slide,
+  .hero-fade > .themeholy-hero-slide.is-active {
+    transition: none;
+  }
+  .hero-fade .animate .hero-anim {
+    animation: none;
+  }
 }
 
 /* main.js adds .shape-mockup-wrap (position: relative) to each decorative
@@ -1705,4 +1742,13 @@ summary:focus-visible {
 
 .project-grid_subtitle {
   background-color: var(--theme-color-text);
+}
+
+/* Sticky menu: when the menu bar switches to position:fixed the header loses
+   its 51px height and the page jumps up (layout shift while scrolling).
+   Keep that space reserved. The bar only exists from 992px up. */
+@media (min-width: 992px) {
+  .themeholy-header:has(> .sticky-wrapper.sticky) {
+    padding-bottom: 51px;
+  }
 }

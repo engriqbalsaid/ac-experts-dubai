@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import EnquirySection from "@/components/EnquirySection";
 import FaqAccordion from "@/components/FaqAccordion";
+import HeroSlider from "@/components/HeroSlider";
 import JsonLd, { faqSchema } from "@/components/JsonLd";
 import { SectionTitle } from "@/components/ui";
 import { areas } from "@/lib/areas";
@@ -82,16 +83,15 @@ export default function Home() {
 
       {/* Hero Area */}
       <div className="themeholy-hero-wrapper hero-2" id="hero">
-        <div className="hero-slider-2 themeholy-carousel" data-fade="true" data-slide-show="1" data-md-slide-show="1">
-          {heroSlides.map((s, i) => {
+        <HeroSlider
+          slides={heroSlides.map((s, i) => {
             // Only the first slide carries the page's single <h1>.
             const Heading = i === 0 ? "h1" : "h2";
             const first = i === 0;
-            // The first slide is visible on load: no entrance animation (it would
-            // replay when the deferred scripts start) and a high-priority image.
-            const ani = (delay: string) => (first ? {} : { "data-ani": "slideinleft", "data-ani-delay": delay });
+            // Text slides in when a slide becomes active (CSS: .hero-fade .animate).
+            const ani = (delay: string) => ({ className: "hero-anim", style: { animationDelay: delay } });
             return (
-              <div className="themeholy-hero-slide" key={s.bg}>
+              <>
                 <div className="themeholy-hero-bg">
                   {/* Phones only see the centre of the photo: serve a crop there. */}
                   <picture>
@@ -119,39 +119,27 @@ export default function Home() {
                 </div>
                 <div className="container">
                   <div className="hero-style1 hero-style2">
-                    <span className="sub-title" {...ani("0.1s")}>
+                    <span className={`sub-title ${ani("0.1s").className}`} style={ani("0.1s").style}>
                       {s.sub}
                     </span>
-                    <Heading className="hero-title" {...ani("0.3s")}>
+                    <Heading className={`hero-title ${ani("0.3s").className}`} style={ani("0.3s").style}>
                       {s.title}
                       <span>{s.accent}</span>
                     </Heading>
-                    <p className="hero-text" {...ani("0.5s")}>
+                    <p className={`hero-text ${ani("0.5s").className}`} style={ani("0.5s").style}>
                       {s.text}
                     </p>
-                    <div className="btn-group" {...ani("0.7s")}>
+                    <div className={`btn-group ${ani("0.7s").className}`} style={ani("0.7s").style}>
                       <a href={WHATSAPP} className="themeholy-btn">
                         {s.cta}
                       </a>
                     </div>
                   </div>
                 </div>
-              </div>
+              </>
             );
           })}
-        </div>
-        <div className="icon-box-wrap">
-          <div className="container position-relative">
-            <div className="icon-box has-right-line">
-              <button data-slick-prev=".hero-slider-2" className="slick-arrow default" aria-label="Previous slide">
-                <i className="far fa-arrow-left"></i>
-              </button>
-              <button data-slick-next=".hero-slider-2" className="slick-arrow default" aria-label="Next slide">
-                <i className="far fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-        </div>
+        />
       </div>
 
       {/* Feature Area */}
@@ -366,6 +354,8 @@ export default function Home() {
                   <div className="project-grid_img">
                     <img
                       src={`/assets/img/project/project_2_${p.n}.webp`}
+                      srcSet={`/assets/img/project/project_2_${p.n}-320.webp 320w, /assets/img/project/project_2_${p.n}.webp 387w`}
+                      sizes="(max-width: 575px) 100vw, (max-width: 1199px) 48vw, (max-width: 1299px) 32vw, 23vw"
                       alt={`${p.title} project by our Dubai AC technicians`}
                       width={387}
                       height={490}
