@@ -10,13 +10,18 @@
   /* Brand colours (unchanged) */
   --theme-color: #e83a15;
   --theme-color-dark: #c92f0e;
+  /* Accessible shade of the brand orange for text and button backgrounds
+     (WCAG AA 4.5:1 with white text, on white, on the tint and on grey).
+     #e83a15 itself stays for icons, borders, backgrounds and large headings. */
+  --theme-color-text: #c9300e;
+  --theme-color-text-hover: #a82709;
   --theme-color2: #00045f;
   --title-color: #161921;
 
   /* Neutrals */
   --text-color: #222222;
   --body-color: #4d4d4d;
-  --muted-color: #767676;
+  --muted-color: #6b6b6b; /* 4.97:1 on the grey section background */
   --border-color: #dedede;
   --smoke-color: #f7f7f7;
   --brand-soft: #fdebe8; /* 10% tint of the brand orange */
@@ -1661,4 +1666,43 @@ summary:focus-visible {
 :where(section, div, footer):has(> .shape-mockup) {
   position: relative;
   z-index: 2;
+}
+
+/* ==========================================================================
+   Accessibility: colour contrast (text uses the accessible orange shade)
+   ========================================================================== */
+
+.themeholy-btn {
+  background-color: var(--theme-color-text);
+  border-color: var(--theme-color-text);
+}
+
+.themeholy-btn:hover,
+.themeholy-btn:focus-visible {
+  background-color: var(--theme-color-text-hover);
+  border-color: var(--theme-color-text-hover);
+}
+
+.sub-title,
+.hero-style1 .sub-title,
+.hero-style2 .sub-title,
+.text-theme,
+.inline-link,
+.partner-note a,
+.enquiry-form .req,
+.area-card_link,
+.detail-sec .widget_nav_menu li.current > a,
+.themeholy-btn.btn-soft,
+.service-box .themeholy-btn {
+  color: var(--theme-color-text);
+}
+
+.inline-link:hover,
+.themeholy-btn.btn-soft:hover,
+.service-box .themeholy-btn:hover {
+  color: var(--theme-color-text-hover);
+}
+
+.project-grid_subtitle {
+  background-color: var(--theme-color-text);
 }

@@ -189,7 +189,7 @@ export default function Home() {
       {/* About Area */}
       <section className="overflow-hidden bg-smoke space" id="about-sec" aria-labelledby="about-title">
         <div className="shape-mockup jump-reverse" data-bottom="0" data-right="0" style={{ bottom: "0", right: "0" }}>
-          <img src="/assets/img/shape/line_shape_5.png" alt="" loading="lazy" />
+          <img src="/assets/img/shape/line_shape_5-v2.png" alt="" loading="lazy" />
         </div>
         <div className="container">
           <div className="row">
@@ -389,7 +389,7 @@ export default function Home() {
       </section>
 
       {/* Why Choose Us Area */}
-      <section className="position-relative bg-smoke background-image" style={bg("/assets/img/bg/why_bg_1.png")} aria-labelledby="why-title">
+      <section className="position-relative bg-smoke background-image" style={bg("/assets/img/bg/why_bg_1-v2.png")} aria-labelledby="why-title">
         <div className="container space">
           <div className="row align-items-center gy-5">
             <div className="col-xl-6">
