@@ -22,10 +22,10 @@ export type Service = {
 };
 
 const img = {
-  about: { src: "/assets/img/normal/about_2_1.jpg", width: 737, height: 543 },
-  hero1: { src: "/assets/img/hero/hero_bg_2_1.jpg", width: 1600, height: 708 },
-  hero2: { src: "/assets/img/hero/hero_bg_2_2.jpg", width: 1600, height: 708 },
-  hero3: { src: "/assets/img/hero/hero_bg_2_3.jpg", width: 1600, height: 708 },
+  about: { src: "/assets/img/normal/about_2_1.webp", width: 737, height: 543 },
+  hero1: { src: "/assets/img/hero/hero_bg_2_1.webp", width: 1600, height: 708 },
+  hero2: { src: "/assets/img/hero/hero_bg_2_2.webp", width: 1600, height: 708 },
+  hero3: { src: "/assets/img/hero/hero_bg_2_3.webp", width: 1600, height: 708 },
 };
 
 export const services: Service[] = [

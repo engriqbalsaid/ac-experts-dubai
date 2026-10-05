@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "assets": "node scripts/build-assets.mjs",
+    "predev": "npm run assets",
     "dev": "next dev",
+    "prebuild": "npm run assets",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
@@ -22,6 +25,8 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.3.8",
+    "purgecss": "^7.0.2",
+    "subset-font": "^2.9.0",
     "typescript": "^5"
   }
 }

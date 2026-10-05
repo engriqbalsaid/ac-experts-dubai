@@ -8,6 +8,9 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { site } from "@/lib/site";
 import "./globals.css";
+// Theme CSS (bundled and trimmed by scripts/build-assets.mjs), then site styles.
+import "./styles/site.css";
+import "./styles/custom.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -65,17 +68,6 @@ const lato = Lato({
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-AE" className={`no-js ${lato.variable}`}>
-      <head>
-        {/* Original theme stylesheets, served as-is so relative font/image URLs keep working. */}
-        {/* eslint-disable @next/next/no-css-tags */}
-        <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
-        <link rel="stylesheet" href="/assets/css/fontawesome.min.css" />
-        <link rel="stylesheet" href="/assets/css/magnific-popup.min.css" />
-        <link rel="stylesheet" href="/assets/css/slick.min.css" />
-        <link rel="stylesheet" href="/assets/css/style.css" />
-        <link rel="stylesheet" href="/assets/css/custom.css" />
-        {/* eslint-enable @next/next/no-css-tags */}
-      </head>
       <body>
         <noscript>
           <iframe
@@ -91,7 +83,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteFooter />
         <PopupForm />
         <LegacyScripts />
-        <Script id="gtm" strategy="afterInteractive">
+        <Script id="gtm" strategy="lazyOnload">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=

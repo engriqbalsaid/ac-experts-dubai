@@ -1,0 +1,147 @@
+// Builds the theme's CSS and jQuery scripts into single, cache-friendly files.
+// Runs automatically before `npm run dev` and `npm run build`.
+//
+// CSS: bootstrap + fontawesome + slick + theme style.css are merged, every
+//      rule the site never uses is removed (PurgeCSS), font paths are made
+//      absolute and icon fonts use font-display: swap. Output: app/styles/site.css,
+//      imported by app/layout.tsx (followed by app/styles/custom.css, the site's
+//      own styles), so Next.js serves it hashed and long-cached.
+// JS:  jQuery + slick + bootstrap + main.js are merged into one file with a
+//      content hash in its name. Plugins main.js calls but the site never uses
+//      (lightbox, counters, isotope, imagesLoaded, range slider) are replaced
+//      by no-op stubs instead of shipping ~90 KB of unused code.
+// Fonts: the Font Awesome Pro fonts (~1.1 MB) are subset to only the icons
+//      the site uses (fa-* classes in the code + icon glyphs in the CSS).
+
+import crypto from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
+import { PurgeCSS } from "purgecss";
+import subsetFont from "subset-font";
+
+const root = path.resolve(import.meta.dirname, "..");
+const r = (...p) => path.join(root, ...p);
+const read = (p) => fs.readFileSync(r(p), "utf8");
+
+// ---------- CSS ----------
+
+const vendorCss = [
+  "public/assets/css/bootstrap.min.css",
+  "public/assets/css/fontawesome.min.css",
+  "public/assets/css/slick.min.css",
+  "public/assets/css/style.css",
+]
+  .map(read)
+  .join("\n")
+  // Leftover Sass directive in the theme's style.css (not valid CSS).
+  .replace(/@use\s+"sass:math";/g, "")
+  // Relative asset paths -> absolute, since the CSS no longer lives in /assets/css.
+  .replace(/url\((["']?)\.\.\//g, "url($1/assets/")
+  // Icon fonts: show fallback immediately instead of blocking text rendering.
+  .replace(/font-display:\s*block/g, "font-display:swap")
+  // Font Awesome weights the site never uses.
+  .replace(/@font-face\{[^}]*fa-(?:duotone-900|thin-100)[^}]*\}/g, "")
+  // woff2 is supported everywhere we care about; drop the .ttf fallbacks.
+  .replace(/,url\(\/assets\/fonts\/fontawesome\/[^)]+\.ttf\) format\("truetype"\)/g, "");
+
+const content = [
+  ...fs.globSync("{app,components,lib}/**/*.{ts,tsx}", { cwd: root }).map((f) => r(f)),
+  r("app/styles/custom.css"),
+  // Classes added at runtime by the theme scripts.
+  r("public/assets/js/main.js"),
+  r("public/assets/js/slick.min.js"),
+  r("public/assets/js/bootstrap.min.js"),
+];
+
+const [purged] = await new PurgeCSS().purge({
+  content,
+  css: [{ raw: vendorCss }],
+  keyframes: true,
+  safelist: {
+    standard: [
+      /^slick-/,
+      /^themeholy-/,
+      /^is-/,
+      "sticky",
+      "active",
+      "show",
+      "collapse",
+      "collapsing",
+      "collapsed",
+      "background-image",
+      "current",
+    ],
+    greedy: [/slick/],
+  },
+});
+
+// ---------- Icon font subsetting ----------
+
+// Map every Font Awesome class name to its glyph codepoint.
+const faCss = read("public/assets/css/fontawesome.min.css");
+const iconMap = new Map();
+for (const [, selectors, cp] of faCss.matchAll(/([^{}]+)\{content:"\\([0-9a-fA-F]+)"\}/g)) {
+  for (const [, name] of selectors.matchAll(/\.fa-([a-z0-9-]+):(?:before|after)/g)) iconMap.set(name, parseInt(cp, 16));
+}
+
+const codepoints = new Set();
+// 1. Icons referenced by class name in the code (incl. strings like "fa-bolt").
+for (const file of content) {
+  for (const [, name] of fs.readFileSync(file, "utf8").matchAll(/\bfa-([a-z0-9-]+)/g)) {
+    if (iconMap.has(name)) codepoints.add(iconMap.get(name));
+  }
+}
+// 2. Glyphs the CSS draws itself (arrows, chevrons, plus/minus, folders...).
+for (const sheet of [purged.css, read("app/styles/custom.css")]) {
+  for (const [, cp] of sheet.matchAll(/content:\s*["']\\([0-9a-fA-F]{2,5})["']/g)) codepoints.add(parseInt(cp, 16));
+}
+
+const glyphs = String.fromCodePoint(...[...codepoints].sort((a, b) => a - b));
+const glyphHash = crypto.createHash("sha256").update(glyphs).digest("hex").slice(0, 8);
+const fontDir = "public/assets/fonts/fontawesome";
+let fontCss = purged.css;
+const fontReport = [];
+for (const base of ["fa-brands-400", "fa-light-300", "fa-regular-400", "fa-solid-900"]) {
+  const original = fs.readFileSync(r(fontDir, `${base}.woff2`));
+  const subset = await subsetFont(original, glyphs, { targetFormat: "woff2" });
+  const name = `${base}.${glyphHash}.woff2`;
+  fs.writeFileSync(r(fontDir, name), subset);
+  fontCss = fontCss.replaceAll(`/assets/fonts/fontawesome/${base}.woff2`, `/assets/fonts/fontawesome/${name}`);
+  fontReport.push(`${base} ${(original.length / 1024).toFixed(0)}->${(subset.length / 1024).toFixed(1)} KB`);
+}
+for (const f of fs.readdirSync(r(fontDir))) {
+  if (/^fa-[a-z]+-\d+\.[0-9a-f]{8}\.woff2$/.test(f) && !f.includes(`.${glyphHash}.`)) fs.rmSync(r(fontDir, f));
+}
+
+const css = [
+  "/* GENERATED by scripts/build-assets.mjs — do not edit.",
+  "   Theme sources: public/assets/css/*.css. Site styles: app/styles/custom.css. */",
+  fontCss,
+].join("\n");
+
+fs.mkdirSync(r("app/styles"), { recursive: true });
+fs.writeFileSync(r("app/styles/site.css"), css);
+
+// ---------- JS ----------
+
+const stubs = `;(function($){var noop=function(){return this};["magnificPopup","counterUp","isotope","imagesLoaded","slider","waypoint"].forEach(function(k){if(!$.fn[k])$.fn[k]=noop;});})(jQuery);`;
+
+const js = [
+  read("public/assets/js/vendor/jquery-3.6.0.min.js"),
+  read("public/assets/js/slick.min.js"),
+  read("public/assets/js/bootstrap.min.js"),
+  stubs,
+  read("public/assets/js/main.js"),
+].join("\n;\n");
+
+const hash = crypto.createHash("sha256").update(js).digest("hex").slice(0, 10);
+const jsName = `site.${hash}.js`;
+for (const f of fs.readdirSync(r("public/assets/js"))) {
+  if (/^site\.[0-9a-f]+\.js$/.test(f) && f !== jsName) fs.rmSync(r("public/assets/js", f));
+}
+fs.writeFileSync(r("public/assets/js", jsName), js);
+fs.writeFileSync(r("lib/asset-manifest.json"), JSON.stringify({ js: `/assets/js/${jsName}` }, null, 2) + "\n");
+
+const kb = (s) => `${(Buffer.byteLength(s) / 1024).toFixed(0)} KB`;
+console.log(`assets: css ${kb(vendorCss)} -> ${kb(css)}, js ${kb(js)} (${jsName})`);
+console.log(`icon fonts (${codepoints.size} glyphs): ${fontReport.join(", ")}`);

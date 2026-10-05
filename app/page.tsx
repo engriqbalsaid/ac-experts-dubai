@@ -1,9 +1,8 @@
 import type { CSSProperties } from "react";
-import { preload } from "react-dom";
 import EnquirySection from "@/components/EnquirySection";
 import FaqAccordion from "@/components/FaqAccordion";
 import JsonLd, { faqSchema } from "@/components/JsonLd";
-import { SectionTitle, TitleShape } from "@/components/ui";
+import { SectionTitle } from "@/components/ui";
 import { areas } from "@/lib/areas";
 import { createLinker } from "@/lib/linker";
 import { partnerUrl } from "@/lib/partner";
@@ -17,7 +16,6 @@ export const metadata = pageMetadata({
 });
 
 const WHATSAPP = site.whatsapp;
-const HERO_IMAGE = "/assets/img/hero/hero_bg_2_1.jpg";
 
 // Background images are rendered on the server (instead of waiting for
 // main.js to apply `data-bg-src`) so they show up immediately, which helps LCP.
@@ -25,7 +23,7 @@ const bg = (src: string): CSSProperties => ({ backgroundImage: `url(${src})` });
 
 const heroSlides = [
   {
-    bg: HERO_IMAGE,
+    bg: "/assets/img/hero/hero_bg_2_1.webp",
     sub: "AC Experts Dubai",
     title: "AC Repair & Maintenance in ",
     accent: "Dubai",
@@ -33,7 +31,7 @@ const heroSlides = [
     cta: "Book A Technician",
   },
   {
-    bg: "/assets/img/hero/hero_bg_2_2.jpg",
+    bg: "/assets/img/hero/hero_bg_2_2.webp",
     sub: "AC Maintenance",
     title: "AC Maintenance That Prevents ",
     accent: "Breakdowns",
@@ -41,7 +39,7 @@ const heroSlides = [
     cta: "Book A Service",
   },
   {
-    bg: "/assets/img/hero/hero_bg_2_3.jpg",
+    bg: "/assets/img/hero/hero_bg_2_3.webp",
     sub: "AC Installation",
     title: "AC Installation Done ",
     accent: "Properly",
@@ -76,7 +74,6 @@ const projects = [
 ];
 
 export default function Home() {
-  preload(HERO_IMAGE, { as: "image", fetchPriority: "high" });
   const link = createLinker("/", 8);
 
   return (
@@ -89,25 +86,50 @@ export default function Home() {
           {heroSlides.map((s, i) => {
             // Only the first slide carries the page's single <h1>.
             const Heading = i === 0 ? "h1" : "h2";
+            const first = i === 0;
+            // The first slide is visible on load: no entrance animation (it would
+            // replay when the deferred scripts start) and a high-priority image.
+            const ani = (delay: string) => (first ? {} : { "data-ani": "slideinleft", "data-ani-delay": delay });
             return (
               <div className="themeholy-hero-slide" key={s.bg}>
-                <div className="themeholy-hero-bg background-image" style={bg(s.bg)}>
-                  <img src="/assets/img/hero/hero_overlay_2.webp" alt="" />
+                <div className="themeholy-hero-bg">
+                  {/* Phones only see the centre of the photo: serve a crop there. */}
+                  <picture>
+                    <source media="(max-width: 767px)" srcSet={s.bg.replace(".webp", "-mobile.webp")} />
+                    <img
+                      className="hero-bg-img"
+                      src={s.bg}
+                      alt=""
+                      width={1600}
+                      height={708}
+                      {...(first ? { fetchPriority: "high" as const } : { loading: "lazy" as const })}
+                    />
+                  </picture>
+                  <picture>
+                    <source media="(max-width: 767px)" srcSet="/assets/img/hero/hero_overlay_2-mobile.webp" />
+                    <img
+                      className="hero-overlay-img"
+                      src="/assets/img/hero/hero_overlay_2.webp"
+                      alt=""
+                      width={1600}
+                      height={708}
+                      {...(first ? {} : { loading: "lazy" as const })}
+                    />
+                  </picture>
                 </div>
                 <div className="container">
                   <div className="hero-style1 hero-style2">
-                    <span className="sub-title" data-ani="slideinleft" data-ani-delay="0.1s">
-                      <TitleShape />
+                    <span className="sub-title" {...ani("0.1s")}>
                       {s.sub}
                     </span>
-                    <Heading className="hero-title" data-ani="slideinleft" data-ani-delay="0.3s">
+                    <Heading className="hero-title" {...ani("0.3s")}>
                       {s.title}
                       <span>{s.accent}</span>
                     </Heading>
-                    <p className="hero-text" data-ani="slideinleft" data-ani-delay="0.5s">
+                    <p className="hero-text" {...ani("0.5s")}>
                       {s.text}
                     </p>
-                    <div className="btn-group" data-ani="slideinleft" data-ani-delay="0.7s">
+                    <div className="btn-group" {...ani("0.7s")}>
                       <a href={WHATSAPP} className="themeholy-btn">
                         {s.cta}
                       </a>
@@ -134,13 +156,13 @@ export default function Home() {
 
       {/* Feature Area */}
       <section className="space" aria-labelledby="features-title">
-        <div className="shape-mockup spin" data-top="18px" data-left="21px">
+        <div className="shape-mockup spin" data-top="18px" data-left="21px" style={{ top: "18px", left: "21px" }}>
           <img src="/assets/img/shape/fan_1.png" alt="" loading="lazy" />
         </div>
-        <div className="shape-mockup" data-top="0" data-left="0">
+        <div className="shape-mockup" data-top="0" data-left="0" style={{ top: "0", left: "0" }}>
           <img src="/assets/img/shape/fan_circle.png" alt="" loading="lazy" />
         </div>
-        <div className="shape-mockup moving" data-bottom="0" data-right="0">
+        <div className="shape-mockup moving" data-bottom="0" data-right="0" style={{ bottom: "0", right: "0" }}>
           <img src="/assets/img/shape/man_shape_3.png" alt="" loading="lazy" />
         </div>
         <div className="container">
@@ -166,7 +188,7 @@ export default function Home() {
 
       {/* About Area */}
       <section className="overflow-hidden bg-smoke space" id="about-sec" aria-labelledby="about-title">
-        <div className="shape-mockup jump-reverse" data-bottom="0" data-right="0">
+        <div className="shape-mockup jump-reverse" data-bottom="0" data-right="0" style={{ bottom: "0", right: "0" }}>
           <img src="/assets/img/shape/line_shape_5.png" alt="" loading="lazy" />
         </div>
         <div className="container">
@@ -175,7 +197,9 @@ export default function Home() {
               <div className="img-box3">
                 <div className="img1">
                   <img
-                    src="/assets/img/normal/about_2_1.jpg"
+                    src="/assets/img/normal/about_2_1.webp"
+                    srcSet="/assets/img/normal/about_2_1-480.webp 480w, /assets/img/normal/about_2_1-640.webp 640w, /assets/img/normal/about_2_1.webp 737w"
+                    sizes="(max-width: 767px) 92vw, 737px"
                     alt="AC technician repairing an outdoor air conditioner unit in Dubai"
                     width={737}
                     height={543}
@@ -183,7 +207,7 @@ export default function Home() {
                   />
                 </div>
                 <div className="img2">
-                  <img src="/assets/img/normal/about_2_2.jpg" alt="Technician checking an AC control panel" width={223} height={203} loading="lazy" />
+                  <img src="/assets/img/normal/about_2_2.webp" alt="Technician checking an AC control panel" width={223} height={203} loading="lazy" />
                 </div>
                 <div className="choose-box">
                   <div className="choose-box_number">24/7</div>
@@ -239,10 +263,10 @@ export default function Home() {
 
       {/* Service Area */}
       <section className="overflow-hidden space" id="service-sec" aria-labelledby="services-title">
-        <div className="shape-mockup" data-top="10%" data-left="7%">
+        <div className="shape-mockup" data-top="10%" data-left="7%" style={{ top: "10%", left: "7%" }}>
           <img src="/assets/img/shape/home_fan.svg" alt="" loading="lazy" />
         </div>
-        <div className="shape-mockup spin" data-bottom="6%" data-right="3%">
+        <div className="shape-mockup spin" data-bottom="6%" data-right="3%" style={{ bottom: "6%", right: "3%" }}>
           <img src="/assets/img/shape/shape_icon_1.svg" alt="" loading="lazy" />
         </div>
         <div className="container">
@@ -276,10 +300,10 @@ export default function Home() {
                     <div className="col-md-6 col-lg-4" key={s.href}>
                       <div
                         className={`service-box background-image${s.opensPopup ? " openFormButton" : ""}`}
-                        style={bg(`/assets/img/service/service_box_${s.n}.jpg`)}
+                        style={bg(`/assets/img/service/service_box_${s.n}.webp`)}
                       >
                         <div className="service-box_icon">
-                          <img src={`/assets/img/icon/service_box_${s.n}.svg`} alt="" />
+                          <img src={`/assets/img/icon/service_box_${s.n}.svg`} alt="" loading="lazy" />
                         </div>
                         <h3 className="box-title">
                           <a href={s.href}>{s.title}</a>
@@ -300,7 +324,7 @@ export default function Home() {
 
       {/* Project Area */}
       <section className="overflow-hidden space" aria-labelledby="projects-title">
-        <div className="shape-mockup d-none d-xl-block" data-top="-120px" data-left="0">
+        <div className="shape-mockup d-none d-xl-block" data-top="-120px" data-left="0" style={{ top: "-120px", left: "0" }}>
           <img src="/assets/img/shape/square_shape_1.jpg" alt="" loading="lazy" />
         </div>
         <div className="container">
@@ -341,10 +365,11 @@ export default function Home() {
                 <div className="project-grid">
                   <div className="project-grid_img">
                     <img
-                      src={`/assets/img/project/project_2_${p.n}.jpg`}
+                      src={`/assets/img/project/project_2_${p.n}.webp`}
                       alt={`${p.title} project by our Dubai AC technicians`}
                       width={387}
                       height={490}
+                      loading="lazy"
                     />
                   </div>
                   <div className="content-wrap">
@@ -412,7 +437,9 @@ export default function Home() {
             <div className="col-xl-6">
               <div className="why-img">
                 <img
-                  src="/assets/img/normal/why_choose.jpg"
+                  src="/assets/img/normal/why_choose.webp"
+                  srcSet="/assets/img/normal/why_choose-640.webp 640w, /assets/img/normal/why_choose.webp 1040w"
+                  sizes="(max-width: 1199px) 92vw, 600px"
                   alt="Experienced AC technician repairing a split air conditioner in a Dubai home"
                   width={1040}
                   height={708}

@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   });
 
   return [
-    page("", 1, ["/assets/img/hero/hero_bg_2_1.jpg", "/assets/img/normal/about_2_1.jpg"]),
+    page("", 1, ["/assets/img/hero/hero_bg_2_1.webp", "/assets/img/normal/about_2_1.webp"]),
     page("/services", 0.9),
     ...services.map((s) => page(`/services/${s.slug}`, 0.9, [s.image.src])),
     page("/areas", 0.8),

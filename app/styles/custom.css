@@ -888,7 +888,7 @@ a.contact-cards_item:hover {
   .hero-2 .themeholy-hero-bg {
     overflow: hidden;
   }
-  .hero-2 .themeholy-hero-bg img {
+  .hero-2 .themeholy-hero-bg .hero-overlay-img {
     height: calc(100% + 140px);
   }
 }
@@ -1610,4 +1610,55 @@ summary:focus-visible {
 .brand-intro {
   max-width: 640px;
   margin: 0 auto 40px;
+}
+
+/* ==========================================================================
+   Performance
+   ========================================================================== */
+
+/* Hero photo is a real <img> (discoverable + high priority for LCP) layered
+   under the theme's overlay art, both covering the slide. */
+.themeholy-hero-bg .hero-bg-img,
+.themeholy-hero-bg .hero-overlay-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-2 .themeholy-hero-bg .hero-bg-img {
+  object-position: center;
+}
+
+/* The mobile overlay is a left-hand crop of the artwork. */
+@media (max-width: 767px) {
+  .hero-2 .themeholy-hero-bg .hero-overlay-img {
+    object-position: left top;
+  }
+}
+
+/* Before the (deferred) slider script runs, show each carousel exactly as it
+   will look once initialised, so nothing shifts when it starts. */
+.themeholy-carousel:not(.slick-initialized) {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+
+.hero-slider-2:not(.slick-initialized) > .themeholy-hero-slide {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.hero-slider-2:not(.slick-initialized) > .themeholy-hero-slide:not(:first-child) {
+  display: none;
+}
+
+/* main.js adds .shape-mockup-wrap (position: relative) to each decorative
+   shape's parent, but only once it runs. Apply it from the start so the
+   shapes don't jump from the page top into place (layout shift). */
+:where(section, div, footer):has(> .shape-mockup) {
+  position: relative;
+  z-index: 2;
 }

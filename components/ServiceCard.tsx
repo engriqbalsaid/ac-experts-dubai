@@ -7,7 +7,7 @@ export default function ServiceCard({ service, index, headingLevel = "h3" }: { s
   return (
     <div
       className="service-box background-image h-100"
-      style={{ backgroundImage: `url(/assets/img/service/service_box_${(index % 4) + 1}.jpg)` }}
+      style={{ backgroundImage: `url(/assets/img/service/service_box_${(index % 4) + 1}.webp)` }}
     >
       <div className="service-box_icon">
         <img src={`/assets/img/icon/${service.icon}`} alt="" loading="lazy" />

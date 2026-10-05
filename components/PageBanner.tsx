@@ -7,7 +7,7 @@ type Crumb = { name: string; href: string };
 export default function PageBanner({
   title,
   crumbs,
-  image = "/assets/img/hero/hero_bg_2_2.jpg",
+  image = "/assets/img/hero/hero_bg_2_2.webp",
 }: {
   title: string;
   crumbs: Crumb[];

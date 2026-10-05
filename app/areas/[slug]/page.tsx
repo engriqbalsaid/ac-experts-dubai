@@ -66,7 +66,7 @@ export default async function AreaPage({ params }: PageProps<"/areas/[slug]">) {
         }}
       />
 
-      <PageBanner title={area.h1} crumbs={[{ name: "Areas", href: "/areas" }, { name: area.name, href: path }]} image="/assets/img/hero/hero_bg_2_3.jpg" />
+      <PageBanner title={area.h1} crumbs={[{ name: "Areas", href: "/areas" }, { name: area.name, href: path }]} image="/assets/img/hero/hero_bg_2_3.webp" />
 
       <section className="space detail-sec">
         <div className="container">

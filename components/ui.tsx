@@ -1,8 +1,5 @@
 // Small shared building blocks that follow the theme's markup.
 
-// Decorative spinning icon used in every eyebrow label; empty alt on purpose.
-export const TitleShape = () => <img className="spin" src="/assets/img/theme-img/title_shape_2.svg" alt="" />;
-
 export function SectionTitle({
   sub,
   title,
@@ -19,7 +16,6 @@ export function SectionTitle({
   return (
     <div className={`title-area${center ? " text-center" : ""} ${className}`.trim()}>
       <span className="sub-title">
-        <TitleShape />
         {sub}
       </span>
       <h2 className="sec-title" id={id}>

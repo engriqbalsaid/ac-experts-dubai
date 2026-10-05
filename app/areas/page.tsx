@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 export default function AreasPage() {
   return (
     <>
-      <PageBanner title="Areas We Serve in Dubai" crumbs={[{ name: "Areas", href: "/areas" }]} image="/assets/img/hero/hero_bg_2_3.jpg" />
+      <PageBanner title="Areas We Serve in Dubai" crumbs={[{ name: "Areas", href: "/areas" }]} image="/assets/img/hero/hero_bg_2_3.webp" />
 
       <section className="space" aria-labelledby="all-areas-title">
         <div className="container">
