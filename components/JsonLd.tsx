@@ -19,7 +19,7 @@ export default function JsonLd({ data }: { data: object }) {
 const telephone = site.phoneHref.replace("tel:", "");
 
 // Site-wide entities, rendered once in the root layout:
-//   AC Expert Dubai (HVACBusiness, the customer-facing brand)
+//   AC Experts Dubai (HVACBusiness, the customer-facing brand)
 //     └─ parentOrganization → Top Tier Technical Services LLC (Organization)
 // Page-level schemas (Service, FAQPage, BreadcrumbList) reference BUSINESS_ID.
 export function BusinessJsonLd() {
@@ -34,7 +34,7 @@ export function BusinessJsonLd() {
             name: site.name,
             description: site.description,
             url: site.url,
-            logo: `${site.url}/assets/img/logo-ac-expert.png`,
+            logo: `${site.url}/assets/img/logo-ac-experts.png`,
             image: `${site.url}/opengraph-image.jpg`,
             telephone,
             email: site.email,
@@ -80,7 +80,7 @@ export function BusinessJsonLd() {
             alternateName: site.operator.brand,
             url: site.operator.url,
             address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: site.country },
-            brand: { "@type": "Brand", name: site.name, logo: `${site.url}/assets/img/logo-ac-expert.png` },
+            brand: { "@type": "Brand", name: site.name, logo: `${site.url}/assets/img/logo-ac-experts.png` },
           },
           {
             "@type": "WebSite",

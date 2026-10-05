@@ -26,7 +26,7 @@ const bg = (src: string): CSSProperties => ({ backgroundImage: `url(${src})` });
 const heroSlides = [
   {
     bg: HERO_IMAGE,
-    sub: "AC Expert Dubai",
+    sub: "AC Experts Dubai",
     title: "AC Repair & Maintenance in ",
     accent: "Dubai",
     text: "Professional AC repair, maintenance, installation and cleaning for homes, villas, apartments and businesses across Dubai.",

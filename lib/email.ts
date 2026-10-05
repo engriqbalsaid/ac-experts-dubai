@@ -57,7 +57,7 @@ export async function sendEnquiryNotification(enquiry: EnquiryRow, siteUrl: stri
 
   const resend = new Resend(RESEND_API_KEY);
   const { error } = await resend.emails.send({
-    from: `AC Expert Dubai <${RESEND_FROM_EMAIL}>`,
+    from: `AC Experts Dubai <${RESEND_FROM_EMAIL}>`,
     to: [NOTIFY_EMAIL || DEFAULT_NOTIFY_EMAIL],
     replyTo: enquiry.email ?? undefined,
     subject: `New AC enquiry: ${enquiry.name} – ${enquiry.service ?? "General enquiry"}`,

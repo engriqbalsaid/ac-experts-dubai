@@ -3,15 +3,15 @@
 
 export const site = {
   // Customer-facing specialist brand.
-  name: "AC Expert Dubai",
-  url: "https://acexpertdubai.com",
-  title: "AC Repair & Maintenance in Dubai | AC Expert Dubai",
+  name: "AC Experts Dubai",
+  url: "https://acexpertsdubai.com",
+  title: "AC Repair & Maintenance in Dubai | AC Experts Dubai",
   description:
     "AC repair, maintenance, installation and cleaning for homes and businesses across Dubai. Trained technicians, available 24/7. Call +971 52 440 9422.",
   phone: "+971 52 440 9422",
   phoneHref: "tel:+971524409422",
   whatsapp: "https://wa.me/971528277836",
-  email: "info@acexpertdubai.com",
+  email: "info@acexpertsdubai.com",
   city: "Dubai",
   country: "AE",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dubai",

@@ -1,4 +1,4 @@
-"""Generate AC Expert Dubai logo concepts as pure-vector SVG (text outlined)."""
+"""Generate AC Experts Dubai logo concepts as pure-vector SVG (text outlined)."""
 import math
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -103,12 +103,12 @@ ICONS = {"snowflake": icon_snowflake, "cool-air": icon_cool_air, "ring": icon_ri
 # ---------- Lockups ----------
 
 def lockup(icon_fn, dark_bg=False):
-    """Horizontal logo: icon + 'AC EXPERT' / '— DUBAI —'. Returns (svg, w, h)."""
+    """Horizontal logo: icon + 'AC EXPERTS' / '— DUBAI —'. Returns (svg, w, h)."""
     title_color = WHITE if dark_bg else NAVY
     h = 100
     gap = 22
     tx = 100 + gap
-    d1, w1 = text_path("AC EXPERT", "black", 50, tx, 56, tracking=0.01)
+    d1, w1 = text_path("AC EXPERTS", "black", 50, tx, 56, tracking=0.01)
     # 'DUBAI' centred under the title with rules either side
     sub_size = 21
     _, wsub = text_path("DUBAI", "bold", sub_size, 0, 0, tracking=0.42)
@@ -121,8 +121,8 @@ def lockup(icon_fn, dark_bg=False):
     )
     w = tx + w1 + 2
     svg = (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h}" width="{w:.0f}" height="{h}" role="img" aria-label="AC Expert Dubai">'
-        f"<title>AC Expert Dubai</title>"
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h}" width="{w:.0f}" height="{h}" role="img" aria-label="AC Experts Dubai">'
+        f"<title>AC Experts Dubai</title>"
         f"{icon_fn()}"
         f'<path d="{d1}" fill="{title_color}"/>'
         f'<path d="{d2}" fill="{ORANGE}"/>'
@@ -133,7 +133,7 @@ def lockup(icon_fn, dark_bg=False):
 
 def icon_svg(icon_fn):
     return (
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="AC Expert Dubai">'
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="AC Experts Dubai">'
         f"{icon_fn()}</svg>"
     )
 

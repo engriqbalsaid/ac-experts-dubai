@@ -2,8 +2,8 @@ import { NextResponse, type NextRequest } from "next/server";
 import { site } from "@/lib/site";
 
 // Keeps Google on the one real domain:
-// - www.acexpertdubai.com and the old acexpertsdubai.com domain 301-redirect
-//   to https://acexpertdubai.com (same path).
+// - www.acexpertsdubai.com and acexpertdubai.com (no "s") 301-redirect
+//   to https://acexpertsdubai.com (same path).
 // - Any other host (e.g. the Hostinger *.hostingersite.com preview address,
 //   localhost) is served with "noindex" so it never appears in search.
 //   Every page's canonical tag also points at the real domain.
@@ -11,8 +11,8 @@ import { site } from "@/lib/site";
 const CANONICAL = new URL(site.url);
 const REDIRECT_HOSTS = new Set([
   `www.${CANONICAL.hostname}`,
-  "acexpertsdubai.com",
-  "www.acexpertsdubai.com",
+  "acexpertdubai.com",
+  "www.acexpertdubai.com",
 ]);
 
 export function proxy(request: NextRequest) {

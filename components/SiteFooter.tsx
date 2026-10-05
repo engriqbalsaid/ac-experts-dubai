@@ -14,7 +14,7 @@ export default function SiteFooter() {
               <div className="col-md-6 col-xl-3">
                 <div className="footer-widget">
                   <div className="footer-logo">
-                    <img src="/assets/img/logo-ac-expert-white.svg" alt={`${site.name} logo`} width={393} height={100} loading="lazy" className="brand-logo" />
+                    <img src="/assets/img/logo-ac-experts-white.svg" alt={`${site.name} logo`} width={421} height={100} loading="lazy" className="brand-logo" />
                   </div>
                   {/* The operator is named and linked once here (repeated footer
                       links to the same site add nothing for SEO). */}
