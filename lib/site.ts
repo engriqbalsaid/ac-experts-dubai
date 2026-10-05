@@ -2,21 +2,28 @@
 // structured data (JSON-LD), sitemap and robots so they never drift apart.
 
 export const site = {
-  name: "Top Tier Technical Services",
-  shortName: "AC Expert Dubai",
-  url: "https://acexpertsdubai.com",
-  title: "AC Repair & Maintenance in Dubai | Top Tier Technical Services",
+  // Customer-facing specialist brand.
+  name: "AC Expert Dubai",
+  url: "https://acexpertdubai.com",
+  title: "AC Repair & Maintenance in Dubai | AC Expert Dubai",
   description:
-    "Affordable AC repair, maintenance, installation and cleaning in Dubai. 12+ years of experience, trained technicians and fast service. Call +971 52 440 9422.",
+    "AC repair, maintenance, installation and cleaning for homes and businesses across Dubai. Trained technicians, available 24/7. Call +971 52 440 9422.",
   phone: "+971 52 440 9422",
   phoneHref: "tel:+971524409422",
   whatsapp: "https://wa.me/971528277836",
+  // TODO: switch to a branded mailbox (e.g. info@acexpertdubai.com) once it exists.
   email: "info@toptiertechservices.com",
   city: "Dubai",
   country: "AE",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dubai",
-  parentSite: "https://toptiertechservices.com",
-  yearsExperience: 12,
+  // Open around the clock (confirmed by the business).
+  hours: "24/7",
+  // The legal entity that operates the brand.
+  operator: {
+    name: "Top Tier Technical Services LLC",
+    brand: "Top Tier Technical Services",
+    url: "https://www.toptiertechservices.com",
+  },
 };
 
 // Cards in the home page services slider; each links to its service page.

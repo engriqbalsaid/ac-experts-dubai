@@ -1530,8 +1530,12 @@ summary:focus-visible {
   text-underline-offset: 3px;
 }
 
-.footer-partner a {
+.footer-partner a,
+.footer-text a.footer-operator {
   color: var(--white-color);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .footer-partner a:hover {
@@ -1603,4 +1607,9 @@ summary:focus-visible {
   .partner-box_list {
     grid-template-columns: 1fr;
   }
+}
+
+.brand-intro {
+  max-width: 640px;
+  margin: 0 auto 40px;
 }

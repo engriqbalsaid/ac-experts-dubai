@@ -5,7 +5,7 @@
 
 import { site } from "@/lib/site";
 
-export const partnerUrl = (path = "") => `${site.parentSite.replace(/\/$/, "")}${path}`;
+export const partnerUrl = (path = "") => `${site.operator.url.replace(/\/$/, "")}${path}`;
 
 export type PartnerNote = { before: string; anchor: string; after: string; path: string };
 

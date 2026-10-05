@@ -26,53 +26,53 @@ const bg = (src: string): CSSProperties => ({ backgroundImage: `url(${src})` });
 const heroSlides = [
   {
     bg: HERO_IMAGE,
-    sub: "Where you can find",
-    title: "Best Affordable AC Maintenance Services in ",
+    sub: "AC Expert Dubai",
+    title: "AC Repair & Maintenance in ",
     accent: "Dubai",
-    text: "Discover top-notch AC maintenance services in Dubai that won’t break the bank. Our affordable solutions keep your cooling system running efficiently all year round.",
+    text: "Professional AC repair, maintenance, installation and cleaning for homes, villas, apartments and businesses across Dubai.",
     cta: "Book A Technician",
   },
   {
     bg: "/assets/img/hero/hero_bg_2_2.jpg",
-    sub: "We Have",
-    title: "Exceptional Air Conditioning Maintenance ",
-    accent: "Services",
-    text: "Premier air conditioning maintenance in Dubai by skilled professionals. We keep your AC system in peak condition for optimal performance and comfort.",
-    cta: "Contact Us Now",
+    sub: "AC Maintenance",
+    title: "AC Maintenance That Prevents ",
+    accent: "Breakdowns",
+    text: "Filter, coil and drain cleaning, gas checks and full system tune-ups to keep your AC efficient through Dubai's long summer.",
+    cta: "Book A Service",
   },
   {
     bg: "/assets/img/hero/hero_bg_2_3.jpg",
-    sub: "We Have An",
-    title: "Expert Team For AC Maintenance ",
-    accent: "Service",
-    text: "From installing a new air conditioning system to repairing and maintaining your equipment, our experienced team handles it all.",
-    cta: "Book A Technician",
+    sub: "AC Installation",
+    title: "AC Installation Done ",
+    accent: "Properly",
+    text: "Split, ducted and window AC installation with correct sizing, neat piping and leak testing before we leave.",
+    cta: "Get A Quote",
   },
 ];
 
 const features = [
   {
     icon: "feature_card_1.svg",
-    title: "Fast and Effective",
-    text: "Rapid, efficient air conditioning service from our expert team. Quick, reliable repairs and maintenance keep your AC running smoothly.",
+    title: "Clear Diagnosis First",
+    text: "Our technician checks the AC system, identifies the fault and explains the repair and the price before any work begins.",
   },
   {
     icon: "feature_card_2.svg",
     title: "Trained AC Technicians",
-    text: "Our trained AC technicians bring extensive knowledge and skills to every job, ensuring precise and reliable service for your air conditioning needs.",
+    text: "Experienced with split, ducted, cassette and central AC systems from all major brands, in homes and commercial properties.",
   },
   {
     icon: "feature_card_3.svg",
-    title: "Fixing and Installation",
-    text: "Specialists in both repairing and installing air conditioning systems, we provide complete solutions for all your AC needs.",
+    title: "Available 24/7",
+    text: "Call or WhatsApp any time, day or night. We're available around the clock for AC breakdowns across Dubai.",
   },
 ];
 
 const projects = [
   { n: 1, sub: "Cleaning", title: "AC Dust Cleaning", text: "Deep cleaning of filters, coils and vents for fresher, healthier air." },
   { n: 2, sub: "Installation", title: "AC Installation", text: "Neat, efficient installation of new split and ducted AC units." },
-  { n: 3, sub: "Maintenance", title: "AC Checking", text: "Full system inspection to catch problems before they become costly." },
-  { n: 4, sub: "Repair", title: "AC Repairing", text: "Fast diagnosis and repair to get your cooling back on track." },
+  { n: 3, sub: "Maintenance", title: "AC Inspection & Diagnosis", text: "Full system inspection to catch problems before they become costly." },
+  { n: 4, sub: "Repair", title: "AC Repair", text: "Fast diagnosis and repair to get your cooling back on track." },
 ];
 
 export default function Home() {
@@ -144,7 +144,10 @@ export default function Home() {
           <img src="/assets/img/shape/man_shape_3.png" alt="" loading="lazy" />
         </div>
         <div className="container">
-          <SectionTitle sub="Our Features" title="Why Dubai Trusts Our AC Specialists" id="features-title" center />
+          <SectionTitle sub={site.name} title={`Specialist AC Services Operated by ${site.operator.name}`} id="features-title" center className="mb-3" />
+          <p className="text-center brand-intro">
+            We provide AC repair, maintenance, installation, cleaning and HVAC services for homes and businesses across {site.city}.
+          </p>
           <div className="row g-4">
             {features.map((f) => (
               <div className="col-lg-4 d-flex" key={f.icon}>
@@ -183,9 +186,9 @@ export default function Home() {
                   <img src="/assets/img/normal/about_2_2.jpg" alt="Technician checking an AC control panel" width={223} height={203} loading="lazy" />
                 </div>
                 <div className="choose-box">
-                  <div className="choose-box_number">{site.yearsExperience}</div>
+                  <div className="choose-box_number">24/7</div>
                   <span className="choose-box_text">
-                    Years Experience <br /> Maintenance Services
+                    AC Support <br /> Across Dubai
                   </span>
                 </div>
               </div>
@@ -198,9 +201,9 @@ export default function Home() {
                 )}
               </p>
               <p className="mb-30">
-                We&apos;re the air conditioning team of{" "}
+                {site.name} is operated by{" "}
                 <a href={partnerUrl()} target="_blank" rel="noopener" className="inline-link">
-                  Top Tier Technical Services
+                  {site.operator.name}
                 </a>
                 , which also provides electrical, plumbing and complete property maintenance across Dubai.
               </p>
@@ -211,7 +214,7 @@ export default function Home() {
                   </div>
                   <div className="media-body">
                     <h3 className="about-feature_title">Quality Workmanship</h3>
-                    <p className="about-feature_text">Every job is done carefully, following proven best practices.</p>
+                    <p className="about-feature_text">Every job is tested before we leave, and we explain exactly what was done.</p>
                   </div>
                 </div>
                 <div className="about-feature">
@@ -367,7 +370,7 @@ export default function Home() {
             <div className="col-xl-6">
               <SectionTitle
                 sub="Why Choose Us"
-                title={`Over ${site.yearsExperience} Years of Experience in Air Conditioning Services`}
+                title={`Why Homes and Businesses Choose ${site.name}`}
                 id="why-title"
                 className="mb-30"
               />
@@ -384,7 +387,7 @@ export default function Home() {
                     </div>
                     <div className="media-body">
                       <h3 className="why-feature_title">Experienced Team</h3>
-                      <p className="why-feature_text">Skilled AC professionals with years of expertise.</p>
+                      <p className="why-feature_text">Trained technicians who specialise in air conditioning.</p>
                     </div>
                   </div>
                   <div className="why-feature">
@@ -392,14 +395,14 @@ export default function Home() {
                       <img src="/assets/img/icon/why_feature_2.svg" alt="" loading="lazy" />
                     </div>
                     <div className="media-body">
-                      <h3 className="why-feature_title">Good Quality Work</h3>
-                      <p className="why-feature_text">Top-notch quality on every air conditioning project.</p>
+                      <h3 className="why-feature_title">Tested Before We Leave</h3>
+                      <p className="why-feature_text">Every repair and service is checked, with a clear explanation of the work done.</p>
                     </div>
                   </div>
                 </div>
                 <div className="choose-box">
-                  <div className="choose-box_number">24</div>
-                  <span className="choose-box_text">Hours Support</span>
+                  <div className="choose-box_number">24/7</div>
+                  <span className="choose-box_text">AC Support</span>
                   <a href={WHATSAPP} className="themeholy-btn">
                     Contact Us Now
                   </a>

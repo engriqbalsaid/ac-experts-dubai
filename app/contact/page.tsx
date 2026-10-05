@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Contact Us | Book an AC Technician in Dubai",
+  title: "Contact AC Expert Dubai | Book an AC Technician",
   description: `Contact ${site.name} for AC repair, maintenance and installation in Dubai. Call ${site.phone}, WhatsApp us or send an enquiry for a free quote.`,
   path: "/contact",
 });

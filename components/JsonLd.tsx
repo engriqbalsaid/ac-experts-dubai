@@ -3,6 +3,7 @@ import { areas } from "@/lib/areas";
 import { site } from "@/lib/site";
 
 export const BUSINESS_ID = `${site.url}/#business`;
+export const OPERATOR_ID = `${site.operator.url}/#organization`;
 
 // Renders any schema.org object as a JSON-LD script tag. `<` is escaped so a
 // string in the data can never close the script element.
@@ -17,7 +18,9 @@ export default function JsonLd({ data }: { data: object }) {
 
 const telephone = site.phoneHref.replace("tel:", "");
 
-// Site-wide business + website entities, rendered once in the root layout.
+// Site-wide entities, rendered once in the root layout:
+//   AC Expert Dubai (HVACBusiness, the customer-facing brand)
+//     └─ parentOrganization → Top Tier Technical Services LLC (Organization)
 // Page-level schemas (Service, FAQPage, BreadcrumbList) reference BUSINESS_ID.
 export function BusinessJsonLd() {
   return (
@@ -29,8 +32,6 @@ export function BusinessJsonLd() {
             "@type": "HVACBusiness",
             "@id": BUSINESS_ID,
             name: site.name,
-            alternateName: site.shortName,
-            sameAs: [site.parentSite],
             description: site.description,
             url: site.url,
             logo: `${site.url}/assets/img/logo-ac-expert.png`,
@@ -38,6 +39,14 @@ export function BusinessJsonLd() {
             telephone,
             email: site.email,
             address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: site.country },
+            // Open 24/7.
+            openingHoursSpecification: {
+              "@type": "OpeningHoursSpecification",
+              dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+              opens: "00:00",
+              closes: "23:59",
+            },
+            parentOrganization: { "@id": OPERATOR_ID },
             areaServed: [
               { "@type": "City", name: site.city },
               ...areas.map((a) => ({ "@type": "Place", name: `${a.name}, ${site.city}` })),
@@ -47,6 +56,12 @@ export function BusinessJsonLd() {
               telephone,
               contactType: "customer service",
               areaServed: site.country,
+              hoursAvailable: {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                opens: "00:00",
+                closes: "23:59",
+              },
               availableLanguage: ["English"],
             },
             hasOfferCatalog: {
@@ -57,6 +72,15 @@ export function BusinessJsonLd() {
                 itemOffered: { "@type": "Service", name: s.h1, url: `${site.url}/services/${s.slug}` },
               })),
             },
+          },
+          {
+            "@type": "Organization",
+            "@id": OPERATOR_ID,
+            name: site.operator.name,
+            alternateName: site.operator.brand,
+            url: site.operator.url,
+            address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: site.country },
+            brand: { "@type": "Brand", name: site.name, logo: `${site.url}/assets/img/logo-ac-expert.png` },
           },
           {
             "@type": "WebSite",

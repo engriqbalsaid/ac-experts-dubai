@@ -39,7 +39,6 @@ export const services: Service[] = [
     keywords: [
       "ac repair dubai",
       "ac repair service dubai",
-      "best ac repair dubai",
       "ac repair company in dubai",
       "home ac repair dubai",
       "air conditioner repair",
@@ -49,7 +48,7 @@ export const services: Service[] = [
     image: { ...img.hero1, alt: "AC technician repairing a split air conditioner in a Dubai home" },
     cardText: "Fast diagnosis and repair for breakdowns, weak cooling, noises and electrical faults.",
     intro: [
-      "When your air conditioner stops cooling in the Dubai heat, you need a fix the same day, not next week. Our AC repair service sends trained technicians to homes, villas, apartments and offices across Dubai to diagnose the fault and repair it on the spot wherever possible.",
+      "When your air conditioner stops cooling in the Dubai heat, you need it fixed quickly. Our AC repair service sends trained technicians to homes, villas, apartments and offices across Dubai to diagnose the fault and repair it on the spot wherever possible.",
       "We repair every common AC type, including split, window, ducted, cassette and central systems, from all major brands. Whether it's a house AC repair or a commercial unit, you get an upfront explanation of the problem before any work starts.",
     ],
     includesTitle: "AC problems we fix",
@@ -74,8 +73,8 @@ export const services: Service[] = [
       {
         heading: "Why choose us as your AC repair company in Dubai",
         body: [
-          "With over 12 years of experience, our air conditioning technicians have seen almost every fault Dubai's climate can cause. We focus on fixing the root cause, not just the symptom, so the same problem doesn't come back a week later.",
-          "We give transparent pricing, arrive when we say we will, and treat your home with care. To stop the same fault coming back, we also recommend routine maintenance every few months. It's why so many customers call us first when they search for the best AC repair in Dubai.",
+          "Our air conditioning technicians have seen almost every fault Dubai's climate can cause. We focus on fixing the root cause, not just the symptom, so the same problem doesn't come back a week later.",
+          "We give transparent pricing, arrive when we say we will, and treat your home with care. To stop the same fault coming back, we also recommend routine maintenance every few months. Our focus is on diagnosing the cause of the problem and providing a reliable repair that lasts.",
         ],
       },
     ],
@@ -85,8 +84,8 @@ export const services: Service[] = [
         a: "The cost depends on the fault, the type of AC and whether any parts are needed. Our technician inspects the unit first and gives you a clear price before starting any work, so there are no surprises. Contact us for a free quote.",
       },
       {
-        q: "Can you repair my AC on the same day?",
-        a: "In most cases, yes. Our technicians carry common spare parts, so many repairs are finished during the first visit. If a specific part must be ordered, we'll let you know the timeline.",
+        q: "How quickly can you repair my AC?",
+        a: "Call or WhatsApp us any time and we'll arrange the earliest available visit. Our technicians carry common spare parts, so many repairs can be completed during the first visit. If a specific part must be ordered, we'll tell you how long it will take.",
       },
       {
         q: "Which AC brands do you repair?",
@@ -512,7 +511,7 @@ export const services: Service[] = [
       {
         heading: "Why choose our HVAC service company",
         body: [
-          "With more than 12 years in the UAE market, we combine experienced HVAC technicians, transparent pricing and fast response times. We explain every recommendation clearly, so you only pay for work that's actually needed.",
+          "We combine trained HVAC technicians, transparent pricing and fast response times. We explain every recommendation clearly, so you only pay for work that's actually needed.",
         ],
       },
     ],
@@ -527,7 +526,7 @@ export const services: Service[] = [
       },
       {
         q: "Are your HVAC technicians experienced?",
-        a: "Yes. Our team has over 12 years of experience with residential and commercial HVAC systems in the UAE.",
+        a: "Yes. Our HVAC technicians are trained on residential and commercial systems, from split units to central plant.",
       },
     ],
     related: ["central-ac-chiller-services-dubai", "ac-installation-dubai", "ac-annual-maintenance-contract-dubai"],

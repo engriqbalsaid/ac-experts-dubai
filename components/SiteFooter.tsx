@@ -14,10 +14,14 @@ export default function SiteFooter() {
               <div className="col-md-6 col-xl-3">
                 <div className="footer-widget">
                   <div className="footer-logo">
-                    <img src="/assets/img/logo-ac-expert-white.svg" alt={`${site.shortName} logo`} width={393} height={100} loading="lazy" className="brand-logo" />
+                    <img src="/assets/img/logo-ac-expert-white.svg" alt={`${site.name} logo`} width={393} height={100} loading="lazy" className="brand-logo" />
                   </div>
                   <p className="footer-text">
-                    {site.shortName} is a specialist AC service brand operated by {site.name}, providing AC repair, maintenance, installation and cleaning for homes and businesses across {site.city}.
+                    {site.name} is a specialist air conditioning service brand operated by{" "}
+                    <a href={partnerUrl()} target="_blank" rel="noopener" className="footer-operator">
+                      {site.operator.name}
+                    </a>{" "}
+                    in {site.city}, providing AC repair, maintenance, installation and cleaning for homes and businesses.
                   </p>
                   <p className="footer-text footer-partner">
                     Need electrical, plumbing or full property maintenance? Visit{" "}
@@ -94,7 +98,11 @@ export default function SiteFooter() {
         <div className="copyright-wrap">
           <div className="container">
             <p className="copyright-text">
-              Copyright <i className="fal fa-copyright"></i> {new Date().getFullYear()} <a href={site.parentSite}>{site.name}</a>. All Rights Reserved.
+              Copyright <i className="fal fa-copyright"></i> {new Date().getFullYear()} {site.name}. Operated by{" "}
+              <a href={partnerUrl()} target="_blank" rel="noopener">
+                {site.operator.name}
+              </a>
+              . All Rights Reserved.
             </p>
           </div>
         </div>
