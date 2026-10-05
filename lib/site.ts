@@ -11,8 +11,7 @@ export const site = {
   phone: "+971 52 440 9422",
   phoneHref: "tel:+971524409422",
   whatsapp: "https://wa.me/971528277836",
-  // TODO: switch to a branded mailbox (e.g. info@acexpertdubai.com) once it exists.
-  email: "info@toptiertechservices.com",
+  email: "info@acexpertdubai.com",
   city: "Dubai",
   country: "AE",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dubai",
