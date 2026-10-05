@@ -14,7 +14,7 @@ export default function SiteFooter() {
               <div className="col-md-6 col-xl-3">
                 <div className="footer-widget">
                   <div className="footer-logo">
-                    <img src="/assets/img/logo.png" alt={`${site.name} logo`} width={106} height={78} loading="lazy" />
+                    <img src="/assets/img/logo-ac-experts-white.svg" alt={`${site.shortName} logo`} width={421} height={100} loading="lazy" className="brand-logo" />
                   </div>
                   <p className="footer-text">
                     {site.name} provides affordable AC repair, maintenance, installation and cleaning for homes and businesses across {site.city}.

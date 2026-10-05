@@ -46,7 +46,7 @@ export default function SiteHeader() {
           </button>
           <div className="mobile-logo">
             <a href="/">
-              <img src="/assets/img/logo.png" alt={`${site.name} logo`} width={106} height={78} />
+              <img src="/assets/img/logo-ac-experts.svg" alt={`${site.shortName} logo`} width={421} height={100} className="brand-logo" />
             </a>
           </div>
           <div className="themeholy-mobile-menu">
@@ -64,7 +64,7 @@ export default function SiteHeader() {
               <div className="col-auto">
                 <div className="header-logo">
                   <a href="/">
-                    <img src="/assets/img/logo.png" alt={`${site.name} logo`} width={106} height={78} />
+                    <img src="/assets/img/logo-ac-experts.svg" alt={`${site.shortName} logo`} width={421} height={100} className="brand-logo" />
                   </a>
                 </div>
               </div>

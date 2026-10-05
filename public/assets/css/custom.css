@@ -1222,11 +1222,11 @@ a.contact-cards_item:hover {
 
 /* The logo's light diagonal panel was a % of the screen width and covered
    the first contact item ("Call Us Any Time"). It now ends 54px after the
-   logo at every breakpoint: container offset + 12px padding + 106px logo + 54px.
+   logo at every breakpoint: container offset + 12px padding + 219px logo + 54px.
    (Header container: 960px < 1200px, 1140px < 1300px, then up to 1550px.) */
 @media (min-width: 992px) {
   .header-layout1 .logo-bg {
-    width: calc((100vw - 960px) / 2 + 172px);
+    width: calc((100vw - 960px) / 2 + 285px);
   }
   .themeholy-header .menu-top {
     margin-left: 40px;
@@ -1235,13 +1235,13 @@ a.contact-cards_item:hover {
 
 @media (min-width: 1200px) {
   .header-layout1 .logo-bg {
-    width: calc((100vw - 1140px) / 2 + 172px);
+    width: calc((100vw - 1140px) / 2 + 285px);
   }
 }
 
 @media (min-width: 1300px) {
   .header-layout1 .logo-bg {
-    width: calc(max(0px, (100vw - 1550px) / 2) + 172px);
+    width: calc(max(0px, (100vw - 1550px) / 2) + 285px);
   }
 }
 
@@ -1348,13 +1348,30 @@ a.contact-cards_item:hover {
   border-radius: var(--radius-sm);
 }
 
-.footer-logo img {
-  max-height: 64px;
+/* AC Experts Dubai logo (SVG, 421x100). */
+.header-logo img.brand-logo,
+.header-layout1 .header-logo img.brand-logo {
   width: auto;
+  height: 52px;
+  max-width: none;
+}
+
+.mobile-logo img.brand-logo {
+  width: auto;
+  height: 44px;
+}
+
+@media (max-width: 991px) {
+  .header-logo img.brand-logo,
+  .header-layout1 .header-logo img.brand-logo {
+    height: 42px;
+  }
+}
+
+.footer-logo img.brand-logo {
+  width: auto;
+  height: 46px;
   margin-bottom: 18px;
-  padding: 6px 8px;
-  border-radius: var(--radius-sm);
-  background: var(--white-color);
 }
 
 .copyright-text {
