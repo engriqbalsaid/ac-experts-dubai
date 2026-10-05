@@ -3,7 +3,7 @@
 
 export const site = {
   name: "Top Tier Technical Services",
-  shortName: "AC Experts Dubai",
+  shortName: "AC Expert Dubai",
   url: "https://acexpertsdubai.com",
   title: "AC Repair & Maintenance in Dubai | Top Tier Technical Services",
   description:

@@ -14,10 +14,10 @@ export default function SiteFooter() {
               <div className="col-md-6 col-xl-3">
                 <div className="footer-widget">
                   <div className="footer-logo">
-                    <img src="/assets/img/logo-ac-experts-white.svg" alt={`${site.shortName} logo`} width={421} height={100} loading="lazy" className="brand-logo" />
+                    <img src="/assets/img/logo-ac-expert-white.svg" alt={`${site.shortName} logo`} width={393} height={100} loading="lazy" className="brand-logo" />
                   </div>
                   <p className="footer-text">
-                    {site.name} provides affordable AC repair, maintenance, installation and cleaning for homes and businesses across {site.city}.
+                    {site.shortName} is a specialist AC service brand operated by {site.name}, providing AC repair, maintenance, installation and cleaning for homes and businesses across {site.city}.
                   </p>
                   <p className="footer-text footer-partner">
                     Need electrical, plumbing or full property maintenance? Visit{" "}

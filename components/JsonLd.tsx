@@ -33,7 +33,7 @@ export function BusinessJsonLd() {
             sameAs: [site.parentSite],
             description: site.description,
             url: site.url,
-            logo: `${site.url}/assets/img/logo-ac-experts.png`,
+            logo: `${site.url}/assets/img/logo-ac-expert.png`,
             image: `${site.url}/opengraph-image.jpg`,
             telephone,
             email: site.email,
