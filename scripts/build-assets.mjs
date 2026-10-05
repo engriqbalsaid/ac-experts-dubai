@@ -126,20 +126,34 @@ fs.writeFileSync(r("app/styles/site.css"), css);
 const stubs = `;(function($){var noop=function(){return this};["magnificPopup","counterUp","isotope","imagesLoaded","slider","waypoint"].forEach(function(k){if(!$.fn[k])$.fn[k]=noop;});})(jQuery);`;
 
 // Accessibility: slick marks off-screen slides aria-hidden but leaves their
-// links focusable. Keep hidden slides (and their links) out of the tab order.
-const slickA11y = `;(function($){
-  function fix(slider){
-    $(slider).find(".slick-slide").each(function(){
-      var hidden = this.getAttribute("aria-hidden") === "true";
-      this.removeAttribute("tabindex");
-      $(this).find("a, button, input, select, textarea").each(function(){
-        if (hidden) this.setAttribute("tabindex", "-1"); else this.removeAttribute("tabindex");
-      });
-    });
+// links focusable. Whenever a slide's aria-hidden changes (watched directly, so
+// there's no gap during fade transitions), make hidden slides inert and take
+// their links out of the tab order.
+const slickA11y = `;(function(){
+  var FOCUSABLE = "a, button, input, select, textarea, [tabindex]";
+  function fixSlide(slide){
+    var hidden = slide.getAttribute("aria-hidden") === "true";
+    if (slide.getAttribute("tabindex") !== null) slide.removeAttribute("tabindex");
+    if (hidden) slide.setAttribute("inert", ""); else slide.removeAttribute("inert");
+    var els = slide.querySelectorAll(FOCUSABLE);
+    for (var i = 0; i < els.length; i++) {
+      if (hidden) els[i].setAttribute("tabindex", "-1");
+      else if (els[i].getAttribute("tabindex") === "-1") els[i].removeAttribute("tabindex");
+    }
   }
-  $(".slick-initialized").each(function(){ fix(this); });
-  $(document).on("init reInit afterChange setPosition breakpoint", ".slick-slider", function(){ fix(this); });
-})(jQuery);`;
+  function fixAll(root){
+    var slides = (root || document).querySelectorAll(".slick-slide");
+    for (var i = 0; i < slides.length; i++) fixSlide(slides[i]);
+  }
+  fixAll();
+  new MutationObserver(function(muts){
+    for (var i = 0; i < muts.length; i++) {
+      var t = muts[i].target;
+      if (muts[i].type === "attributes" && t.classList && t.classList.contains("slick-slide")) fixSlide(t);
+      else if (muts[i].type === "childList") fixAll(t.closest ? t.closest(".slick-slider") || t : t);
+    }
+  }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["aria-hidden", "tabindex"] });
+})();`;
 
 const js = [
   read("site-assets/js/vendor/jquery-3.6.0.min.js"),

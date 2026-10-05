@@ -896,16 +896,28 @@
     
 })(jQuery);
 ;
-;(function($){
-  function fix(slider){
-    $(slider).find(".slick-slide").each(function(){
-      var hidden = this.getAttribute("aria-hidden") === "true";
-      this.removeAttribute("tabindex");
-      $(this).find("a, button, input, select, textarea").each(function(){
-        if (hidden) this.setAttribute("tabindex", "-1"); else this.removeAttribute("tabindex");
-      });
-    });
+;(function(){
+  var FOCUSABLE = "a, button, input, select, textarea, [tabindex]";
+  function fixSlide(slide){
+    var hidden = slide.getAttribute("aria-hidden") === "true";
+    if (slide.getAttribute("tabindex") !== null) slide.removeAttribute("tabindex");
+    if (hidden) slide.setAttribute("inert", ""); else slide.removeAttribute("inert");
+    var els = slide.querySelectorAll(FOCUSABLE);
+    for (var i = 0; i < els.length; i++) {
+      if (hidden) els[i].setAttribute("tabindex", "-1");
+      else if (els[i].getAttribute("tabindex") === "-1") els[i].removeAttribute("tabindex");
+    }
   }
-  $(".slick-initialized").each(function(){ fix(this); });
-  $(document).on("init reInit afterChange setPosition breakpoint", ".slick-slider", function(){ fix(this); });
-})(jQuery);
+  function fixAll(root){
+    var slides = (root || document).querySelectorAll(".slick-slide");
+    for (var i = 0; i < slides.length; i++) fixSlide(slides[i]);
+  }
+  fixAll();
+  new MutationObserver(function(muts){
+    for (var i = 0; i < muts.length; i++) {
+      var t = muts[i].target;
+      if (muts[i].type === "attributes" && t.classList && t.classList.contains("slick-slide")) fixSlide(t);
+      else if (muts[i].type === "childList") fixAll(t.closest ? t.closest(".slick-slider") || t : t);
+    }
+  }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["aria-hidden", "tabindex"] });
+})();
