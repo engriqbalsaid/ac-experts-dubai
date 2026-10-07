@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
   // Inline the CSS (one trimmed file, ~20 KB compressed) into each page's HTML.
   // Removes the render-blocking CSS request on first visits from search.
   experimental: { inlineCss: true },
+  // Addresses from the old acexpertsdubai.com site, so links and Google's old
+  // entries land on the new pages instead of a 404.
+  async redirects() {
+    return [
+      { source: "/index.html", destination: "/", permanent: true },
+      { source: "/index.php", destination: "/", permanent: true },
+      { source: "/thank-you.html", destination: "/contact", permanent: true },
+      { source: "/error.html", destination: "/contact", permanent: true },
+      { source: "/mail.php", destination: "/contact", permanent: true },
+    ];
+  },
   async headers() {
     return [
       { source: "/assets/:path*", headers: [{ key: "Cache-Control", value: YEAR }] },
