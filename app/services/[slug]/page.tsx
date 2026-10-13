@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
     description: service.metaDescription,
     path: `/services/${service.slug}`,
     keywords: service.keywords,
+    image: service.image,
   });
 }
 

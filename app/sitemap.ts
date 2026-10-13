@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { areas } from "@/lib/areas";
+import { areas, getAreaPhoto } from "@/lib/areas";
 import { services } from "@/lib/services";
 import { site } from "@/lib/site";
 
@@ -18,7 +18,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/services", 0.9),
     ...services.map((s) => page(`/services/${s.slug}`, 0.9, [s.image.src])),
     page("/areas", 0.8),
-    ...areas.map((a) => page(`/areas/${a.slug}`, 0.8)),
+    ...areas.map((a) => {
+      const photo = getAreaPhoto(a);
+      return page(`/areas/${a.slug}`, 0.8, photo ? [photo.image.src] : undefined);
+    }),
     page("/contact", 0.7),
   ];
 }

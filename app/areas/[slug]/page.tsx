@@ -8,7 +8,7 @@ import PartnerNote from "@/components/PartnerNote";
 import ServiceCard from "@/components/ServiceCard";
 import Sidebar from "@/components/Sidebar";
 import { SectionTitle } from "@/components/ui";
-import { areas, getArea } from "@/lib/areas";
+import { areas, getArea, getAreaPhoto } from "@/lib/areas";
 import { createLinker } from "@/lib/linker";
 import { areaPartnerNotes } from "@/lib/partner";
 import { pageMetadata } from "@/lib/seo";
@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: PageProps<"/areas/[slug]">): 
     description: area.metaDescription,
     path: `/areas/${area.slug}`,
     keywords: area.keywords,
+    image: getAreaPhoto(area)?.image,
   });
 }
 
@@ -40,6 +41,7 @@ export default async function AreaPage({ params }: PageProps<"/areas/[slug]">) {
   const popular = area.popular.map(getService).filter((s) => s !== undefined);
   const link = createLinker(path);
   const partnerNote = areaPartnerNotes[area.slug];
+  const photo = getAreaPhoto(area);
 
   return (
     <>
@@ -72,6 +74,16 @@ export default async function AreaPage({ params }: PageProps<"/areas/[slug]">) {
         <div className="container">
           <div className="row gx-xl-5">
             <div className="col-xl-8">
+              {photo && (
+                <div className="page-img">
+                  <img
+                    src={photo.image.src}
+                    alt={photo.image.alt}
+                    width={photo.image.width}
+                    height={photo.image.height}
+                  />
+                </div>
+              )}
               <div className="detail-content">
                 {area.intro.map((p, i) => (
                   <p key={i} className={i === 0 ? "lead-text" : undefined}>

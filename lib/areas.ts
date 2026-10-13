@@ -1,7 +1,7 @@
 // Content for /areas/[slug]. Each area page has its own local angle (building
 // types, typical AC systems, climate factors) rather than swapped place names.
 
-import type { Faq } from "@/lib/services";
+import { getService, type Faq } from "@/lib/services";
 
 export type Area = {
   slug: string;
@@ -287,3 +287,16 @@ export const areas: Area[] = [
 ];
 
 export const getArea = (slug: string) => areas.find((a) => a.slug === slug);
+
+// Photo shown on each area page (and used for its share image / image sitemap):
+// a different one of the area's popular services per area, so pages don't all
+// repeat the same picture.
+export function getAreaPhoto(area: Area) {
+  const index = areas.findIndex((a) => a.slug === area.slug);
+  const service = getService(area.popular[index % area.popular.length] ?? area.popular[0]);
+  if (!service) return undefined;
+  return {
+    service,
+    image: { ...service.image, alt: `${service.name} in ${area.name}: ${service.image.alt.charAt(0).toLowerCase()}${service.image.alt.slice(1)}` },
+  };
+}
