@@ -284,7 +284,78 @@ export const services: Service[] = [
         a: "No. Our technicians cover the area around the unit and use proper cleaning equipment to collect water and dirt, leaving your home clean.",
       },
     ],
-    related: ["ac-maintenance-dubai", "ac-water-leak-repair-dubai", "ac-annual-maintenance-contract-dubai"],
+    related: ["ac-duct-cleaning-dubai", "ac-maintenance-dubai", "ac-annual-maintenance-contract-dubai"],
+  },
+  {
+    slug: "ac-duct-cleaning-dubai",
+    name: "AC Duct Cleaning",
+    h1: "AC Duct Cleaning in Dubai",
+    metaTitle: "AC Duct Cleaning Dubai | Duct & Vent Cleaning",
+    metaDescription:
+      "AC duct cleaning in Dubai for ducted and central AC in villas, apartments and offices. Ducts, vents, grilles and diffusers cleaned for cleaner air.",
+    keywords: [
+      "ac duct cleaning dubai",
+      "ac duct cleaning",
+      "air duct cleaning",
+      "air conditioner duct cleaning",
+      "duct and vent cleaning",
+      "ac duct cleaning company in dubai",
+    ],
+    icon: "service_box_3.svg",
+    image: { ...img.hero3, alt: "AC technician opening an indoor unit to check the filters before duct cleaning" },
+    cardText: "Ducts, vents, grilles and diffusers cleaned so cleaner air reaches every room.",
+    intro: [
+      "In a ducted or central AC system, the air for every room travels through the same ductwork. Over months, Dubai's fine dust and sand settle inside it, and each time the AC starts some of that dust is blown back into your rooms.",
+      "Our AC duct cleaning service cleans the ductwork, the supply and return grilles and the ceiling diffusers, and checks the indoor unit's filters and drain on the same visit. It suits ducted splits, concealed units and central systems in villas, apartments and offices.",
+    ],
+    includesTitle: "What AC duct cleaning includes",
+    includes: [
+      "Supply and return duct cleaning",
+      "Ceiling diffuser and grille removal and cleaning",
+      "Return air grille and filter cleaning",
+      "Indoor unit filter check and cleaning",
+      "Drain tray and condensate drain check",
+      "Floors and furniture covered while we work",
+    ],
+    sections: [
+      {
+        heading: "Signs your AC ducts need cleaning",
+        body: [
+          "Dust puffing out when the AC switches on, grey or black marks around ceiling diffusers, a stale or musty smell, and rooms that never get as cool as the rest of the property are the most common signs. Moving into a property where nobody knows when the ducts were last cleaned is another good reason to book.",
+        ],
+      },
+      {
+        heading: "AC duct cleaning vs AC cleaning",
+        body: [
+          "A regular AC cleaning service cleans the unit itself: the coils, filters, blower and drain. Duct cleaning deals with the air path from the unit to each room. In a ducted system both matter, because a clean unit still pushes air through dusty ducts. Many customers book duct cleaning together with an AC cleaning or AC maintenance visit.",
+        ],
+      },
+      {
+        heading: "Why ducts get dusty quickly in Dubai",
+        body: [
+          "Sand and dust enter through return grilles, gaps in ceiling voids and every time doors and windows open. Coastal humidity in areas like Dubai Marina, JBR and Palm Jumeirah helps dust stick to duct surfaces, and nearby construction raises dust levels further. That is why ducted systems in Dubai usually need cleaning more often than general guidance from other countries suggests.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How often should AC ducts be cleaned in Dubai?",
+        a: "It depends on dust levels, construction nearby and how much the AC runs. Book a cleaning when you move in, whenever you see dust from the vents or notice a musty smell, and ask our technician for a schedule based on what they find.",
+      },
+      {
+        q: "Do apartments need duct cleaning?",
+        a: "Yes, if the apartment has a ducted or concealed AC system, which many Dubai apartments do. The ducts and diffusers collect dust in the same way as in a villa.",
+      },
+      {
+        q: "Do I need to leave the property during duct cleaning?",
+        a: "Usually not. We work room by room and cover floors and furniture. The AC needs to be switched off while we work, so we agree the timing with you in advance.",
+      },
+      {
+        q: "Can duct cleaning be combined with AC servicing?",
+        a: "Yes. Combining duct cleaning with an AC cleaning or maintenance visit means the unit and the air path are both clean, which gives the biggest improvement in airflow and air quality.",
+      },
+    ],
+    related: ["ac-cleaning-dubai", "central-ac-chiller-services-dubai", "ac-maintenance-dubai"],
   },
   {
     slug: "ac-gas-refill-dubai",
@@ -466,7 +537,7 @@ export const services: Service[] = [
         a: "Yes. We offer annual maintenance contracts with scheduled visits for villas, buildings and commercial properties.",
       },
     ],
-    related: ["hvac-services-dubai", "ac-annual-maintenance-contract-dubai", "ac-maintenance-dubai"],
+    related: ["ac-duct-cleaning-dubai", "hvac-services-dubai", "ac-annual-maintenance-contract-dubai"],
   },
   {
     slug: "hvac-services-dubai",
