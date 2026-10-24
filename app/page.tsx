@@ -143,6 +143,17 @@ export default function Home() {
         />
       </div>
 
+      {/* Emergency callout */}
+      <aside className="emergency-callout" aria-label="Emergency AC repair">
+        <div className="container">
+          <p>
+            <strong>AC broken down?</strong> Our{" "}
+            <a href="/services/emergency-ac-repair-dubai">emergency AC repair team in {site.city}</a> is available{" "}
+            {site.hours}. Call <a href={site.phoneHref}>{site.phone}</a>.
+          </p>
+        </div>
+      </aside>
+
       {/* Feature Area */}
       <section className="space" aria-labelledby="features-title">
         <div className="shape-mockup spin" data-top="18px" data-left="21px" style={{ top: "18px", left: "21px" }}>
