@@ -179,10 +179,12 @@ export const services: Service[] = [
     slug: "ac-installation-dubai",
     name: "AC Installation",
     h1: "AC Installation in Dubai",
-    metaTitle: "AC Installation Dubai | Split AC & Unit Installation",
+    metaTitle: "AC Installation Dubai | Split, Ducted & Window AC Fitting",
     metaDescription:
-      "Professional AC installation in Dubai: split AC install, outdoor unit fitting, ducted and window units. Neat, efficient work by trained technicians.",
+      "AC installation in Dubai for split, ducted and window units. Indoor and outdoor unit fitting, copper piping, drain lines and a leak-tested start-up. Free quote.",
     keywords: [
+      "ac installation dubai",
+      "ac installation company in dubai",
       "ac installation service",
       "air conditioning installation",
       "split ac installation dubai",
@@ -192,7 +194,14 @@ export const services: Service[] = [
       "تركيب مكيف الهواء",
     ],
     icon: "service_box_1.svg",
-    image: { ...img.about, alt: "AC technician installing an outdoor air conditioning unit in Dubai" },
+    image: {
+      src: "/assets/img/install/ac-installation-technician-fitting-split-unit-dubai.webp",
+      alt: "AC technician fitting a new split air conditioner indoor unit on a wall in a Dubai home",
+      width: 1200,
+      height: 775,
+    },
+    quickAnswer:
+      "AC installation in Dubai means fitting the indoor and outdoor units, running the copper refrigerant pipes, insulation, drain line and power connection, then vacuuming the lines, leak-testing and checking the cooling before the technician leaves. A standard split AC install usually takes 2 to 4 hours, depending on the pipe length, the wall type and where the outdoor unit goes. We install units bought from any store, and we quote before work starts, based on the type of AC and the pipe run.",
     cardText: "Neat, professional installation of split, window and ducted AC systems.",
     intro: [
       "A correctly installed air conditioner cools better, uses less power and lasts longer. Our AC installation service covers everything from a single split AC install in a bedroom to complete systems for villas and offices across Dubai.",
@@ -223,6 +232,65 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "cards",
+        heading: "What goes into a proper AC installation",
+        intro: "A new unit performs only as well as the installation behind it. These are the parts of the job that decide how it cools:",
+        items: [
+          { icon: "fa-ruler-combined", title: "Site check and sizing", text: "Room size, sun exposure and use decide the type and capacity, so the unit is neither oversized nor undersized." },
+          { icon: "fa-screwdriver-wrench", title: "Secure mounting", text: "The indoor unit goes on a level plate and the outdoor unit on proper brackets or a slab, where it can release heat." },
+          { icon: "fa-wrench", title: "Copper pipes and insulation", text: "Pipes are run, joined and insulated so refrigerant stays in and the lines do not sweat." },
+          { icon: "fa-droplet", title: "Drain line with a slope", text: "A drain that falls the right way takes condensate away, instead of dripping from the indoor unit." },
+          { icon: "fa-gauge-high", title: "Vacuum and leak test", text: "The lines are vacuumed before the gas goes in and pressure-tested, so the unit starts without leaks or moisture." },
+          { icon: "fa-bolt", title: "Power and final test", text: "The power connection is checked and the unit is run to confirm cooling, airflow and drainage before handover." },
+        ],
+      },
+      {
+        type: "table",
+        heading: "Which type of AC should you install?",
+        intro: "Each type is installed differently. This is how they compare:",
+        caption: "AC types, where they are used and how they are installed",
+        columns: ["AC type", "Best for", "How it is installed"],
+        rows: [
+          ["Wall-mounted split", "Bedrooms, majlis, studies and single rooms", "Indoor unit on the wall, outdoor unit on a bracket or slab, joined by copper pipes and a drain line"],
+          ["Ducted or concealed split", "Larger open areas, or where you want a clean ceiling", "Unit above a false ceiling with ducts and diffusers; needs ceiling access and planning"],
+          ["Window AC", "Small rooms and simple, low-cost cooling", "Fitted into a wall or window opening; the simplest installation"],
+          ["Portable AC", "Temporary cooling where fixing a unit is not possible", "Needs a window or vent for the hot-air hose; set up and tested on site"],
+          ["Central AC", "Large villas and buildings", "Designed and fitted as a system; handled by our central AC team"],
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How an AC installation works",
+        items: [
+          { title: "Tell us about the room", text: "Call, WhatsApp or send the form with the room size, the AC type you have in mind and a photo of the wall and outdoor unit position." },
+          { title: "Agree the type and position", text: "The technician confirms the capacity, the position of the indoor and outdoor units and the pipe route, and we quote before work starts." },
+          { title: "Mount the units", text: "The indoor unit goes on its mounting plate and the outdoor unit on its brackets or slab." },
+          { title: "Run pipes, drain and power", text: "Copper pipes are run and insulated, the drain line is set to fall away from the unit, and the power connection is made." },
+          { title: "Vacuum, leak-test and charge", text: "The lines are vacuumed, pressure-tested for leaks and charged with gas." },
+          { title: "Test and hand over", text: "We run the unit, check the cooling and the drain, and show you how to use it. Old units can be removed on request." },
+        ],
+      },
+      {
+        type: "gallery",
+        heading: "AC installation in Dubai: indoor units, outdoor units and pipework",
+        images: [
+          { src: "/assets/img/install/split-ac-indoor-unit-installation-on-wall-dubai.webp", alt: "Installer fitting a new split AC indoor unit on a wall in a Dubai apartment", caption: "Fitting a split AC indoor unit", width: 900, height: 900 },
+          { src: "/assets/img/install/outdoor-ac-unit-mounted-on-bracket-dubai.webp", alt: "Outdoor AC unit being mounted on a steel bracket during installation in Dubai", caption: "Mounting an outdoor unit on its bracket", width: 900, height: 900 },
+          { src: "/assets/img/install/copper-ac-pipework-insulation-installation-dubai.webp", alt: "Technician wrapping insulation around copper AC refrigerant pipes during installation", caption: "Insulating copper refrigerant pipes", width: 900, height: 900 },
+          { src: "/assets/img/install/outdoor-ac-condenser-unit-on-rooftop-slab-dubai.webp", alt: "Outdoor AC condenser unit sitting on a concrete slab on a Dubai rooftop", caption: "An outdoor unit on a slab with room to release heat", width: 900, height: 900 },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Before you book an AC installation in Dubai",
+        body: [
+          "Three things are worth checking first. Some buildings and communities need approval from the landlord or building management before an outdoor unit is fitted or moved, so ask before the visit. Check that there is a power point near the indoor unit, or tell us and we can advise on a dedicated one. And decide whether you want your old unit taken away, so we plan the time for it.",
+          "We install split, ducted and window AC in villas, apartments and offices in Palm Jumeirah, Downtown Dubai, Arabian Ranches, Dubai Marina, Damac Hills, Dubai Hills, JVC, JLT and The Greens. Tell us the area and the type of AC when you call, and we will confirm a visit time and a quote.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "How long does a split AC installation take?",
@@ -235,6 +303,26 @@ export const services: Service[] = [
       {
         q: "Do you remove old AC units?",
         a: "Yes, we can remove your old air conditioner, install the new one in the same place or a better position, and take the old unit away.",
+      },
+      {
+        q: "How much does AC installation cost in Dubai?",
+        a: "The price depends on the type of AC, the number of units, the pipe length, the wall type, where the outdoor unit is fitted and extras such as a new power point or removing the old unit. We give a free quote before any work starts. Send a photo of the wall and the outdoor unit position on WhatsApp for a quicker quote.",
+      },
+      {
+        q: "Can you advise on which AC to buy before I install?",
+        a: "Yes. Tell us the room size and how it is used, and we will recommend the type and capacity before you buy, so you do not end up with a unit that is too big or too small.",
+      },
+      {
+        q: "Do I need landlord or building approval for an AC installation?",
+        a: "Some buildings and communities require approval before an outdoor unit is fitted or moved, often to protect the look of the building. Check with your landlord or building management first. Our technician can confirm the proposed position of the unit for your request.",
+      },
+      {
+        q: "Do you install AC in offices and commercial buildings?",
+        a: "Yes. Our technicians install split and ducted systems in offices, shops and other commercial spaces. Share the number of rooms and a few photos or a floor plan, and we will arrange a site visit and a quote.",
+      },
+      {
+        q: "What should I prepare before the technician arrives?",
+        a: "Clear the area under the indoor unit position, make sure the technician can reach the outdoor unit position, check there is a power point nearby, and confirm any building approval. Tell us if you want the old unit removed.",
       },
     ],
     related: ["split-ac-services-dubai", "ac-maintenance-dubai", "hvac-services-dubai"],
