@@ -6,6 +6,7 @@ import JsonLd, { BUSINESS_ID, faqSchema } from "@/components/JsonLd";
 import PageBanner from "@/components/PageBanner";
 import PartnerNote from "@/components/PartnerNote";
 import ServiceCard from "@/components/ServiceCard";
+import ServiceExtras from "@/components/ServiceExtras";
 import Sidebar from "@/components/Sidebar";
 import { SectionTitle } from "@/components/ui";
 import { areas } from "@/lib/areas";
@@ -39,7 +40,8 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
 
   const path = `/services/${service.slug}`;
   const related = service.related.map(getService).filter((s) => s !== undefined);
-  const link = createLinker(path);
+  // Pages with rich blocks have more body copy, so allow a few more internal links.
+  const link = createLinker(path, service.extras ? 10 : undefined);
   const partnerNote = servicePartnerNotes[service.slug];
 
   return (
@@ -59,6 +61,18 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
               provider: { "@id": BUSINESS_ID },
               areaServed: { "@type": "City", name: site.city },
             },
+            ...(service.quickAnswer
+              ? [
+                  {
+                    "@type": "WebPage",
+                    "@id": `${site.url}${path}#webpage`,
+                    url: `${site.url}${path}`,
+                    name: service.metaTitle,
+                    about: { "@id": `${site.url}${path}#service` },
+                    speakable: { "@type": "SpeakableSpecification", cssSelector: ["[data-speakable]"] },
+                  },
+                ]
+              : []),
             faqSchema(service.faqs, `${site.url}${path}`),
           ],
         }}
@@ -86,6 +100,15 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
                   </p>
                 ))}
 
+                {service.quickAnswer && (
+                  <div className="quick-answer" data-speakable>
+                    <span className="quick-answer_label">
+                      <i className="fas fa-circle-check" aria-hidden="true"></i> Quick answer
+                    </span>
+                    <p>{link(service.quickAnswer)}</p>
+                  </div>
+                )}
+
                 <h2 className="detail-title">{service.includesTitle}</h2>
                 <div className="checklist detail-checklist">
                   <ul>
@@ -106,6 +129,8 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
                     ))}
                   </div>
                 ))}
+
+                {service.extras && <ServiceExtras blocks={service.extras} link={link} textLink={createLinker(path, 12)} />}
 
                 {partnerNote && <PartnerNote note={partnerNote} />}
 
