@@ -7,9 +7,9 @@ const YEAR = "public, max-age=31536000, immutable";
 
 const nextConfig: NextConfig = {
   turbopack: { root: __dirname },
-  // Inline the CSS (one trimmed file, ~20 KB compressed) into each page's HTML.
-  // Removes the render-blocking CSS request on first visits from search.
-  experimental: { inlineCss: true },
+  // CSS is not inlined: Next.js put the ~120 KB stylesheet into each page three times
+  // (the <style> tag plus twice in the RSC payload), making every page ~500 KB of HTML
+  // (129 KB gzipped). As a cached file it is 35 KB gzipped once, and pages are 22 KB.
   // Addresses from the old acexpertsdubai.com site, so links and Google's old
   // entries land on the new pages instead of a 404.
   async redirects() {

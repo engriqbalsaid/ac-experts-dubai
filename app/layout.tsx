@@ -1,6 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { Lato } from "next/font/google";
 import GtmLoader from "@/components/GtmLoader";
+import WebMcp from "@/components/WebMcp";
+import { services } from "@/lib/services";
+import { areas } from "@/lib/areas";
+import { contactInfo } from "@/lib/agent-content";
 import { BusinessJsonLd } from "@/components/JsonLd";
 import LegacyScripts from "@/components/LegacyScripts";
 import PopupForm from "@/components/PopupForm";
@@ -78,6 +82,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           />
         </noscript>
         <BusinessJsonLd />
+        <WebMcp
+          services={services.map((s) => ({ slug: s.slug, name: s.h1 }))}
+          areas={areas.map((a) => ({ slug: a.slug, name: a.name }))}
+          contact={contactInfo()}
+        />
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />

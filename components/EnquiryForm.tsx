@@ -25,7 +25,12 @@ export default function EnquiryForm({
   const id = useId();
 
   return (
-    <form action={formAction} className="enquiry-form">
+    <form
+      action={formAction}
+      className="enquiry-form"
+      // Declarative WebMCP: lets in-browser agents fill in this form; the visitor still submits it.
+      {...({ toolname: "request_ac_technician", tooldescription: "Request an AC technician in Dubai. Fill in the details; the visitor reviews and submits the form." } as Record<string, string>)}
+    >
       <input type="hidden" name="source" value={source} />
       <input type="hidden" name="form" value="enquiry" />
       {/* Honeypot: hidden from people, tempting for bots. */}
