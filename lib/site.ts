@@ -22,6 +22,14 @@ export const site = {
     name: "Top Tier Technical Services LLC",
     brand: "Top Tier Technical Services",
     url: "https://www.toptiertechservices.com",
+    phone: "+971 52 827 7836",
+    // The operator's public profiles (from its own website), listed as sameAs in
+    // the structured data so agents can confirm it is the same company.
+    sameAs: [
+      "https://www.instagram.com/toptiertechservices",
+      "https://www.facebook.com/toptiertechservices",
+      "https://maps.google.com/maps?cid=9247773250980351581",
+    ],
   },
 };
 
@@ -71,7 +79,7 @@ export const homeServices = [
 // sliders and menus uninitialised.
 export const nav = [
   { href: "/", label: "Home" },
-  { href: "/#about-sec", label: "About Us" },
+  { href: "/about", label: "About Us" },
   { href: "/services", label: "Services", children: "services" as const },
   { href: "/areas", label: "Areas", children: "areas" as const },
   { href: "/#faq-sec", label: "FAQ" },
