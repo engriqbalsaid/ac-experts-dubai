@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const photo = getAreaPhoto(a);
       return page(`/areas/${a.slug}`, 0.8, photo ? [photo.image.src] : undefined);
     }),
+    page("/about", 0.7),
     page("/contact", 0.7),
   ];
 }

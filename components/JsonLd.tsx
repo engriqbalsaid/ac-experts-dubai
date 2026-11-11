@@ -29,7 +29,9 @@ export function BusinessJsonLd() {
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": "HVACBusiness",
+            // HVACBusiness is a LocalBusiness subtype; listing both lets checkers
+            // that only look for LocalBusiness recognise it.
+            "@type": ["LocalBusiness", "HVACBusiness"],
             "@id": BUSINESS_ID,
             name: site.name,
             description: site.description,
@@ -79,6 +81,8 @@ export function BusinessJsonLd() {
             name: site.operator.name,
             alternateName: site.operator.brand,
             url: site.operator.url,
+            telephone: site.operator.phone.replace(/\s/g, ""),
+            sameAs: [site.operator.url, ...site.operator.sameAs],
             address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: site.country },
             brand: { "@type": "Brand", name: site.name, logo: `${site.url}/assets/img/logo-ac-experts.png` },
           },

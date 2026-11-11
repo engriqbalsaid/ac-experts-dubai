@@ -96,6 +96,10 @@ export default function SiteFooter() {
           <div className="container">
             <p className="copyright-text">
               Copyright <i className="fal fa-copyright"></i> {new Date().getFullYear()} {site.name}. All Rights Reserved.
+              {" · "}
+              <a href="/about">About Us</a>
+              {" · "}
+              <a href="/terms">Terms &amp; Conditions</a>
             </p>
           </div>
         </div>
