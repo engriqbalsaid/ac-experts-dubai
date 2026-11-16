@@ -34,6 +34,12 @@ export const servicePartnerNotes: Record<string, PartnerNote> = {
     after: ".",
     path: "/services/gypsum-false-ceiling",
   },
+  "chiller-maintenance-dubai": {
+    before: "Looking after the whole building, not only the cooling? Our team also provides ",
+    anchor: "commercial property maintenance",
+    after: " for offices, shops and mixed-use buildings.",
+    path: "/services/commercial-maintenance-dubai",
+  },
   "hvac-services-dubai": {
     before: "For complete building upkeep beyond HVAC, explore our ",
     anchor: "commercial maintenance services",

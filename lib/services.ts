@@ -49,9 +49,9 @@ export const services: Service[] = [
     slug: "ac-repair-dubai",
     name: "AC Repair",
     h1: "AC Repair in Dubai",
-    metaTitle: "AC Repair Dubai | Fast & Affordable AC Repair Service",
+    metaTitle: "AC Repair Dubai | AC Fixing & Air Conditioning Repair",
     metaDescription:
-      "Expert AC repair in Dubai for homes and offices. Trained technicians fix cooling, noise, leaks and electrical faults fast. Call +971 52 440 9422.",
+      "AC repair and AC fixing in Dubai for split, ducted and window units: cooling, noise, leak and electrical faults fixed, 24/7. Call +971 52 440 9422.",
     keywords: [
       "ac repair dubai",
       "ac repair service dubai",
@@ -114,9 +114,9 @@ export const services: Service[] = [
     slug: "ac-maintenance-dubai",
     name: "AC Service & Maintenance",
     h1: "AC Service & Maintenance in Dubai",
-    metaTitle: "AC Service & Maintenance Dubai | Affordable AC Servicing",
+    metaTitle: "AC Maintenance & AC Service in Dubai | AC Experts Dubai",
     metaDescription:
-      "Affordable AC service and maintenance in Dubai. Filter and coil cleaning, gas checks and full system tune-ups for homes and offices. Book a technician.",
+      "AC maintenance and AC service in Dubai for homes and offices: filter and coil cleaning, gas checks and full servicing by trained technicians. Free quote.",
     keywords: [
       "ac maintenance dubai",
       "ac service dubai",
@@ -179,9 +179,9 @@ export const services: Service[] = [
     slug: "ac-installation-dubai",
     name: "AC Installation",
     h1: "AC Installation in Dubai",
-    metaTitle: "AC Installation Dubai | Split, Ducted & Window AC Fitting",
+    metaTitle: "AC Installation in Dubai | Split & Ducted AC Installers",
     metaDescription:
-      "AC installation in Dubai for split, ducted and window units. Indoor and outdoor unit fitting, copper piping, drain lines and a leak-tested start-up. Free quote.",
+      "AC installation service in Dubai for split, ducted and window units: indoor and outdoor units, piping, drain lines and a leak-tested start-up. Free quote.",
     keywords: [
       "ac installation dubai",
       "ac installation company in dubai",
@@ -331,9 +331,9 @@ export const services: Service[] = [
     slug: "ac-cleaning-dubai",
     name: "AC Cleaning",
     h1: "AC Cleaning Services in Dubai",
-    metaTitle: "AC Cleaning Dubai | Coil, Filter & Deep AC Cleaning",
+    metaTitle: "AC Cleaning Services Dubai | Coil, Filter & Deep Cleaning",
     metaDescription:
-      "Professional AC cleaning in Dubai: coil cleaning, filter replacement and deep cleaning for cleaner air and lower bills. Book AC cleaning at home today.",
+      "AC cleaning services in Dubai: coil, filter, blower and drain cleaning for split, ducted and window ACs in homes and offices. Book a technician today.",
     keywords: [
       "ac cleaning dubai",
       "ac cleaning services dubai",
@@ -665,31 +665,31 @@ export const services: Service[] = [
   },
   {
     slug: "central-ac-chiller-services-dubai",
-    name: "Central AC & Chiller",
-    h1: "Central AC Maintenance & Chiller Service in Dubai",
-    metaTitle: "Central AC Maintenance & Chiller Service Dubai",
+    name: "Central AC & FCU",
+    h1: "Central AC & FCU Maintenance in Dubai",
+    metaTitle: "Central AC & FCU Maintenance Dubai | Central AC Repair",
     metaDescription:
-      "Central AC maintenance and chiller service in Dubai for villas, buildings and commercial sites. Ducted systems, AHUs, FCUs and chillers serviced.",
+      "Central AC maintenance and repair in Dubai: ducted systems, AHUs and FCU maintenance for villas, apartments and buildings, by trained technicians. Free quote.",
     keywords: [
       "central ac maintenance",
-      "chiller service dubai",
+      "fcu maintenance dubai",
       "air central air conditioning",
       "central ac repair dubai",
       "ducted ac maintenance dubai",
     ],
     icon: "feature_card_1.svg",
     image: { ...img.hero2, alt: "Technician maintaining a central air conditioning system" },
-    cardText: "Maintenance and repair for ducted central AC, AHUs, fan coil units and chillers.",
+    cardText: "Maintenance and repair for ducted central AC, AHUs and fan coil units (FCUs).",
     intro: [
       "Central air conditioning keeps whole villas, offices and buildings cool from a single system, so a fault affects everyone. Our central AC maintenance service keeps ducted systems, air handling units (AHUs) and fan coil units (FCUs) running reliably.",
-      "We also provide chiller service in Dubai for commercial and residential buildings, helping property managers avoid costly downtime during the hottest months.",
+      "In apartments and offices connected to district cooling or a building chiller, the part you maintain is usually the fan coil unit. We clean and repair FCUs, their valves, thermostats and drain lines. For the chiller plant itself, see our chiller maintenance service.",
     ],
-    includesTitle: "Central AC & chiller services",
+    includesTitle: "Central AC & FCU services",
     includes: [
       "Ducted and concealed AC maintenance",
       "Air handling unit (AHU) servicing",
       "Fan coil unit (FCU) cleaning and repair",
-      "Chiller inspection and preventive maintenance",
+      "FCU valve, thermostat and drain line repairs",
       "Thermostat and controls troubleshooting",
       "Duct inspection and diffuser cleaning",
       "Drain, pump and valve repairs",
@@ -702,9 +702,9 @@ export const services: Service[] = [
         ],
       },
       {
-        heading: "Chiller service for buildings",
+        heading: "FCU maintenance in Dubai apartments and offices",
         body: [
-          "For buildings that rely on chilled-water systems, we inspect and service the equipment, check operating pressures and temperatures, and maintain the connected FCUs and AHUs, so cooling stays consistent across every floor.",
+          "Fan coil units sit in the ceiling of each room and carry the cooling from the building's chilled water. A dirty coil or filter, a blocked drain or a sticking valve leads to weak cooling, water drips and musty air. Regular FCU maintenance keeps each room cooling evenly and the drain clear.",
         ],
       },
     ],
@@ -723,6 +723,68 @@ export const services: Service[] = [
       },
     ],
     related: ["ac-duct-cleaning-dubai", "hvac-services-dubai", "ac-annual-maintenance-contract-dubai"],
+  },
+  {
+    slug: "chiller-maintenance-dubai",
+    name: "Chiller Maintenance",
+    h1: "Chiller Maintenance & Service in Dubai",
+    metaTitle: "Chiller Maintenance Dubai | Chiller Service & AMC Contracts",
+    metaDescription:
+      "Chiller maintenance in Dubai for commercial and residential buildings: inspections, preventive servicing, FCU and AHU upkeep and maintenance contracts.",
+    keywords: [
+      "chiller maintenance dubai",
+      "chiller service dubai",
+      "chiller maintenance contract in dubai",
+      "commercial chiller maintenance dubai",
+      "chiller maintenance company in dubai",
+    ],
+    icon: "feature_card_1.svg",
+    image: { ...img.hero3, alt: "AC technician servicing an indoor unit" },
+    cardText: "Preventive maintenance and service for building chillers and the FCUs and AHUs they supply.",
+    intro: [
+      "Buildings that cool with chilled water depend on their chillers running reliably through Dubai's long summer. When a chiller is neglected it uses more energy, cools unevenly and is more likely to fail when it is needed most.",
+      "We provide chiller maintenance in Dubai for commercial and residential buildings, with scheduled inspections, preventive servicing and upkeep of the fan coil units and air handling units the chiller supplies.",
+    ],
+    includesTitle: "Chiller maintenance services",
+    includes: [
+      "Chiller inspection and preventive maintenance",
+      "Operating pressure and temperature checks",
+      "Condenser and evaporator condition checks",
+      "Pump, valve and drain repairs",
+      "AHU and FCU servicing on the chilled-water system",
+      "Controls and thermostat troubleshooting",
+      "Scheduled maintenance contracts for buildings",
+    ],
+    sections: [
+      {
+        heading: "Why chillers need regular maintenance",
+        body: [
+          "A chiller is the heart of a chilled-water system: it cools the water that the AHUs and fan coil units around the building use to cool the air. Dust, heat and continuous running in summer wear components and foul heat-exchange surfaces, which raises energy use and reduces cooling capacity.",
+          "Preventive maintenance finds this wear early. We inspect the equipment, check operating pressures and temperatures against normal values, and service the connected units, so cooling stays consistent across every floor and small faults are fixed before they cause downtime.",
+        ],
+      },
+      {
+        heading: "Chiller maintenance contracts for buildings",
+        body: [
+          "For property managers and building owners, a maintenance contract puts chiller servicing on a fixed schedule, with visits planned around the cooling season. We agree the scope and visit frequency with you before the contract starts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How often should a chiller be serviced?",
+        a: "Most buildings in Dubai schedule chiller maintenance at regular intervals through the year, with more frequent checks before and during summer. We agree a schedule that suits your building's system and usage.",
+      },
+      {
+        q: "Do you offer chiller maintenance contracts?",
+        a: "Yes. We offer maintenance contracts with scheduled visits for commercial and residential buildings, covering the chiller and the AHUs and FCUs it supplies.",
+      },
+      {
+        q: "Do you maintain fan coil units on chilled-water systems?",
+        a: "Yes. We clean and repair FCUs, valves, thermostats and drain lines in apartments and offices on chilled-water systems. See our central AC and FCU maintenance service for room-level work.",
+      },
+    ],
+    related: ["central-ac-chiller-services-dubai", "hvac-services-dubai", "ac-annual-maintenance-contract-dubai"],
   },
   {
     slug: "hvac-services-dubai",
@@ -851,9 +913,9 @@ export const services: Service[] = [
     slug: "emergency-ac-repair-dubai",
     name: "Emergency AC Repair",
     h1: "Emergency AC Repair in Dubai",
-    metaTitle: "Emergency AC Repair Dubai | Urgent AC Technician",
+    metaTitle: "Emergency AC Repair Dubai | 24/7 Emergency AC Service",
     metaDescription:
-      "AC broke down in the heat? Our emergency AC technicians in Dubai respond fast to restore cooling at homes and businesses. Call +971 52 440 9422.",
+      "Emergency AC repair in Dubai, 24/7. Call or WhatsApp for an emergency AC service when your AC stops cooling, leaks or trips. Call +971 52 440 9422.",
     keywords: [
       "emergency ac repair",
       "emergency ac technician dubai",

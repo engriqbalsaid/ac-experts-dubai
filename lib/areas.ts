@@ -22,9 +22,9 @@ export const areas: Area[] = [
     slug: "palm-jumeirah",
     name: "Palm Jumeirah",
     h1: "AC Repair & Maintenance in Palm Jumeirah",
-    metaTitle: "AC Services Palm Jumeirah | AC Repair & Maintenance",
+    metaTitle: "AC Repair Palm Jumeirah | AC Service & Maintenance",
     metaDescription:
-      "AC repair, maintenance and cleaning in Palm Jumeirah for villas and apartments. Anti-corrosion coil care for seafront units. Book a technician.",
+      "AC repair, AC service and maintenance on Palm Jumeirah for villas and apartments. Trained technicians, available 24/7. Call +971 52 440 9422.",
     keywords: ["ac services in palm", "ac maintenance palm", "ac repair in palm", "ac repair palm jumeirah"],
     intro: [
       "From the villas on the fronds to the apartments along the trunk, we provide AC services across Palm Jumeirah, including repairs, routine maintenance, deep cleaning and gas refills.",
@@ -143,9 +143,9 @@ export const areas: Area[] = [
     slug: "damac-hills",
     name: "Damac Hills",
     h1: "AC Services in Damac Hills",
-    metaTitle: "AC Services Damac Hills | AC Repair & Maintenance",
+    metaTitle: "AC Service & Repair in Damac Hills | AC Maintenance",
     metaDescription:
-      "AC repair, maintenance and cleaning in Damac Hills villas, townhouses and apartments. Book trusted AC technicians for your home today.",
+      "AC service, repair and maintenance in Damac Hills villas, townhouses and apartments. Trained technicians, available 24/7. Call +971 52 440 9422.",
     keywords: ["ac services in damac hills", "ac repair damac hills", "ac maintenance damac hills"],
     intro: [
       "We provide complete AC services in Damac Hills, including servicing, repairs, cleaning and installation for villas, townhouses and apartments around the community.",
@@ -172,9 +172,9 @@ export const areas: Area[] = [
     slug: "dubai-hills",
     name: "Dubai Hills",
     h1: "AC Repair & Services in Dubai Hills",
-    metaTitle: "AC Repair Dubai Hills | AC Services & Maintenance",
+    metaTitle: "AC Repair Dubai Hills Estate | AC Service & Maintenance",
     metaDescription:
-      "AC repair and services in Dubai Hills Estate villas and apartments. Maintenance, cleaning, gas refill and thermostat repair. Call +971 52 440 9422.",
+      "AC repair, AC service and maintenance in Dubai Hills Estate for villas and apartments. Trained technicians, available 24/7. Call +971 52 440 9422.",
     keywords: ["ac repair in dubai hills", "ac services in dubai hills", "ac maintenance dubai hills"],
     intro: [
       "We offer AC repair and maintenance throughout Dubai Hills Estate, serving both the villa neighbourhoods and the apartment buildings across the community.",
