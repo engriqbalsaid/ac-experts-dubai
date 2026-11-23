@@ -49,15 +49,19 @@ export const services: Service[] = [
     slug: "ac-repair-dubai",
     name: "AC Repair",
     h1: "AC Repair in Dubai",
-    metaTitle: "AC Repair Dubai | AC Fixing & Air Conditioning Repair",
+    metaTitle: "AC Repair in Dubai | Air Conditioning Repair & AC Fixing",
     metaDescription:
-      "AC repair and AC fixing in Dubai for split, ducted and window units: cooling, noise, leak and electrical faults fixed, 24/7. Call +971 52 440 9422.",
+      "AC repair in Dubai for split, ducted, window and central units: not cooling, leaks, noise and electrical faults diagnosed and fixed. Call +971 52 440 9422.",
     keywords: [
       "ac repair dubai",
+      "ac repair in dubai",
+      "air conditioning repair dubai",
+      "air conditioner repair dubai",
+      "ac fixing dubai",
       "ac repair service dubai",
+      "ac repair service cost",
       "ac repair company in dubai",
       "home ac repair dubai",
-      "air conditioner repair",
       "ac repair near me",
     ],
     icon: "service_box_4.svg",
@@ -67,6 +71,8 @@ export const services: Service[] = [
       "When your air conditioner stops cooling in the Dubai heat, you need it fixed quickly. Our AC repair service sends trained technicians to homes, villas, apartments and offices across Dubai to diagnose the fault and repair it on the spot wherever possible.",
       "We repair every common AC type, including split, window, ducted, cassette and central systems, from all major brands. Whether it's a house AC repair or a commercial unit, you get an upfront explanation of the problem before any work starts.",
     ],
+    quickAnswer:
+      "AC repair in Dubai starts with a diagnosis: the technician checks the unit, finds the fault, explains it and gives you the price before repairing anything. Common faults are weak cooling, leaks, noise, tripping and an AC that won't start. Many repairs are finished on the first visit. Call or WhatsApp +971 52 440 9422.",
     includesTitle: "AC problems we fix",
     includes: [
       "AC not cooling or blowing warm air",
@@ -94,6 +100,49 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "table",
+        heading: "Common AC faults, likely causes and the repair",
+        intro: "Most air conditioning repair in Dubai comes down to a handful of faults:",
+        caption: "AC symptoms, likely causes and what the repair involves",
+        columns: ["AC symptom", "Likely cause", "What the repair involves"],
+        rows: [
+          ["Not cooling, blowing warm air", "Low refrigerant, dirty coil or filter, failed compressor or capacitor", "Diagnose the cause, clean or repair, then gas leak repair and recharge if needed"],
+          ["Water leaking from the indoor unit", "Blocked drain line, cracked drain pan or frozen coil", "Clear and flush the drain, repair the pan, find the reason the coil froze"],
+          ["Won't turn on or trips the breaker", "Power supply, control board, capacitor or wiring fault", "Test the electrics, replace the faulty part"],
+          ["Loud, rattling or buzzing noise", "Loose parts, failing fan motor or compressor", "Tighten or replace the fan motor and other worn parts"],
+          ["Bad smell from the vents", "Dirty coil, drain or filter", "Clean the coil, drain and filter, and flush the drain line"],
+          ["Remote or thermostat not responding", "Sensor, thermostat or control board fault", "Test and replace the thermostat or board"],
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How an AC repair visit works",
+        items: [
+          { title: "Tell us the problem", text: "Call or WhatsApp with the AC type, the area and what the unit is doing. A photo of the unit helps." },
+          { title: "Diagnosis", text: "The technician inspects the unit, finds the fault and explains it." },
+          { title: "A clear price before work starts", text: "You approve the repair and the price before anything is fixed." },
+          { title: "Repair", text: "The fault is repaired on the spot with the spares we carry, or the part is ordered if needed." },
+          { title: "Test and advice", text: "We run the unit to confirm it cools, and advise how to stop the fault coming back." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "AC repair or AC maintenance: which do you need?",
+        body: [
+          "Choose AC repair when something is already wrong: the AC isn't cooling, leaks, makes noise or won't start. Choose AC service and maintenance when the unit works but you want to keep it that way, with filters, coils and drain lines cleaned before they cause a fault. If a breakdown can't wait, call our emergency AC repair line.",
+          "The cost of an AC repair depends on the fault, the type of AC and whether parts are needed. See our guide to AC service and repair costs in Dubai for what affects the price.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "AC fixing for homes, villas, apartments and offices",
+        body: [
+          "We carry out AC fixing in villas and apartments across Dubai, including Palm Jumeirah, Dubai Marina, JLT, JVC, Downtown Dubai, Dubai Hills, Damac Hills, Arabian Ranches and The Greens, as well as offices and shops. Looking for AC repair near me? Tell us your area and we will arrange a visit.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "How much does AC repair cost in Dubai?",
@@ -106,6 +155,26 @@ export const services: Service[] = [
       {
         q: "Which AC brands do you repair?",
         a: "We repair all major brands and AC types, including split, window, ducted, cassette and central air conditioning systems.",
+      },
+      {
+        q: "Why is my AC not cooling?",
+        a: "Common causes are a dirty filter or coil, low refrigerant from a leak, a failed capacitor or compressor, or an outdoor unit that isn't working. A technician checks each of these to find the cause before repairing.",
+      },
+      {
+        q: "What is the difference between AC repair and AC maintenance?",
+        a: "AC repair fixes a fault that has already happened, such as no cooling, leaks or noise. AC maintenance is a scheduled service that cleans filters, coils and drain lines and checks the system so faults are less likely.",
+      },
+      {
+        q: "Is it worth repairing an old AC?",
+        a: "Often yes, when the fault is a single part such as a capacitor, fan motor or thermostat. If the compressor has failed on an old unit or repairs keep recurring, replacement may make more sense. We tell you honestly which is better.",
+      },
+      {
+        q: "Do you repair ACs in apartments, villas and offices?",
+        a: "Yes. We repair split, ducted, window and central units in apartments, villas, offices and shops across Dubai.",
+      },
+      {
+        q: "Do you offer AC repair near me?",
+        a: "We cover Dubai, including Palm Jumeirah, Dubai Marina, JLT, JVC, Downtown Dubai, Dubai Hills, Damac Hills, Arabian Ranches and The Greens. Tell us your area and we will arrange a visit.",
       },
     ],
     related: ["ac-maintenance-dubai", "ac-gas-refill-dubai", "ac-water-leak-repair-dubai"],
@@ -120,9 +189,13 @@ export const services: Service[] = [
     keywords: [
       "ac maintenance dubai",
       "ac service dubai",
+      "ac servicing dubai",
+      "ac maintenance services dubai",
       "air conditioner maintenance in dubai",
       "home ac maintenance dubai",
-      "ac maintenance services dubai",
+      "ac maintenance company in dubai",
+      "ac service and maintenance",
+      "home ac service near me",
       "cheap ac service in dubai",
       "ac service near me",
     ],
@@ -133,6 +206,8 @@ export const services: Service[] = [
       "Dubai's long summers and fine desert dust put air conditioners under heavy strain. Regular AC service and maintenance keeps your system cooling efficiently, lowers electricity bills and catches small problems before they turn into expensive breakdowns.",
       "Our AC maintenance services cover homes, villas, apartments and commercial spaces across Dubai. Every service is carried out by trained technicians using a thorough checklist, at prices designed to be affordable.",
     ],
+    quickAnswer:
+      "AC maintenance in Dubai is a scheduled service that cleans the filters, coils and drain line, checks the gas pressure and electrics, and tests the cooling. We recommend servicing every 3 to 4 months because of the heat and dust. For a fault that has already happened, you need AC repair instead.",
     includesTitle: "What's included in our AC service",
     includes: [
       "Cleaning or replacing air filters",
@@ -159,6 +234,42 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "table",
+        heading: "What an AC service checks, part by part",
+        intro: "A proper AC service in Dubai goes through every part that dust and heat affect:",
+        caption: "AC parts, what we do to each and why it matters",
+        columns: ["Part", "What we do", "Why it matters"],
+        rows: [
+          ["Air filters", "Clean or replace them", "A clogged filter restricts airflow and weakens cooling"],
+          ["Indoor coil and blower", "Clean the evaporator coil and blower", "Dirt on the coil reduces cooling and causes smells"],
+          ["Outdoor condenser coil", "Wash the coil", "A dirty coil makes the unit work harder"],
+          ["Drain line and pan", "Flush and clear them", "A blocked drain makes the indoor unit leak"],
+          ["Refrigerant gas", "Check the pressure", "Low gas points to a leak and weak cooling"],
+          ["Electrical parts", "Inspect connections and capacitors", "Loose or worn parts cause tripping and breakdowns"],
+          ["Thermostat and performance", "Test cooling and controls", "Confirms the unit cools as it should"],
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How an AC service visit works",
+        items: [
+          { title: "Book by call, WhatsApp or the form", text: "Tell us the number of units, the type of AC and your area." },
+          { title: "The technician arrives", text: "They check each unit and note its condition before starting." },
+          { title: "Clean and service", text: "Filters, coils and drain lines are cleaned, and the gas pressure and electrics are checked." },
+          { title: "Test and report", text: "The unit is tested for cooling, and you get a report of anything that needs attention." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Home AC service near me: what affects the price",
+        body: [
+          "The cost of an AC service depends on the number of units, the type of system and how much cleaning is needed, so we quote after you tell us what you have. See our guide to AC service and repair costs in Dubai for what affects the price.",
+          "Looking for home AC service near me? We service split, ducted and central units in homes, villas, apartments and offices across Dubai, including Palm Jumeirah, Dubai Marina, JLT, JVC, Downtown Dubai, Dubai Hills, Damac Hills, Arabian Ranches and The Greens.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "How often should I service my AC in Dubai?",
@@ -171,6 +282,26 @@ export const services: Service[] = [
       {
         q: "How long does an AC service take?",
         a: "A standard service for a split unit usually takes around 45 to 60 minutes. Ducted and central systems, or a deep clean, can take longer.",
+      },
+      {
+        q: "What is included in a full AC service?",
+        a: "Cleaning or replacing the filters, cleaning the indoor and outdoor coils, flushing the drain line, checking the gas pressure and electrical parts, and testing the cooling, with a report of anything that needs attention.",
+      },
+      {
+        q: "What is the difference between AC service and AC repair?",
+        a: "An AC service is routine maintenance that keeps the unit clean and working. AC repair fixes a fault that has already happened, such as no cooling, leaks or noise.",
+      },
+      {
+        q: "Do you offer home AC service near me in Dubai?",
+        a: "Yes. We service ACs in homes, villas, apartments and offices across Dubai. Tell us your area and the number of units and we will arrange a visit.",
+      },
+      {
+        q: "Is a cheap AC service worth it?",
+        a: "Only if it follows a full checklist. A cheap service that skips the coils, drain line or gas check does not prevent breakdowns. Ask what is included before you book.",
+      },
+      {
+        q: "Do you service all AC brands?",
+        a: "We service all major brands and AC types, including split, window, ducted, cassette and central systems.",
       },
     ],
     related: ["ac-cleaning-dubai", "ac-annual-maintenance-contract-dubai", "ac-gas-refill-dubai"],
@@ -319,6 +450,14 @@ export const services: Service[] = [
       {
         q: "Do you install AC in offices and commercial buildings?",
         a: "Yes. Our technicians install split and ducted systems in offices, shops and other commercial spaces. Share the number of rooms and a few photos or a floor plan, and we will arrange a site visit and a quote.",
+      },
+      {
+        q: "Do you offer AC installation near me in Dubai?",
+        a: "Yes. We install split, ducted and window AC across Dubai, including Palm Jumeirah, Dubai Marina, JLT, JVC, Downtown Dubai, Dubai Hills, Damac Hills, Arabian Ranches and The Greens. Tell us your area and the type of AC and we will arrange a visit.",
+      },
+      {
+        q: "Can you install a new AC urgently if mine has failed?",
+        a: "If your unit can't be repaired, call or WhatsApp us and we will quote for a replacement and arrange the installation. Send a photo of the unit, the wall and the outdoor unit position so we can advise on the type and price.",
       },
       {
         q: "What should I prepare before the technician arrives?",
@@ -912,29 +1051,39 @@ export const services: Service[] = [
   {
     slug: "emergency-ac-repair-dubai",
     name: "Emergency AC Repair",
-    h1: "Emergency AC Repair in Dubai",
+    h1: "Emergency AC Repair in Dubai, 24/7",
     metaTitle: "Emergency AC Repair Dubai | 24/7 Emergency AC Service",
     metaDescription:
-      "Emergency AC repair in Dubai, 24/7. Call or WhatsApp for an emergency AC service when your AC stops cooling, leaks or trips. Call +971 52 440 9422.",
+      "Emergency AC repair and emergency AC service in Dubai, 24/7. AC stopped, leaking or tripping? Call or WhatsApp +971 52 440 9422 for an AC technician.",
     keywords: [
-      "emergency ac repair",
-      "emergency ac technician dubai",
+      "emergency ac repair dubai",
+      "emergency ac service",
+      "emergency ac maintenance",
+      "emergency ac fix",
+      "emergency ac unit repair",
+      "emergency home ac repair",
+      "emergency ac repair near me",
+      "24/7 ac repair in dubai",
       "urgent ac repair dubai",
       "ac breakdown dubai",
+      "ac emergency",
     ],
     icon: "service_box_4.svg",
     image: { ...img.hero1, alt: "Emergency AC technician arriving to repair a broken air conditioner" },
-    cardText: "Fast response when your AC breaks down and you can't wait for cooling.",
+    cardText: "Round-the-clock help when your AC breaks down and you can't wait for cooling.",
     intro: [
-      "An AC breakdown in Dubai's summer isn't just uncomfortable, it can be a real risk for children, elderly family members, pets and sensitive equipment. Our emergency AC repair service is built for exactly these moments.",
-      "Call or WhatsApp us and an emergency AC technician will be on the way as quickly as possible, equipped to diagnose and fix the most common breakdowns on the first visit.",
+      "An AC breakdown in Dubai's summer isn't just uncomfortable, it can be a real risk for children, elderly family members, pets and sensitive equipment. Our emergency AC repair service is built for exactly these moments, and our line is open 24/7.",
+      "Call or WhatsApp us and an emergency AC technician will be arranged as quickly as possible, equipped to diagnose and fix the most common breakdowns on the first visit.",
     ],
+    quickAnswer:
+      "For emergency AC repair in Dubai, call or WhatsApp +971 52 440 9422 at any hour. Tell us what the AC is doing, and switch it off at the isolator if it smells of burning or keeps tripping the breaker. An emergency AC technician is arranged, and we explain the fault and the price before any repair starts.",
     includesTitle: "Emergencies we handle",
     includes: [
       "AC completely stopped working",
       "Unit tripping the electrics or burning smell",
       "Major water leaks from the indoor unit",
       "Compressor or fan motor failure",
+      "AC running but blowing warm air",
       "Server rooms and businesses without cooling",
       "Breakdowns in homes with babies or elderly residents",
     ],
@@ -952,7 +1101,72 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "cards",
+        heading: "Emergency AC service for homes and businesses",
+        intro: "These are the breakdowns people call us about most often:",
+        items: [
+          { icon: "fa-snowflake", title: "No cooling at all", text: "The AC runs but only blows warm air, or the compressor is not starting." },
+          { icon: "fa-bolt", title: "Tripping or burning smell", text: "A tripping breaker, sparks or a burning smell are safety faults. Switch off and call." },
+          { icon: "fa-droplet", title: "Water pouring from the unit", text: "A blocked drain or frozen coil can leak onto floors, furniture and electrics." },
+          { icon: "fa-fan", title: "Fan or compressor failure", text: "Fan motors, capacitors and compressors are the usual causes of a sudden stop." },
+          { icon: "fa-house", title: "Homes with children or elderly residents", text: "When cooling can't wait, we treat the call as urgent." },
+          { icon: "fa-server", title: "Offices, shops and server rooms", text: "Businesses and equipment rooms that can't run without cooling." },
+        ],
+      },
+      {
+        type: "table",
+        heading: "AC emergency: what to do now",
+        intro: "A quick guide while you wait for the technician:",
+        caption: "AC emergency symptoms, what to do now and what the technician checks",
+        columns: ["Emergency", "What to do now", "What the technician checks"],
+        rows: [
+          ["AC stopped completely", "Check the breaker and isolator once, then call us", "Power supply, capacitor, control board and compressor"],
+          ["Burning smell, sparks or buzzing", "Switch off at the isolator and don't restart", "Fan motor, wiring, terminals and capacitor"],
+          ["Breaker keeps tripping", "Leave it off instead of resetting it again and again", "Compressor, wiring and electrical protection"],
+          ["Water pouring from the indoor unit", "Switch the unit off and place a towel or bucket under it", "Drain line, drain pan, coil icing and pipe insulation"],
+          ["Running but blowing warm air", "Check the filter and thermostat setting, then call us", "Gas level and leaks, compressor and outdoor unit"],
+          ["Ice on the unit or pipes", "Switch off and let it thaw", "Filter, airflow, refrigerant and coil"],
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How our emergency AC service works",
+        items: [
+          { title: "Call or WhatsApp", text: "Tell us your area, the type of AC and what is happening, and send a photo if you can." },
+          { title: "We arrange a technician", text: "An emergency AC technician is arranged for your area, and we confirm how we will proceed." },
+          { title: "Diagnosis and a clear price", text: "The technician finds the fault, explains it and tells you the price before any repair starts." },
+          { title: "Repair on site where possible", text: "Technicians carry common spare parts, so many faults are fixed on the first visit." },
+          { title: "Test and advice", text: "We run the unit to confirm cooling and advise how to stop the fault returning." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Emergency AC repair near me in Dubai",
+        body: [
+          "We provide emergency AC repair across Dubai, including Palm Jumeirah, Dubai Marina, JLT, JVC, Downtown Dubai, Dubai Hills, Damac Hills, Arabian Ranches and The Greens. Tell us your area when you call so we can arrange the nearest available technician.",
+          "For a fault that is not an emergency, such as weak cooling or noise that has built up over time, our regular AC repair service covers it, and AC maintenance keeps small faults from becoming emergencies.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Emergency AC maintenance, installation and cost",
+        body: [
+          "Emergency AC maintenance means urgent servicing when a blocked drain, a dirty coil or a heavy leak can't wait for a routine visit. Tell us what you are seeing and we will advise whether it needs an urgent repair or a service.",
+          "If a unit has failed beyond repair, we can quote for a replacement and AC installation. The price of an emergency AC repair depends on the fault, the type of AC and any parts needed, and we always give you the price before starting.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: "What is emergency AC repair?",
+        a: "Emergency AC repair is an urgent callout when your air conditioner stops working, leaks heavily, trips the electrics or smells of burning, and you can't wait for a routine appointment. A technician diagnoses the fault, explains it and repairs it, usually on the first visit.",
+      },
+      {
+        q: "Do you offer 24/7 emergency AC service in Dubai?",
+        a: "Yes. Our line is open 24/7. Call or WhatsApp +971 52 440 9422 any time and we will arrange an emergency AC technician.",
+      },
       {
         q: "How fast can an emergency AC technician arrive?",
         a: "We prioritise emergency calls and dispatch the nearest available technician. Call us directly for the fastest response.",
@@ -962,8 +1176,28 @@ export const services: Service[] = [
         a: "We always give you the price before starting. Contact us and we'll explain the cost for your specific situation.",
       },
       {
+        q: "How much does emergency AC repair cost in Dubai?",
+        a: "It depends on the fault, the type of AC and whether parts are needed. The technician diagnoses the unit first and tells you the price before starting any work.",
+      },
+      {
+        q: "What should I do when my AC stops working in an emergency?",
+        a: "Check that the breaker and isolator are on, and check the thermostat. If the AC smells of burning or keeps tripping, switch it off at the isolator and don't restart it. Then call us and describe what is happening.",
+      },
+      {
         q: "Should I keep running my AC if it smells like burning?",
         a: "No. Switch it off at the isolator immediately and call a technician. A burning smell can indicate an electrical fault, such as a failing fan motor or capacitor.",
+      },
+      {
+        q: "Can you do an emergency AC fix at night or at the weekend?",
+        a: "Yes. We are available 24/7, including nights and weekends. Call or WhatsApp us and tell us your area.",
+      },
+      {
+        q: "Do you offer emergency AC repair near me?",
+        a: "We cover Dubai, including Palm Jumeirah, Dubai Marina, JLT, JVC, Downtown Dubai, Dubai Hills, Damac Hills, Arabian Ranches and The Greens. Tell us your area and we arrange the nearest available technician.",
+      },
+      {
+        q: "Can you replace my AC in an emergency?",
+        a: "If your unit can't be repaired, we can quote for a replacement and install it. Send a photo of the unit and the room size and we will advise on the type and the price.",
       },
     ],
     related: ["ac-repair-dubai", "ac-water-leak-repair-dubai", "ac-motor-portable-ac-repair-dubai"],
@@ -1074,6 +1308,149 @@ export const services: Service[] = [
       },
     ],
     related: ["ac-repair-dubai", "emergency-ac-repair-dubai", "split-ac-services-dubai"],
+  },
+  {
+    slug: "ac-service-cost-dubai",
+    name: "AC Service & Repair Cost",
+    h1: "AC Service & Repair Cost in Dubai: What Affects the Price",
+    metaTitle: "AC Service Cost Dubai | What Affects AC Repair Price",
+    metaDescription:
+      "AC service cost, AC repair cost and AC installation cost in Dubai: what decides the price, how to compare quotes and how to avoid surprises. Free quote.",
+    keywords: [
+      "ac service cost",
+      "ac maintenance cost",
+      "ac repair cost dubai",
+      "ac service price dubai",
+      "cost of aircon service",
+      "home ac service cost",
+      "ac full service cost",
+      "ac unit service cost",
+      "central ac maintenance cost",
+      "emergency ac repair cost",
+      "cheap air conditioning service",
+      "cheapest ac repair near me",
+    ],
+    icon: "service_box_2.svg",
+    image: { ...img.hero2, alt: "Technician explaining an AC service quote to a customer in Dubai" },
+    cardText: "What decides the price of AC servicing, repair and installation, and how to get an accurate quote.",
+    intro: [
+      "There is no single price for AC servicing or AC repair in Dubai, because no two jobs are the same. The price depends on how many units you have, what type they are, what condition they are in and what the technician finds. This page explains what decides the cost, so you can compare quotes properly.",
+      "We don't quote a flat figure that changes when the technician arrives. We ask a few questions, give you a free, no-obligation quote, and confirm the price before any work starts.",
+    ],
+    quickAnswer:
+      "AC service cost in Dubai depends on the number of units, the type of AC, how dirty the system is and how much access is needed. AC repair cost depends on the fault and any parts. AC installation cost depends on the pipe run and wall type. Send photos and we quote before work starts.",
+    includesTitle: "What decides the cost",
+    includes: [
+      "The number of AC units",
+      "The type of system: split, ducted, window or central",
+      "How long since the last service and how dirty the units are",
+      "The fault, for a repair, and whether parts are needed",
+      "Access to the indoor and outdoor units",
+      "Extras such as gas, drain repairs or a deep clean",
+      "How urgent the job is",
+    ],
+    sections: [
+      {
+        heading: "AC service cost: what affects the price",
+        body: [
+          "A routine AC service costs more or less depending on the number of units, the type of system and the level of cleaning. A well-kept split unit needs less work than one that has not been cleaned for years, and ducted and central systems take longer than a single split. Homes with several units can often be serviced in one visit.",
+        ],
+      },
+      {
+        heading: "AC repair cost: why the fault decides the price",
+        body: [
+          "AC repair cost depends on what has failed. A blocked drain or a dirty coil is a different job from a failed compressor or a refrigerant leak. The technician diagnoses the unit first, tells you what is wrong and gives you the price before starting.",
+        ],
+      },
+      {
+        heading: "Cheap AC service and cheapest AC repair near me",
+        body: [
+          "A low price only helps if the job is complete. When you compare quotes, check what each includes: whether the coils, drain line and gas pressure are covered, whether parts are priced separately, and whether the price is confirmed before work starts. A cheap AC service that skips the drain line or the outdoor unit usually costs more later.",
+        ],
+      },
+    ],
+    extras: [
+      {
+        type: "cards",
+        heading: "What changes the price of an AC job",
+        items: [
+          { icon: "fa-fan", title: "Number and type of units", text: "More units, or ducted and central systems, mean more work." },
+          { icon: "fa-broom", title: "Condition of the system", text: "A unit that has not been cleaned for a long time needs a deeper clean." },
+          { icon: "fa-screwdriver-wrench", title: "The fault and the parts", text: "A repair is priced by what has failed and whether a part is needed." },
+          { icon: "fa-ruler-combined", title: "Access and pipe run", text: "Installation depends on the pipe length, the wall type and where the outdoor unit goes." },
+          { icon: "fa-triangle-exclamation", title: "Urgency", text: "An emergency AC repair is arranged on the spot, and we explain the cost before starting." },
+          { icon: "fa-droplet", title: "Extras", text: "Gas, drain repairs or a deep clean are quoted before they are added." },
+        ],
+      },
+      {
+        type: "table",
+        heading: "AC cost by job type: what to expect",
+        intro: "We don't publish fixed prices, because each job differs. This is what decides the price of each:",
+        caption: "AC job types and what decides their cost",
+        columns: ["Job", "What decides the cost", "How we quote"],
+        rows: [
+          ["AC service and maintenance", "Number of units, system type, how dirty the units are", "Free quote after you tell us what you have"],
+          ["AC repair", "The fault, the type of AC and any parts", "Price confirmed after diagnosis, before repair"],
+          ["Emergency AC repair", "The fault, the type of AC and any parts", "Price explained before work starts"],
+          ["AC gas refill and leak repair", "The type of gas, the leak and the system size", "Quoted after a gas pressure check"],
+          ["AC installation", "AC type, pipe length, wall type, outdoor unit position", "Quote from a photo of the wall and outdoor unit position"],
+          ["Central AC and FCU maintenance", "Number of FCUs or zones, system size, access", "Quote after a site check or photos"],
+          ["Annual maintenance contract", "Number of units and number of visits a year", "Fixed yearly cost agreed in advance"],
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How to get an accurate AC quote",
+        items: [
+          { title: "Count your units", text: "Tell us how many AC units you have and where they are." },
+          { title: "Send photos", text: "A photo of the unit, its label and, for installation, the wall and outdoor unit position." },
+          { title: "Describe the problem", text: "For a repair, say what the AC is doing, including any noise, leak or error code." },
+          { title: "Get a free quote", text: "We give a free, no-obligation quote and confirm the price before any work starts." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "How to avoid surprises on an AC bill",
+        body: [
+          "Ask for the scope in writing or on WhatsApp: what is included, what is not, and what happens if the technician finds a further fault. Ask that any extra work is explained and approved before it is done. A regular AC service reduces the chance of an expensive repair, and an annual maintenance contract fixes the yearly cost for homes and buildings with several units.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does AC service cost in Dubai?",
+        a: "It depends on the number of units, the type of system and how much cleaning is needed. Tell us what you have and we give a free quote before work starts.",
+      },
+      {
+        q: "How much does AC repair cost in Dubai?",
+        a: "AC repair cost depends on the fault, the type of AC and whether parts are needed. The technician diagnoses the unit and tells you the price before starting.",
+      },
+      {
+        q: "How much does emergency AC repair cost?",
+        a: "The price depends on the fault and the parts, as with any repair. We explain the cost for your situation before any work starts.",
+      },
+      {
+        q: "What is the cost of an AC full service?",
+        a: "A full service covers filters, coils, drain line, gas pressure and electrics. The cost depends on the number of units and their condition, so we quote after you tell us what you have.",
+      },
+      {
+        q: "How much does AC installation cost?",
+        a: "It depends on the AC type, the number of units, the pipe length, the wall type and where the outdoor unit is fitted. Send a photo of the wall and the outdoor unit position for a quick quote.",
+      },
+      {
+        q: "How much does central AC maintenance cost?",
+        a: "It depends on the size of the system, the number of FCUs or zones and the access. We quote after a site check or photos. For several units, an annual maintenance contract fixes the yearly cost.",
+      },
+      {
+        q: "Is the cheapest AC service the best choice?",
+        a: "Not always. Check what the price includes: coils, drain line, gas pressure and the outdoor unit. A cheap service that skips these does not prevent breakdowns.",
+      },
+      {
+        q: "Do you give a quote before starting work?",
+        a: "Yes. We give a free, no-obligation quote and confirm the price before any work starts.",
+      },
+    ],
+    related: ["ac-maintenance-dubai", "ac-repair-dubai", "ac-installation-dubai"],
   },
 ];
 

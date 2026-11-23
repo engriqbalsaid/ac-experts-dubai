@@ -12,6 +12,7 @@ const service = (slug: string) => `/services/${slug}`;
 // Order matters: more specific phrases first (e.g. "gas leaks" before "leaks").
 const RULES: Rule[] = [
   { pattern: /\bannual maintenance contracts?\b/i, href: service("ac-annual-maintenance-contract-dubai") },
+  { pattern: /\b(?:AC service and repair costs?|AC service costs?|AC repair costs?|cost of AC servicing)\b/i, href: service("ac-service-cost-dubai") },
   { pattern: /\b(?:AC gas refills?|gas refills?|gas filling|refrigerant gas|low gas|gas leaks?)\b/i, href: service("ac-gas-refill-dubai") },
   { pattern: /\b(?:emergency AC repair|urgent repair|breakdowns? in mid-summer)\b/i, href: service("emergency-ac-repair-dubai") },
   { pattern: /\b(?:chillers?|chiller maintenance|chiller service|chilled-water systems?)\b/i, href: service("chiller-maintenance-dubai") },
