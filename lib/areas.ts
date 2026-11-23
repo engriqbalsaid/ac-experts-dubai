@@ -38,6 +38,10 @@ export const areas: Area[] = [
     popular: ["ac-maintenance-dubai", "ac-cleaning-dubai", "ac-repair-dubai", "central-ac-chiller-services-dubai"],
     faqs: [
       {
+        q: "Do you offer emergency AC repair in Palm Jumeirah?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Palm Jumeirah. We explain the fault and the price before any repair starts.",
+      },
+      {
         q: "Do you service villas on all the Palm Jumeirah fronds?",
         a: "Yes. We cover villas on the fronds as well as apartments and townhouses on the trunk and crescent.",
       },
@@ -66,6 +70,10 @@ export const areas: Area[] = [
     ],
     popular: ["ac-repair-dubai", "central-ac-chiller-services-dubai", "ac-water-leak-repair-dubai", "ac-cleaning-dubai"],
     faqs: [
+      {
+        q: "Do you offer emergency AC repair in Downtown Dubai?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Downtown Dubai. We explain the fault and the price before any repair starts.",
+      },
       {
         q: "Can you fix fan coil units in Downtown apartments?",
         a: "Yes. We clean, repair and maintain FCUs, thermostats, valves and drain lines in apartments connected to chilled-water systems.",
@@ -101,6 +109,10 @@ export const areas: Area[] = [
     popular: ["ac-maintenance-dubai", "central-ac-chiller-services-dubai", "ac-cleaning-dubai", "ac-annual-maintenance-contract-dubai"],
     faqs: [
       {
+        q: "Do you offer emergency AC repair in Arabian Ranches?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Arabian Ranches. We explain the fault and the price before any repair starts.",
+      },
+      {
         q: "Do you service ducted AC systems in Arabian Ranches villas?",
         a: "Yes. We service ducted and concealed AC units, ducts, diffusers and outdoor units for villas throughout Arabian Ranches.",
       },
@@ -130,6 +142,10 @@ export const areas: Area[] = [
     popular: ["ac-water-leak-repair-dubai", "ac-cleaning-dubai", "ac-repair-dubai", "ac-maintenance-dubai"],
     faqs: [
       {
+        q: "Do you offer emergency AC repair in Dubai Marina?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Dubai Marina. We explain the fault and the price before any repair starts.",
+      },
+      {
         q: "Why does my AC leak water in my Dubai Marina apartment?",
         a: "High humidity means more condensation, and dust or algae can block the drain line. Cleaning the drain and coil usually stops the leak.",
       },
@@ -142,11 +158,11 @@ export const areas: Area[] = [
   {
     slug: "damac-hills",
     name: "Damac Hills",
-    h1: "AC Services in Damac Hills",
+    h1: "AC Service & Repair in Damac Hills",
     metaTitle: "AC Service & Repair in Damac Hills | AC Maintenance",
     metaDescription:
       "AC service, repair and maintenance in Damac Hills villas, townhouses and apartments. Trained technicians, available 24/7. Call +971 52 440 9422.",
-    keywords: ["ac services in damac hills", "ac repair damac hills", "ac maintenance damac hills"],
+    keywords: ["ac service and repair in damac hills", "ac services in damac hills", "ac repair damac hills", "ac maintenance damac hills"],
     intro: [
       "We provide complete AC services in Damac Hills, including servicing, repairs, cleaning and installation for villas, townhouses and apartments around the community.",
       "Our technicians make it easy to keep your home cool, whether you need a single unit fixed or every AC in the house serviced.",
@@ -158,6 +174,10 @@ export const areas: Area[] = [
     ],
     popular: ["ac-maintenance-dubai", "ac-annual-maintenance-contract-dubai", "ac-repair-dubai", "ac-installation-dubai"],
     faqs: [
+      {
+        q: "Do you offer emergency AC repair in Damac Hills?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Damac Hills. We explain the fault and the price before any repair starts.",
+      },
       {
         q: "Do you cover all clusters in Damac Hills?",
         a: "Yes. We serve villas, townhouses and apartments throughout Damac Hills.",
@@ -171,11 +191,11 @@ export const areas: Area[] = [
   {
     slug: "dubai-hills",
     name: "Dubai Hills",
-    h1: "AC Repair & Services in Dubai Hills",
+    h1: "AC Repair & Services in Dubai Hills Estate",
     metaTitle: "AC Repair Dubai Hills Estate | AC Service & Maintenance",
     metaDescription:
       "AC repair, AC service and maintenance in Dubai Hills Estate for villas and apartments. Trained technicians, available 24/7. Call +971 52 440 9422.",
-    keywords: ["ac repair in dubai hills", "ac services in dubai hills", "ac maintenance dubai hills"],
+    keywords: ["ac repair in dubai hills", "ac repair dubai hills estate", "ac services in dubai hills", "ac maintenance dubai hills"],
     intro: [
       "We offer AC repair and maintenance throughout Dubai Hills Estate, serving both the villa neighbourhoods and the apartment buildings across the community.",
       "Our technicians handle everything from routine servicing to diagnosing faults in modern systems with smart thermostats and multiple cooling zones.",
@@ -187,6 +207,10 @@ export const areas: Area[] = [
     ],
     popular: ["ac-repair-dubai", "ac-maintenance-dubai", "hvac-services-dubai", "ac-cleaning-dubai"],
     faqs: [
+      {
+        q: "Do you offer emergency AC repair in Dubai Hills?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Dubai Hills. We explain the fault and the price before any repair starts.",
+      },
       {
         q: "Can you fix smart thermostats in Dubai Hills homes?",
         a: "Yes. We diagnose and repair thermostat and control problems, including programmable and smart thermostats connected to ducted systems.",
@@ -217,6 +241,10 @@ export const areas: Area[] = [
     popular: ["ac-maintenance-dubai", "split-ac-services-dubai", "ac-cleaning-dubai", "ac-gas-refill-dubai"],
     faqs: [
       {
+        q: "Do you offer emergency AC repair in JVC?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in JVC. We explain the fault and the price before any repair starts.",
+      },
+      {
         q: "Is your AC servicing in JVC affordable?",
         a: "Yes. We keep our prices competitive and quote clearly before any work. Contact us for a free quote for your apartment or villa.",
       },
@@ -246,6 +274,10 @@ export const areas: Area[] = [
     popular: ["ac-repair-dubai", "hvac-services-dubai", "central-ac-chiller-services-dubai", "ac-annual-maintenance-contract-dubai"],
     faqs: [
       {
+        q: "Do you offer emergency AC repair in JLT?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in JLT. We explain the fault and the price before any repair starts.",
+      },
+      {
         q: "Do you provide AC maintenance for offices in JLT?",
         a: "Yes. We service office AC and HVAC systems in JLT, including scheduled maintenance contracts for businesses.",
       },
@@ -274,6 +306,10 @@ export const areas: Area[] = [
     ],
     popular: ["ac-repair-dubai", "ac-motor-portable-ac-repair-dubai", "ac-water-leak-repair-dubai", "ac-maintenance-dubai"],
     faqs: [
+      {
+        q: "Do you offer emergency AC repair in The Greens?",
+        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in The Greens. We explain the fault and the price before any repair starts.",
+      },
       {
         q: "Is it worth repairing an older AC in The Greens?",
         a: "Often, yes. Many faults in older units, such as capacitors, motors or drain issues, are affordable to fix. We'll tell you honestly if replacement is the better option.",
