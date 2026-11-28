@@ -847,7 +847,72 @@ export const services: Service[] = [
         ],
       },
     ],
+    quickAnswer:
+      "Central AC and FCU maintenance in Dubai covers ducted systems, air handling units and the fan coil units in apartments and offices on chilled water. The technician cleans coils and filters, checks drains, valves, thermostats and airflow, and repairs faults such as water dripping from a ceiling FCU or a room that will not cool. We confirm the scope and price before work starts.",
+    extras: [
+      {
+        type: "table",
+        heading: "Which type of central AC do you have?",
+        intro: "The system decides what needs maintaining. Most Dubai homes and offices have one of these:",
+        caption: "Central AC system types and what we maintain",
+        columns: ["System", "Where you usually find it", "What we maintain"],
+        rows: [
+          ["Ducted central AC", "Villas and some offices", "Indoor unit, ducts, diffusers, filters, drain line and outdoor unit"],
+          ["Fan coil unit (FCU) on chilled water", "Apartments and offices on district cooling or a building chiller", "FCU coil, filter, drain line, valve and thermostat"],
+          ["Air handling unit (AHU)", "Larger buildings, halls and offices", "Coils, filters, belts, motors and drains"],
+          ["Chiller plant", "The building's plant room or roof", "Covered by our chiller maintenance service"],
+        ],
+      },
+      {
+        type: "cards",
+        heading: "Common central AC and FCU faults",
+        intro: "These are the faults we are called to most often, and what usually causes them.",
+        items: [
+          { icon: "fa-droplet", title: "Water dripping from a ceiling FCU", text: "Usually a blocked or poorly sloped drain line or a full drain pan. We clear the drain, check the pan and fix the cause." },
+          { icon: "fa-wind", title: "Weak or uneven airflow", text: "A dirty filter, a clogged coil or a failing fan motor cuts airflow. We clean the coil and filter and test the fan." },
+          { icon: "fa-gauge-high", title: "A room that will not cool", text: "On an FCU it can be a stuck valve or a faulty thermostat. On a ducted system it can be a damper, a sensor or a zone control." },
+          { icon: "fa-triangle-exclamation", title: "Noise or vibration", text: "Worn bearings, loose fan parts or debris in the blower. We find the source before it damages the motor." },
+          { icon: "fa-bolt", title: "Thermostat not responding", text: "We test the thermostat, sensors and wiring and replace the part that has failed." },
+          { icon: "fa-wrench", title: "Musty smell from the vents", text: "A dirty coil or standing water in the drain pan. We clean the coil and drain and flush the line." },
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How a central AC or FCU visit works",
+        items: [
+          { title: "Tell us the system", text: "Call or WhatsApp with the type of system, the number of units and your area. A photo of the unit helps." },
+          { title: "Inspection", text: "The technician checks the coil, filter, drain, valve, thermostat and airflow, and explains what needs doing." },
+          { title: "A clear price before work starts", text: "You approve the scope and the price before anything is done." },
+          { title: "Cleaning and repair", text: "Coils, filters and drains are cleaned and faulty parts are repaired or replaced." },
+          { title: "Test and advice", text: "We run the system to confirm even cooling and a clear drain, and advise on a service schedule." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Central AC repair or maintenance, and what about the chiller?",
+        body: [
+          "Choose central AC repair when a room is not cooling, water is dripping from the unit or the system will not start. Choose maintenance to keep a working system clean and efficient before the summer peak.",
+          "The fan coil units in your rooms are what we maintain in apartments and offices. The chiller plant that cools the building's water is a separate system: see our chiller maintenance service. For a building-wide schedule, ask about an annual maintenance contract.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: "What is an FCU in an apartment?",
+        a: "A fan coil unit is the indoor unit, usually in the ceiling, that cools a room using chilled water from the building's chiller or district cooling. It has a coil, a fan, a filter, a drain line and a thermostat, and these are the parts we clean and repair.",
+      },
+      {
+        q: "Why is water dripping from my FCU?",
+        a: "The usual cause is a blocked or poorly sloped drain line, or a full drain pan. A dirty filter or coil that makes the coil freeze can also cause drips. Tell us what you see and we clear the drain and fix the cause.",
+      },
+      {
+        q: "Why is one room not cooling in my ducted AC?",
+        a: "It can be a dirty filter or coil, a closed or faulty damper, a sensor or thermostat fault, or a duct problem. We check the whole system, including the controls, because the cause is often not in the room that feels warm.",
+      },
+      {
+        q: "What is the difference between FCU maintenance and chiller maintenance?",
+        a: "FCU maintenance covers the indoor fan coil units in each room. Chiller maintenance covers the plant that cools the water those units use, which is usually the building's responsibility. See our chiller maintenance service for the plant.",
+      },
       {
         q: "Do you service central AC in villas?",
         a: "Yes. Many villas in Dubai use ducted central systems. We service the indoor units, ducts, diffusers and outdoor units together.",
@@ -1293,7 +1358,42 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "table",
+        heading: "Portable AC problems and what usually causes them",
+        intro: "Portable units fail in a few predictable ways. This table shows the usual cause and the repair.",
+        caption: "Portable AC symptoms, likely causes and the repair",
+        columns: ["Symptom", "Likely cause", "What the repair involves"],
+        rows: [
+          ["Not cooling", "Blocked filter, a kinked or disconnected exhaust hose, a room too large for the unit or low refrigerant", "Clean the filter, check the hose and airflow, then test the system and gas pressure"],
+          ["Water leaking or a full-tank warning", "A full condensate tank or a blocked drain outlet", "Drain and clean the tank and outlet and check the float switch"],
+          ["Noisy or rattling", "A loose fan, a worn motor or a unit that is not level", "Tighten or rebalance the fan, or replace the fan motor"],
+          ["Will not start", "A power, control board or thermostat fault", "Test the electrics and replace the faulty part"],
+          ["Freezing up", "A dirty filter or coil restricting airflow", "Clean the coil and filter and restore the airflow"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Repair or replace a portable AC?",
+        body: [
+          "Portable units cost less than split ACs, so ask for a diagnosis before you decide. Repair makes sense for a single part such as a capacitor, a fan motor or a float switch. A unit with a failed compressor can cost nearly as much to repair as to replace. We tell you honestly which is better, with the price, before any work starts.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: "Why is my portable AC not cooling?",
+        a: "Check that the filter is clean and that the exhaust hose is connected, straight and venting outside. If the unit still blows warm air, the cause may be a failed fan motor, a capacitor fault or low refrigerant, which a technician needs to test.",
+      },
+      {
+        q: "Why is my portable AC leaking water?",
+        a: "Most portable ACs collect moisture in a tank or drain it through an outlet. A full tank, a blocked outlet or a unit that is not level will make it overflow. If emptying the tank does not stop the leak, we check the drain and the float switch.",
+      },
+      {
+        q: "How much does portable AC repair cost?",
+        a: "It depends on the fault and whether a part is needed. We diagnose first and give you the price before repairing anything.",
+      },
       {
         q: "Is it worth repairing an AC motor?",
         a: "Usually yes. Replacing a fan motor or capacitor costs far less than a new air conditioner. Our technician will tell you honestly if a new AC installation makes more sense.",

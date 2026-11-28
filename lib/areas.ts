@@ -166,6 +166,7 @@ export const areas: Area[] = [
     intro: [
       "We provide complete AC services in Damac Hills, including servicing, repairs, cleaning and installation for villas, townhouses and apartments around the community.",
       "Our technicians make it easy to keep your home cool, whether you need a single unit fixed or every AC in the house serviced.",
+      "This page covers Damac Hills. If your home is in Dubai Hills Estate, a different community, see our Dubai Hills page.",
     ],
     localHeading: "Keeping newer homes running efficiently",
     local: [
@@ -186,6 +187,14 @@ export const areas: Area[] = [
         q: "My AC is still new. Does it need servicing?",
         a: "Yes. Dust builds up quickly in Dubai even in new systems. Regular servicing keeps efficiency high and helps the system last longer.",
       },
+      {
+        q: "Is Damac Hills the same as Dubai Hills Estate?",
+        a: "No. They are different communities with different developers. We serve both: this page covers Damac Hills, and our Dubai Hills page covers Dubai Hills Estate.",
+      },
+      {
+        q: "Do Damac Hills homes use ducted AC?",
+        a: "Villas and townhouses here commonly use ducted systems or several split units. We service each unit, clean the coils and filters, check the gas and clear the drain lines before the summer peak.",
+      },
     ],
   },
   {
@@ -199,6 +208,7 @@ export const areas: Area[] = [
     intro: [
       "We offer AC repair and maintenance throughout Dubai Hills Estate, serving both the villa neighbourhoods and the apartment buildings across the community.",
       "Our technicians handle everything from routine servicing to diagnosing faults in modern systems with smart thermostats and multiple cooling zones.",
+      "This page covers Dubai Hills Estate. If your home is in Damac Hills, a different community, see our Damac Hills page.",
     ],
     localHeading: "Modern systems, multiple zones",
     local: [
@@ -218,6 +228,14 @@ export const areas: Area[] = [
       {
         q: "Do you service apartments in Dubai Hills as well as villas?",
         a: "Yes. We cover villas, townhouses and apartments across Dubai Hills Estate.",
+      },
+      {
+        q: "Is Dubai Hills Estate the same as Damac Hills?",
+        a: "No. They are different communities with different developers. We serve both: this page covers Dubai Hills Estate, and our Damac Hills page covers Damac Hills.",
+      },
+      {
+        q: "One zone in my ducted AC is not cooling. Why?",
+        a: "The cause can be a dirty filter, a faulty sensor or damper, or a control setting. We troubleshoot the whole system, including the controls, so each zone gets the right amount of cooling.",
       },
     ],
   },
