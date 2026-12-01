@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { setDefaultConsent } from "@/lib/consent";
 
 // Loads Google Tag Manager on the visitor's first interaction (scroll, tap,
 // click, key press, mouse movement). GTM + the Google Ads tag are the largest
@@ -13,6 +14,10 @@ let loaded = false;
 
 export default function GtmLoader({ id }: { id: string }) {
   useEffect(() => {
+    // Consent Mode default (granted unless the visitor declined in the cookie
+    // banner), queued ahead of gtm.js so no tag fires before it is set.
+    setDefaultConsent();
+
     const load = () => {
       if (loaded) return;
       loaded = true;

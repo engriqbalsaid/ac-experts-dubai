@@ -30,6 +30,7 @@ const companyLinks = [
   `- [About us](${site.url}/about)`,
   `- [Contact](${site.url}/contact)`,
   `- [Terms & Conditions](${site.url}/terms)`,
+  `- [Privacy Policy](${site.url}/privacy-policy)`,
 ];
 
 // https://llmstxt.org
