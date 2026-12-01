@@ -1964,3 +1964,82 @@ summary:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+/* Cookie consent banner (components/CookieBanner.tsx). */
+.cookie-banner {
+  position: fixed;
+  z-index: 9998;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  max-width: 420px;
+  padding: 16px;
+  background: #fff;
+  color: #2a2f3c;
+  border: 1px solid #d9dce3;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.cookie-banner__title {
+  margin: 0 0 4px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #00045f;
+}
+.cookie-banner__text {
+  margin: 0;
+}
+.cookie-banner__text a {
+  color: #b32a0f;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.cookie-banner__actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.cookie-banner__btn {
+  min-height: 40px;
+  padding: 0 20px;
+  border: 1px solid #8a90a0;
+  border-radius: 6px;
+  background: #fff;
+  color: #2a2f3c;
+  font-weight: 700;
+  cursor: pointer;
+}
+.cookie-banner__btn:hover {
+  background: #eef0f4;
+}
+.cookie-banner__btn--accept {
+  background: #b32a0f;
+  border-color: #b32a0f;
+  color: #fff;
+}
+.cookie-banner__btn--accept:hover {
+  background: #8f2109;
+}
+.cookie-banner__btn:focus-visible,
+.cookie-banner__text a:focus-visible {
+  outline: 2px solid #00045f;
+  outline-offset: 2px;
+}
+@media (min-width: 576px) {
+  .cookie-banner {
+    right: auto;
+    left: 20px;
+    bottom: 20px;
+  }
+}
+
+/* Footer links: the theme orange is only 3.2:1 on the dark footer bar, so use a
+   lighter shade that passes the 4.5:1 text contrast minimum. */
+.copyright-text a {
+  color: #ff8a6b;
+}
+.copyright-text a:hover {
+  color: #fff;
+}

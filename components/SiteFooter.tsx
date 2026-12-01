@@ -100,6 +100,8 @@ export default function SiteFooter() {
               <a href="/about">About Us</a>
               {" · "}
               <a href="/terms">Terms &amp; Conditions</a>
+              {" · "}
+              <a href="/privacy-policy">Privacy Policy</a>
             </p>
           </div>
         </div>

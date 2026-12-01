@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Lato } from "next/font/google";
+import CookieBanner from "@/components/CookieBanner";
 import GtmLoader from "@/components/GtmLoader";
 import WebMcp from "@/components/WebMcp";
 import { services } from "@/lib/services";
@@ -91,6 +92,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main>{children}</main>
         <SiteFooter />
         <PopupForm />
+        <CookieBanner />
         <LegacyScripts />
         <GtmLoader id={GTM_ID} />
       </body>
