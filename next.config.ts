@@ -23,6 +23,9 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      // Browsers that have visited once go straight to https:// next time,
+      // skipping the http -> https redirect (about 0.6 s on mobile).
+      { source: "/:path*", headers: [{ key: "Strict-Transport-Security", value: "max-age=31536000" }] },
       { source: "/assets/:path*", headers: [{ key: "Cache-Control", value: YEAR }] },
       {
         source: "/:file(icon-192.png|favicon.ico|icon.png|apple-icon.png)",

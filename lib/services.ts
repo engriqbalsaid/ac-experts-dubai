@@ -684,11 +684,17 @@ export const services: Service[] = [
   {
     slug: "ac-gas-refill-dubai",
     name: "AC Gas Filling",
-    h1: "AC Gas Filling & Refill in Dubai",
-    metaTitle: "AC Gas Filling Dubai | AC Gas Refill & Leak Repair",
+    h1: "AC Gas Refill & AC Gas Filling in Dubai",
+    metaTitle: "AC Gas Refill Dubai | AC Gas Refilling & Leak Repair",
     metaDescription:
-      "AC gas filling and refill in Dubai with leak detection. Restore cold air in split and central units. Trained technicians, honest advice. Call today.",
+      "AC gas refill in Dubai: leak check, vacuum and recharge with the right refrigerant for split, window and ducted ACs. Call or WhatsApp +971 52 440 9422.",
     keywords: [
+      "ac gas refill",
+      "ac gas refilling",
+      "gas refill in ac",
+      "ac refill gas",
+      "ac refilling gas",
+      "ac gas top up dubai",
       "ac gas filling",
       "ac gas filling near me",
       "home ac gas refill",
@@ -702,6 +708,8 @@ export const services: Service[] = [
       "If your AC runs but the air isn't cold, low refrigerant gas is one of the most common causes. Our AC gas filling service checks your system's pressure, finds out why the gas is low and refills it to the manufacturer's specification.",
       "We provide home AC gas refill for split, window and ducted units, and gas charging for commercial systems across Dubai.",
     ],
+    quickAnswer:
+      "An AC gas refill restores the refrigerant your air conditioner needs to cool. Because an AC is a sealed system, low gas almost always means a leak, so a proper gas refill starts with a pressure check and leak test, then the leak is repaired, the system is vacuumed and recharged with the correct refrigerant, and the cooling is tested.",
     includesTitle: "Our AC gas refill service includes",
     includes: [
       "Refrigerant pressure check",
@@ -725,6 +733,51 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "steps",
+        heading: "How AC gas refilling works",
+        intro: "A gas refill done properly is more than connecting a cylinder. These are the steps our technician follows on every AC gas refilling job.",
+        items: [
+          { title: "Check the cooling and pressure", text: "We measure the air temperature at the indoor unit and connect gauges to read the system pressure, so we know whether the gas is really low." },
+          { title: "Find the leak", text: "We test the flare nuts, joints, copper pipes and coils, the places where refrigerant usually escapes, and show you where the leak is." },
+          { title: "Repair the leak", text: "Leaking flare joints are remade and damaged pipe sections repaired, so the new gas stays in the system." },
+          { title: "Vacuum the system", text: "Where the system has been opened, we vacuum it to remove air and moisture, which would otherwise reduce cooling and damage the compressor." },
+          { title: "Recharge with the correct refrigerant", text: "We fill the refrigerant type shown on your unit's rating plate to the manufacturer's specification, not by guesswork." },
+          { title: "Test and hand over", text: "We run the AC, check the pressures and the air temperature again, and explain what we found and what we did." },
+        ],
+      },
+      {
+        type: "table",
+        heading: "Low gas or something else?",
+        intro: "Several faults feel like low gas. We check all of them before refilling, so you only pay for what your AC needs.",
+        caption: "Common symptoms and what can cause them",
+        columns: ["What you notice", "Can be low gas?", "Other common causes we check"],
+        rows: [
+          ["Air is not cold enough", "Yes", "Dirty filters or coil, outdoor unit blocked or in direct heat"],
+          ["Ice on the indoor coil or copper pipes", "Yes", "Blocked filter, weak indoor fan, dirty coil"],
+          ["Outdoor unit runs but the room stays warm", "Yes", "Faulty capacitor, compressor or outdoor fan motor"],
+          ["Hissing or bubbling sound", "Often a leak", "Normal refrigerant flow sound at start-up"],
+          ["Water dripping from the indoor unit", "Sometimes", "Blocked drain line, dirty coil"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Refrigerant types we work with",
+        body: [
+          "The refrigerant type is printed on your unit's rating plate. Most newer split ACs in Dubai use R410A or R32, while some older units still use R22, which is being phased out internationally. Refrigerants can't be mixed, so we always fill the exact type your system was designed for.",
+          "If your older R22 unit keeps losing gas, we will tell you honestly whether repairing it makes sense or whether a replacement and new AC installation is the better long-term choice.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "AC gas refill near me in Dubai",
+        body: [
+          "We carry out AC gas refills across Dubai, including Dubai Marina, JLT, JVC, Downtown Dubai, Business Bay, Palm Jumeirah, Dubai Hills, Arabian Ranches and Al Barsha. Tell us your area and the type of AC, and send a photo of the rating plate if you can, so the technician brings the right refrigerant.",
+          "If your AC has stopped completely in the heat, our emergency AC repair team is available 24/7. For the factors that decide the price of a gas refill, see our guide to AC service costs.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "How do I know if my AC needs gas?",
@@ -738,8 +791,28 @@ export const services: Service[] = [
         q: "Do you refill all refrigerant types?",
         a: "We work with the common refrigerants used in residential and commercial AC systems, and always use the type specified for your unit.",
       },
+      {
+        q: "How much does an AC gas refill cost in Dubai?",
+        a: "It depends on the type and size of the unit, the refrigerant it uses, and whether a leak needs repairing first. The technician checks the system and tells you the price before any work starts.",
+      },
+      {
+        q: "Is it safe to keep running my AC with low gas?",
+        a: "It is better not to. With low refrigerant the AC runs longer without cooling, coils can freeze, and the compressor can overheat, which turns a gas refill into a much bigger repair.",
+      },
+      {
+        q: "Can I refill AC gas myself?",
+        a: "No. A gas refill needs pressure gauges, leak testing, a vacuum pump and the correct refrigerant, and refrigerant must be handled by a trained technician. Overfilling or using the wrong gas can damage the compressor.",
+      },
+      {
+        q: "How long does an AC gas refill take?",
+        a: "A straightforward refill on a split AC is usually done in one visit. If a leak has to be found and repaired, or the system needs vacuuming, it takes longer, and we tell you before we start.",
+      },
+      {
+        q: "What is the difference between AC gas filling and AC gas top-up?",
+        a: "A top-up adds gas to a system that still has some, while a full gas filling recharges a system after a leak repair or after it has been emptied. In both cases we find and fix the leak first, so the gas stays in.",
+      },
     ],
-    related: ["ac-repair-dubai", "ac-maintenance-dubai", "split-ac-services-dubai"],
+    related: ["ac-repair-dubai", "ac-water-leak-repair-dubai", "split-ac-services-dubai", "emergency-ac-repair-dubai"],
   },
   {
     slug: "split-ac-services-dubai",
@@ -1323,13 +1396,15 @@ export const services: Service[] = [
   {
     slug: "ac-motor-portable-ac-repair-dubai",
     name: "AC Motor & Portable AC Repair",
-    h1: "AC Motor Repair & Portable AC Fixing in Dubai",
-    metaTitle: "AC Motor Repair & Portable AC Fixing Dubai",
+    h1: "Portable Air Conditioner Repair & AC Motor Repair in Dubai",
+    metaTitle: "Portable Air Conditioner Repair & AC Motor Repair Dubai",
     metaDescription:
-      "AC fan motor and compressor repair, plus portable AC fixing in Dubai. Fast diagnosis, quality parts and honest pricing. Book a technician today.",
+      "Portable air conditioner repair and AC fan motor or compressor repair in Dubai. Clear diagnosis, price before work. Call or WhatsApp +971 52 440 9422.",
     keywords: [
       "ac motor repair near me",
       "portable ac fixing",
+      "portable air conditioner repair",
+      "portable air conditioner repair service",
       "ac fan motor repair dubai",
       "ac compressor repair dubai",
       "ac fixing",
