@@ -7,7 +7,7 @@ export const site = {
   url: "https://acexpertsdubai.com",
   title: "AC Repair & Maintenance in Dubai | AC Experts Dubai",
   description:
-    "AC repair, maintenance, installation and cleaning for homes and businesses across Dubai. Trained technicians, available 24/7. Call +971 52 440 9422.",
+    "AC repair, maintenance, installation and cleaning for homes and businesses across Dubai. Trained technicians, open 8 AM to 8 PM every day. Call +971 52 440 9422.",
   phone: "+971 52 440 9422",
   phoneHref: "tel:+971524409422",
   whatsapp: "https://wa.me/971528277836",
@@ -15,8 +15,8 @@ export const site = {
   city: "Dubai",
   country: "AE",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dubai",
-  // Open around the clock (confirmed by the business).
-  hours: "24/7",
+  // 8 AM to 8 PM, every day (the owner set the same hours for all three sites on 2026-12-09).
+  hours: "8 AM – 8 PM, every day",
   // The legal entity that operates the brand.
   operator: {
     name: "Top Tier Technical Services LLC",

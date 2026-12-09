@@ -12,7 +12,7 @@ const contactCards = [
   { icon: "fa-brands fa-whatsapp", label: "WhatsApp", value: "Chat with us on WhatsApp", href: site.whatsapp, external: true },
   { icon: "fa-envelope", label: "Email", value: site.email, href: `mailto:${site.email}` },
   { icon: "fa-location-dot", label: "Coverage area", value: `All areas of ${site.city}, UAE`, href: "/areas" },
-  { icon: "fa-clock", label: "Opening hours", value: "Available 24/7, every day" },
+  { icon: "fa-clock", label: "Opening hours", value: "8 AM – 8 PM, every day" },
 ];
 
 // Contact block used at the bottom of every page: contact details on one

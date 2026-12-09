@@ -150,7 +150,7 @@ export const services: Service[] = [
       },
       {
         q: "How quickly can you repair my AC?",
-        a: "Call or WhatsApp us any time and we'll arrange the earliest available visit. Our technicians carry common spare parts, so many repairs can be completed during the first visit. If a specific part must be ordered, we'll tell you how long it will take.",
+        a: "Call or WhatsApp us between 8 AM and 8 PM, any day of the week, and we'll arrange the earliest available visit. Our technicians carry common spare parts, so many repairs can be completed during the first visit. If a specific part must be ordered, we'll tell you how long it will take.",
       },
       {
         q: "Which AC brands do you repair?",
@@ -774,7 +774,7 @@ export const services: Service[] = [
         heading: "AC gas refill near me in Dubai",
         body: [
           "We carry out AC gas refills across Dubai, including Dubai Marina, JLT, JVC, Downtown Dubai, Business Bay, Palm Jumeirah, Dubai Hills, Arabian Ranches and Al Barsha. Tell us your area and the type of AC, and send a photo of the rating plate if you can, so the technician brings the right refrigerant.",
-          "If your AC has stopped completely in the heat, our emergency AC repair team is available 24/7. For the factors that decide the price of a gas refill, see our guide to AC service costs.",
+          "If your AC has stopped completely in the heat, our emergency AC repair team is available from 8 AM to 8 PM, seven days a week. For the factors that decide the price of a gas refill, see our guide to AC service costs.",
         ],
       },
     ],
@@ -1189,10 +1189,10 @@ export const services: Service[] = [
   {
     slug: "emergency-ac-repair-dubai",
     name: "Emergency AC Repair",
-    h1: "Emergency AC Repair in Dubai, 24/7",
-    metaTitle: "Emergency AC Repair Dubai | 24/7 Emergency AC Service",
+    h1: "Emergency AC Repair in Dubai",
+    metaTitle: "Emergency AC Repair Dubai | 8 AM to 8 PM, 7 Days",
     metaDescription:
-      "Emergency AC repair and emergency AC service in Dubai, 24/7. AC stopped, leaking or tripping? Call or WhatsApp +971 52 440 9422 for an AC technician.",
+      "Emergency AC repair and emergency AC service in Dubai, 8 AM to 8 PM, seven days a week. AC stopped, leaking or tripping? Call or WhatsApp +971 52 440 9422 for an AC technician.",
     keywords: [
       "emergency ac repair dubai",
       "emergency ac service",
@@ -1201,7 +1201,6 @@ export const services: Service[] = [
       "emergency ac unit repair",
       "emergency home ac repair",
       "emergency ac repair near me",
-      "24/7 ac repair in dubai",
       "urgent ac repair dubai",
       "ac breakdown dubai",
       "ac emergency",
@@ -1210,7 +1209,7 @@ export const services: Service[] = [
     image: { ...img.hero1, alt: "Emergency AC technician arriving to repair a broken air conditioner" },
     cardText: "Round-the-clock help when your AC breaks down and you can't wait for cooling.",
     intro: [
-      "An AC breakdown in Dubai's summer isn't just uncomfortable, it can be a real risk for children, elderly family members, pets and sensitive equipment. Our emergency AC repair service is built for exactly these moments, and our line is open 24/7.",
+      "An AC breakdown in Dubai's summer isn't just uncomfortable, it can be a real risk for children, elderly family members, pets and sensitive equipment. Our emergency AC repair service is built for exactly these moments, and our line is open from 8 AM to 8 PM, seven days a week.",
       "Call or WhatsApp us and an emergency AC technician will be arranged as quickly as possible, equipped to diagnose and fix the most common breakdowns on the first visit.",
     ],
     quickAnswer:
@@ -1302,8 +1301,8 @@ export const services: Service[] = [
         a: "Emergency AC repair is an urgent callout when your air conditioner stops working, leaks heavily, trips the electrics or smells of burning, and you can't wait for a routine appointment. A technician diagnoses the fault, explains it and repairs it, usually on the first visit.",
       },
       {
-        q: "Do you offer 24/7 emergency AC service in Dubai?",
-        a: "Yes. Our line is open 24/7. Call or WhatsApp +971 52 440 9422 any time and we will arrange an emergency AC technician.",
+        q: "Do you offer emergency AC service in Dubai?",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week. Call or WhatsApp +971 52 440 9422 in those hours and we will arrange an emergency AC technician.",
       },
       {
         q: "How fast can an emergency AC technician arrive?",
@@ -1326,8 +1325,8 @@ export const services: Service[] = [
         a: "No. Switch it off at the isolator immediately and call a technician. A burning smell can indicate an electrical fault, such as a failing fan motor or capacitor.",
       },
       {
-        q: "Can you do an emergency AC fix at night or at the weekend?",
-        a: "Yes. We are available 24/7, including nights and weekends. Call or WhatsApp us and tell us your area.",
+        q: "Can you do an emergency AC fix at the weekend?",
+        a: "Yes. We work from 8 AM to 8 PM, seven days a week, including weekends. Call or WhatsApp us and tell us your area.",
       },
       {
         q: "Do you offer emergency AC repair near me?",

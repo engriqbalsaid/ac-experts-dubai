@@ -63,8 +63,8 @@ const features = [
   },
   {
     icon: "feature_card_3.svg",
-    title: "Available 24/7",
-    text: "Call or WhatsApp any time, day or night. We're available around the clock for AC breakdowns across Dubai.",
+    title: "Open Every Day",
+    text: "Call or WhatsApp between 8 AM and 8 PM, seven days a week, for AC breakdowns across Dubai.",
   },
 ];
 
@@ -210,7 +210,7 @@ export default function Home() {
                   <img src="/assets/img/normal/about_2_2.webp" alt="Technician checking an AC control panel" width={223} height={203} loading="lazy" />
                 </div>
                 <div className="choose-box">
-                  <div className="choose-box_number">24/7</div>
+                  <div className="choose-box_number">7 Days</div>
                   <span className="choose-box_text">
                     AC Support <br /> Across Dubai
                   </span>
@@ -428,7 +428,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="choose-box">
-                  <div className="choose-box_number">24/7</div>
+                  <div className="choose-box_number">7 Days</div>
                   <span className="choose-box_text">AC Support</span>
                   <a href={WHATSAPP} className="themeholy-btn">
                     Contact Us Now
