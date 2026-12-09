@@ -72,7 +72,7 @@ export default function SiteHeader() {
                 <div className="menu-top">
                   <div className="row gx-0 justify-content-between align-items-center">
                     <div className="col-auto d-none d-lg-block">
-                      <ContactInfo icon="fa-phone" label="Call Us Any Time:" href={site.phoneHref} value={site.phone} />
+                      <ContactInfo icon="fa-phone" label="Call Us 8 AM – 8 PM:" href={site.phoneHref} value={site.phone} />
                     </div>
                     <div className="col-auto d-none d-lg-block">
                       <ContactInfo icon="fa-messages" label="Email Us:" href={`mailto:${site.email}`} value={site.email} />

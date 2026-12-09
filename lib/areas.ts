@@ -24,7 +24,7 @@ export const areas: Area[] = [
     h1: "AC Repair & Maintenance in Palm Jumeirah",
     metaTitle: "AC Repair Palm Jumeirah | AC Service & Maintenance",
     metaDescription:
-      "AC repair, AC service and maintenance on Palm Jumeirah for villas and apartments. Trained technicians, available 24/7. Call +971 52 440 9422.",
+      "AC repair, AC service and maintenance on Palm Jumeirah for villas and apartments. Trained technicians, open 8 AM to 8 PM every day. Call +971 52 440 9422.",
     keywords: ["ac services in palm", "ac maintenance palm", "ac repair in palm", "ac repair palm jumeirah"],
     intro: [
       "From the villas on the fronds to the apartments along the trunk, we provide AC services across Palm Jumeirah, including repairs, routine maintenance, deep cleaning and gas refills.",
@@ -39,7 +39,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in Palm Jumeirah?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Palm Jumeirah. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in Palm Jumeirah. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Do you service villas on all the Palm Jumeirah fronds?",
@@ -72,7 +72,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in Downtown Dubai?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Downtown Dubai. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in Downtown Dubai. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Can you fix fan coil units in Downtown apartments?",
@@ -110,7 +110,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in Arabian Ranches?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Arabian Ranches. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in Arabian Ranches. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Do you service ducted AC systems in Arabian Ranches villas?",
@@ -143,7 +143,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in Dubai Marina?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Dubai Marina. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in Dubai Marina. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Why does my AC leak water in my Dubai Marina apartment?",
@@ -161,7 +161,7 @@ export const areas: Area[] = [
     h1: "AC Service & Repair in Damac Hills",
     metaTitle: "AC Service & Repair in Damac Hills | AC Maintenance",
     metaDescription:
-      "AC service, repair and maintenance in Damac Hills villas, townhouses and apartments. Trained technicians, available 24/7. Call +971 52 440 9422.",
+      "AC service, repair and maintenance in Damac Hills villas, townhouses and apartments. Trained technicians, open 8 AM to 8 PM every day. Call +971 52 440 9422.",
     keywords: ["ac service and repair in damac hills", "ac services in damac hills", "ac repair damac hills", "ac maintenance damac hills"],
     intro: [
       "We provide complete AC services in Damac Hills, including servicing, repairs, cleaning and installation for villas, townhouses and apartments around the community.",
@@ -177,7 +177,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in Damac Hills?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Damac Hills. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in Damac Hills. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Do you cover all clusters in Damac Hills?",
@@ -203,7 +203,7 @@ export const areas: Area[] = [
     h1: "AC Repair & Services in Dubai Hills Estate",
     metaTitle: "AC Repair Dubai Hills Estate | AC Service & Maintenance",
     metaDescription:
-      "AC repair, AC service and maintenance in Dubai Hills Estate for villas and apartments. Trained technicians, available 24/7. Call +971 52 440 9422.",
+      "AC repair, AC service and maintenance in Dubai Hills Estate for villas and apartments. Trained technicians, open 8 AM to 8 PM every day. Call +971 52 440 9422.",
     keywords: ["ac repair in dubai hills", "ac repair dubai hills estate", "ac services in dubai hills", "ac maintenance dubai hills"],
     intro: [
       "We offer AC repair and maintenance throughout Dubai Hills Estate, serving both the villa neighbourhoods and the apartment buildings across the community.",
@@ -219,7 +219,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in Dubai Hills?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in Dubai Hills. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in Dubai Hills. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Can you fix smart thermostats in Dubai Hills homes?",
@@ -260,7 +260,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in JVC?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in JVC. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in JVC. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Is your AC servicing in JVC affordable?",
@@ -293,7 +293,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in JLT?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in JLT. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in JLT. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Do you provide AC maintenance for offices in JLT?",
@@ -326,7 +326,7 @@ export const areas: Area[] = [
     faqs: [
       {
         q: "Do you offer emergency AC repair in The Greens?",
-        a: "Yes. Our line is open 24/7, so you can call or WhatsApp us any time for an emergency AC technician in The Greens. We explain the fault and the price before any repair starts.",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in The Greens. We explain the fault and the price before any repair starts.",
       },
       {
         q: "Is it worth repairing an older AC in The Greens?",

@@ -41,12 +41,12 @@ export function BusinessJsonLd() {
             telephone,
             email: site.email,
             address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: site.country },
-            // Open 24/7.
+            // Open 8 AM to 8 PM, every day.
             openingHoursSpecification: {
               "@type": "OpeningHoursSpecification",
               dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-              opens: "00:00",
-              closes: "23:59",
+              opens: "08:00",
+              closes: "20:00",
             },
             parentOrganization: { "@id": OPERATOR_ID },
             areaServed: [
@@ -61,8 +61,8 @@ export function BusinessJsonLd() {
               hoursAvailable: {
                 "@type": "OpeningHoursSpecification",
                 dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-                opens: "00:00",
-                closes: "23:59",
+                opens: "08:00",
+                closes: "20:00",
               },
               availableLanguage: ["English"],
             },
