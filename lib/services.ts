@@ -1192,7 +1192,7 @@ export const services: Service[] = [
     h1: "Emergency AC Repair in Dubai",
     metaTitle: "Emergency AC Repair Dubai | 8 AM to 8 PM, 7 Days",
     metaDescription:
-      "Emergency AC repair and emergency AC service in Dubai, 8 AM to 8 PM, seven days a week. AC stopped, leaking or tripping? Call or WhatsApp +971 52 440 9422 for an AC technician.",
+      "Emergency AC repair in Dubai, 8 AM to 8 PM, seven days a week. AC stopped, leaking or tripping? Call or WhatsApp +971 52 440 9422 for a technician.",
     keywords: [
       "emergency ac repair dubai",
       "emergency ac service",
@@ -1207,7 +1207,7 @@ export const services: Service[] = [
     ],
     icon: "service_box_4.svg",
     image: { ...img.hero1, alt: "Emergency AC technician arriving to repair a broken air conditioner" },
-    cardText: "Round-the-clock help when your AC breaks down and you can't wait for cooling.",
+    cardText: "Urgent help from 8 AM to 8 PM every day when your AC breaks down and you can't wait for cooling.",
     intro: [
       "An AC breakdown in Dubai's summer isn't just uncomfortable, it can be a real risk for children, elderly family members, pets and sensitive equipment. Our emergency AC repair service is built for exactly these moments, and our line is open from 8 AM to 8 PM, seven days a week.",
       "Call or WhatsApp us and an emergency AC technician will be arranged as quickly as possible, equipped to diagnose and fix the most common breakdowns on the first visit.",
