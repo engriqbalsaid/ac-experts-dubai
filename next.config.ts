@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
       { source: "/thank-you.html", destination: "/contact", permanent: true },
       { source: "/error.html", destination: "/contact", permanent: true },
       { source: "/mail.php", destination: "/contact", permanent: true },
+      // Old URL Google still requests; commercial cooling lives on the chiller page.
+      { source: "/services/commercial-maintenance", destination: "/services/chiller-maintenance-dubai", permanent: true },
     ];
   },
   async headers() {

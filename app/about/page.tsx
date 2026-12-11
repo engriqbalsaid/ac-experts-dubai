@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "About AC Experts Dubai | AC Repair & Maintenance Company",
-  description: `${site.name} is an AC repair, maintenance and installation company serving homes and businesses across Dubai, ${site.hours}. Operated by ${site.operator.name}.`,
+  description: `About ${site.name}: AC repair, maintenance and installation for homes and businesses across Dubai, run by ${site.operator.name}.`,
   path: "/about",
 });
 

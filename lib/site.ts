@@ -7,7 +7,7 @@ export const site = {
   url: "https://acexpertsdubai.com",
   title: "AC Repair & Maintenance in Dubai | AC Experts Dubai",
   description:
-    "AC repair, maintenance, installation and cleaning for homes and businesses across Dubai. Trained technicians, open 8 AM to 8 PM every day. Call +971 52 440 9422.",
+    "AC repair, maintenance, installation and cleaning for homes and businesses across Dubai. Open 8 AM to 8 PM every day. Call +971 52 440 9422.",
   phone: "+971 52 440 9422",
   phoneHref: "tel:+971524409422",
   whatsapp: "https://wa.me/971528277836",

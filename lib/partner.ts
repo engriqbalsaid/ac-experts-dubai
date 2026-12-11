@@ -44,7 +44,7 @@ export const servicePartnerNotes: Record<string, PartnerNote> = {
     before: "For complete building upkeep beyond HVAC, explore our ",
     anchor: "commercial maintenance services",
     after: ".",
-    path: "/services/commercial-maintenance",
+    path: "/services/commercial-maintenance-dubai",
   },
   "ac-annual-maintenance-contract-dubai": {
     before: "Want more than the AC covered? Compare our ",
@@ -95,6 +95,6 @@ export const partnerServices = [
   { label: "Carpentry Works", path: "/services/carpentry", icon: "fa-hammer" },
   { label: "Villa Maintenance", path: "/services/villa-maintenance", icon: "fa-house" },
   { label: "Apartment Maintenance", path: "/services/apartment-maintenance", icon: "fa-building" },
-  { label: "Commercial Maintenance", path: "/services/commercial-maintenance", icon: "fa-briefcase" },
+  { label: "Commercial Maintenance", path: "/services/commercial-maintenance-dubai", icon: "fa-briefcase" },
   { label: "Maintenance Contracts", path: "/maintenance-contracts", icon: "fa-file-contract" },
 ];

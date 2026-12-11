@@ -142,6 +142,58 @@ export const areas: Area[] = [
       "Many Downtown towers use chilled-water systems, where each apartment has fan coil units (FCUs) connected to a central supply rather than its own outdoor unit. Problems such as weak cooling, water leaks or noisy fans are usually caused by dirty FCU coils, blocked drains, faulty valves or thermostats.",
       "We clean and repair FCUs, replace thermostats, clear drain lines and fix leaks, and we also service split units and ducted systems in buildings that use them.",
     ],
+    extras: [
+      {
+        type: "table",
+        heading: "Fan coil unit problems and their usual causes",
+        caption: "Common fan coil unit faults in Downtown Dubai apartments",
+        columns: ["Problem", "Usual cause"],
+        rows: [
+          [
+            "Air blowing but not cold",
+            "Dirty coil or filter, a stuck chilled-water valve or a failed valve actuator",
+          ],
+          [
+            "Water leaking from the ceiling",
+            "Blocked drain line or an overflowing drain tray",
+          ],
+          ["Noisy unit", "Dirty or unbalanced blower, or a worn fan motor"],
+          [
+            "Unit not responding",
+            "Thermostat fault, a failed actuator or a power problem at the unit",
+          ],
+        ],
+      },
+      {
+        type: "subsections",
+        heading: "AC services across Downtown Dubai",
+        items: [
+          {
+            title: "Apartments and penthouses",
+            text: "We clean and service fan coil units, replace thermostats and valve actuators, and service ducted systems in larger penthouses.",
+            href: "/services/central-ac-chiller-services-dubai",
+            linkText: "Central AC and FCU services.",
+          },
+          {
+            title: "Offices and retail",
+            text: "Offices near the Boulevard and around the Opera district run their AC all day. Scheduled maintenance keeps each zone comfortable for staff and customers.",
+          },
+          {
+            title: "Leak repairs",
+            text: "A leak from a ceiling FCU can damage finishes below. We clear the drain, check the tray and fix the cause.",
+            href: "/services/ac-water-leak-repair-dubai",
+            linkText: "AC water leak repair.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Booking a visit in a Downtown tower",
+        body: [
+          "Give us your building name and apartment number when you book. Many towers ask contractors to register at reception, book the service lift or hold a work permit for certain jobs, and we tell you in advance if your building usually asks for any of these.",
+        ],
+      },
+    ],
     popular: ["ac-repair-dubai", "central-ac-chiller-services-dubai", "ac-water-leak-repair-dubai", "ac-cleaning-dubai"],
     faqs: [
       {
@@ -155,6 +207,14 @@ export const areas: Area[] = [
       {
         q: "Do you need building permission to work in my apartment?",
         a: "Some buildings require a work permit or access arrangement. Let us know your building when you book and we'll help coordinate it.",
+      },
+      {
+        q: "Why is my fan coil unit blowing air but not cooling?",
+        a: "The usual causes are a dirty coil or filter, a chilled-water valve that is stuck closed, or a failed valve actuator. If every unit in the apartment is warm, the chilled-water supply to the apartment may be the issue, which the building management handles.",
+      },
+      {
+        q: "Do you service ducted AC in Downtown penthouses?",
+        a: "Yes. We service and repair ducted systems in penthouses and larger apartments, including the units above the ceiling, drain trays and thermostats.",
       },
     ],
   },
@@ -172,13 +232,76 @@ export const areas: Area[] = [
       "ac repair arabian ranches",
     ],
     intro: [
-      "Arabian Ranches is one of Dubai's best-known villa communities, and we're regularly in the area servicing and repairing air conditioning for families across its neighbourhoods.",
+      "Arabian Ranches is one of Dubai's best-known villa communities, and we service and repair air conditioning for families across its neighbourhoods.",
       "Whether you need routine AC maintenance in Arabian Ranches before summer or an urgent repair, our technicians can help.",
     ],
     localHeading: "Ducted villa systems and desert dust",
     local: [
       "Most villas in Arabian Ranches are cooled by ducted split systems, where hidden indoor units in the ceiling feed several rooms through ducts. When one of these units has a problem, a whole floor or zone can lose cooling.",
       "The community's location close to the desert also means more fine dust in the air, which clogs filters and coils faster. Regular cleaning and servicing of each ducted unit, its drain and its outdoor condenser keeps villas comfortable and running costs down.",
+    ],
+    extras: [
+      {
+        type: "subsections",
+        heading: "AC services for Arabian Ranches villas",
+        items: [
+          {
+            title: "Ducted AC servicing",
+            text: "We service each ducted unit in the ceiling, including the filter, coil, blower and drain tray, and the outdoor unit it is connected to.",
+            href: "/services/ac-maintenance-dubai",
+            linkText: "What a service includes.",
+          },
+          {
+            title: "Duct cleaning",
+            text: "Desert dust finds its way into the ductwork over time. Cleaning the ducts and grilles helps restore even airflow to every room.",
+            href: "/services/ac-duct-cleaning-dubai",
+            linkText: "AC duct cleaning.",
+          },
+          {
+            title: "Gas refills and leak repair",
+            text: "Long pipe runs between the roof and the ceiling units mean more joints that can leak. We find and repair the leak before refilling the gas.",
+            href: "/services/ac-gas-refill-dubai",
+            linkText: "AC gas refill.",
+          },
+          {
+            title: "Annual maintenance contracts",
+            text: "With several units per villa, a contract keeps every unit on schedule and gives you priority when something goes wrong.",
+          },
+        ],
+      },
+      {
+        type: "steps",
+        heading: "Getting a villa AC ready for summer",
+        items: [
+          {
+            title: "Filters",
+            text: "Clean or replace every filter, including units in rooms you use less often.",
+          },
+          {
+            title: "Grilles and ducts",
+            text: "Check the supply and return grilles for dust, which is a sign the ducts need attention.",
+          },
+          {
+            title: "Drains",
+            text: "Flush the drain trays and lines before the humid months.",
+          },
+          {
+            title: "Outdoor units",
+            text: "Clear sand, leaves and anything stored around the outdoor units so they can breathe.",
+          },
+          {
+            title: "Thermostats",
+            text: "Replace thermostat batteries and check each zone responds.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Neighbourhoods we cover",
+        body: [
+          "We cover villas across Arabian Ranches, including Alvorada, Mirador, Saheel, Savannah, Palmera, Al Reem and Terra Nova, as well as Arabian Ranches 2 and Arabian Ranches 3. Call or WhatsApp us from 8 AM to 8 PM, any day of the week.",
+        ],
+      },
     ],
     popular: ["ac-maintenance-dubai", "central-ac-chiller-services-dubai", "ac-cleaning-dubai", "ac-annual-maintenance-contract-dubai"],
     faqs: [
@@ -194,6 +317,14 @@ export const areas: Area[] = [
         q: "Do you offer annual maintenance contracts for villas?",
         a: "Yes. Our annual maintenance contracts include scheduled servicing for every unit in your villa plus priority repairs.",
       },
+      {
+        q: "Do you cover Arabian Ranches 2 and 3?",
+        a: "Yes. We service and repair AC in Arabian Ranches, Arabian Ranches 2 and Arabian Ranches 3.",
+      },
+      {
+        q: "How do I know if my ducted AC needs duct cleaning?",
+        a: "Dust around the grilles, a musty smell when the AC starts, or some rooms getting much less air than others are the usual signs. We can check the ducts during a service and tell you if cleaning would help.",
+      },
     ],
   },
   {
@@ -202,7 +333,7 @@ export const areas: Area[] = [
     h1: "AC Repair & Services in Dubai Marina",
     metaTitle: "AC Repair Dubai Marina | AC Services & Maintenance",
     metaDescription:
-      "AC services in Dubai Marina: repairs, cleaning, leak fixes and maintenance for apartments and offices. Fast response from local technicians.",
+      "AC services in Dubai Marina: repairs, cleaning, leak fixes and maintenance for apartments and offices. Trained technicians, open 8 AM to 8 PM.",
     keywords: ["ac services in marina", "ac repair in marina", "ac repair dubai marina", "ac maintenance dubai marina"],
     intro: [
       "We provide AC services across Dubai Marina, covering apartments, penthouses and offices in the towers along the waterfront and around the marina walk.",
@@ -212,6 +343,58 @@ export const areas: Area[] = [
     local: [
       "Being right on the water, Dubai Marina has high humidity for much of the year. Air conditioners here remove a lot of moisture from the air, so drain lines and drain pans work hard and are prone to blockages, leaks and mould growth.",
       "Regular drain cleaning, coil cleaning and filter changes are the best way to prevent water damage and keep the air in your apartment fresh. We also service fan coil units and thermostats in towers with chilled-water systems.",
+    ],
+    extras: [
+      {
+        type: "text",
+        heading: "District cooling and split units in the Marina",
+        body: [
+          "Many Marina towers are on district cooling, where chilled water is supplied to the building and each apartment has fan coil units instead of its own outdoor unit. Some buildings use split units with outdoor units on the balconies. Both types suffer from the same humidity, so drains and coils need regular attention.",
+          "In a district-cooled apartment, the fan coil units, thermostats and drains inside your home are usually the owner's or tenant's responsibility, while the chilled-water supply is handled by the building or the cooling provider.",
+        ],
+      },
+      {
+        type: "steps",
+        heading: "Preventing AC leaks in a Marina apartment",
+        items: [
+          {
+            title: "Service every 3 to 4 months",
+            text: "Each service includes cleaning the drain pan and flushing the drain line.",
+          },
+          {
+            title: "Keep filters clean",
+            text: "A clogged filter can make the coil freeze and then drip as it thaws.",
+          },
+          {
+            title: "Watch the ceiling",
+            text: "A small stain under a ceiling unit is an early warning: book a check before it grows.",
+          },
+          {
+            title: "Close the balcony door",
+            text: "Warm, humid air coming in makes the AC produce more condensation.",
+          },
+        ],
+      },
+      {
+        type: "subsections",
+        heading: "Who we work for in Dubai Marina",
+        items: [
+          {
+            title: "Apartments and penthouses",
+            text: "From studios to penthouses with ducted systems, we service and repair the units in your home and clear the drains that cause most leaks.",
+          },
+          {
+            title: "Offices and retail",
+            text: "Offices and shops along the marina walk use fan coil, cassette and ducted units. We service them on a schedule that suits your opening hours.",
+          },
+          {
+            title: "Landlords and holiday-home operators",
+            text: "We service AC between tenancies or guest stays, so the apartment is cool and leak-free for the next arrival.",
+            href: "/services/ac-annual-maintenance-contract-dubai",
+            linkText: "AC maintenance contracts.",
+          },
+        ],
+      },
     ],
     popular: ["ac-water-leak-repair-dubai", "ac-cleaning-dubai", "ac-repair-dubai", "ac-maintenance-dubai"],
     faqs: [
@@ -226,6 +409,14 @@ export const areas: Area[] = [
       {
         q: "Do you service offices in Dubai Marina?",
         a: "Yes. We provide AC maintenance and repairs for offices and commercial spaces as well as homes.",
+      },
+      {
+        q: "Who is responsible for the AC in a district-cooled Marina apartment?",
+        a: "Usually the fan coil units, thermostats and drains inside the apartment are the owner's or tenant's responsibility, and the chilled-water supply is the building's. Your tenancy contract or building management can confirm the split.",
+      },
+      {
+        q: "Do you also cover JBR?",
+        a: "Yes. We cover Dubai Marina, JBR and the surrounding communities, including JLT.",
       },
     ],
   },
@@ -330,6 +521,58 @@ export const areas: Area[] = [
       "Many JVC residents are renting or managing their own maintenance budget, so we keep our AC servicing straightforward: a clear price, a complete checklist and no unnecessary extras.",
       "For apartments, the most common requests are split AC servicing, filter and coil cleaning, and fixing leaks from blocked drains. In townhouses and villas, we also service ducted systems and outdoor units.",
     ],
+    extras: [
+      {
+        type: "subsections",
+        heading: "AC servicing for every type of JVC home",
+        items: [
+          {
+            title: "Apartments",
+            text: "Most JVC apartment buildings use split units, and some are on central or district cooling with fan coil units. We service the indoor and outdoor units, clean the filters and coils and clear the drains.",
+          },
+          {
+            title: "Townhouses",
+            text: "Townhouses often have a mix of split units and a ducted unit for the living area. We service every unit on one visit so the whole home is ready for summer.",
+          },
+          {
+            title: "Villas",
+            text: "Larger homes usually have ducted systems with outdoor units on the roof or beside the house. We check the ducts, drains and outdoor units as well as the indoor units.",
+            href: "/services/central-ac-chiller-services-dubai",
+            linkText: "Ducted and central AC services.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "What affects the price of AC servicing in JVC",
+        body: [
+          "The price depends on how many units you have, the type of system, how dirty the coils are and whether any parts are needed. You get a clear quote before we start, and we only recommend extra work when it is actually needed.",
+          "For a fuller explanation of what goes into the price, read our guide to AC service and repair costs in Dubai.",
+        ],
+      },
+      {
+        type: "steps",
+        heading: "Before you book an AC service",
+        items: [
+          {
+            title: "Count your units",
+            text: "Note how many indoor units you have and which rooms they are in.",
+          },
+          {
+            title: "Describe the problem",
+            text: "If something is wrong, tell us what you have noticed: no cooling, a leak, a noise or a smell.",
+          },
+          {
+            title: "Check your cooling type",
+            text: "Find out whether your building has split units or district cooling, so the technician brings the right tools.",
+          },
+          {
+            title: "Check your tenancy contract",
+            text: "If you rent, see whether AC maintenance is your responsibility or the landlord's.",
+          },
+        ],
+      },
+    ],
     popular: ["ac-maintenance-dubai", "split-ac-services-dubai", "ac-cleaning-dubai", "ac-gas-refill-dubai"],
     faqs: [
       {
@@ -344,6 +587,14 @@ export const areas: Area[] = [
         q: "Can landlords book AC maintenance for tenants in JVC?",
         a: "Yes. Landlords and property managers can book servicing for their units, and we coordinate access with the tenant.",
       },
+      {
+        q: "How can I keep AC running costs down in my JVC home?",
+        a: "Clean the filters every few weeks in summer, keep doors and windows closed while the AC is on, and set the thermostat around 24 °C, as DEWA recommends. A service every 3 to 4 months keeps the coils clean so the system does not have to work as hard.",
+      },
+      {
+        q: "Do JVC apartments use district cooling?",
+        a: "Some buildings do and many use split units. If you have an outdoor unit on your balcony, your apartment has split AC.",
+      },
     ],
   },
   {
@@ -352,7 +603,7 @@ export const areas: Area[] = [
     h1: "AC Repair in JLT (Jumeirah Lakes Towers)",
     metaTitle: "AC Repair JLT | AC Maintenance Jumeirah Lakes Towers",
     metaDescription:
-      "AC repair and maintenance in JLT for apartments and offices. Fan coil units, split AC and commercial HVAC service. Fast response. Get a quote.",
+      "AC repair and maintenance in JLT for apartments and offices. Fan coil units, split AC and commercial HVAC service. Get a free quote.",
     keywords: ["ac repair jlt", "ac maintenance jlt", "ac service jumeirah lakes towers"],
     intro: [
       "We provide AC repair and maintenance in Jumeirah Lakes Towers for both residential apartments and the many offices around the lakes.",
@@ -362,6 +613,62 @@ export const areas: Area[] = [
     local: [
       "JLT combines residential and commercial towers, so we look after everything from a single apartment's fan coil units to cooling for busy office floors. For offices, a breakdown affects staff comfort and productivity, so we offer scheduled maintenance and priority response.",
       "Common requests include FCU cleaning, thermostat replacement, water leak repairs and servicing split units in apartments and small offices.",
+    ],
+    extras: [
+      {
+        type: "text",
+        heading: "Working in JLT's clusters",
+        body: [
+          "JLT's towers are grouped in lettered clusters around the lakes, with apartments and offices often sharing the same tower. When you book, tell us your cluster and tower name so we know where to go and what the building needs from visiting contractors.",
+          "Many towers ask contractors to register at reception or book the service lift before starting work. If your building needs anything arranged in advance, we tell you what it usually asks for so the visit is not held up at the door.",
+        ],
+      },
+      {
+        type: "subsections",
+        heading: "AC services for JLT apartments and offices",
+        items: [
+          {
+            title: "Apartments",
+            text: "In towers on district cooling, we clean and repair the fan coil units in your apartment, replace faulty thermostats and clear blocked drain trays. Where a building uses split units, we service the indoor and outdoor units together.",
+          },
+          {
+            title: "Offices",
+            text: "Office floors usually have several fan coil, cassette or ducted units serving open-plan space and meeting rooms. We plan visits with you to keep disruption low, and a maintenance contract keeps every unit on the same schedule.",
+            href: "/services/ac-annual-maintenance-contract-dubai",
+            linkText: "See AC maintenance contracts.",
+          },
+          {
+            title: "Shops and cafés",
+            text: "Ground-floor units around the lakes often work hard with doors opening all day. Regular coil and filter cleaning helps them keep up.",
+          },
+        ],
+      },
+      {
+        type: "cards",
+        heading: "Common AC problems in JLT",
+        items: [
+          {
+            icon: "fa-temperature-low",
+            title: "Warm office zones",
+            text: "One side of an office floor stays warm, often from a dirty FCU coil or a stuck valve.",
+          },
+          {
+            icon: "fa-droplet",
+            title: "Overflowing drain trays",
+            text: "Water dripping from ceiling units when the drain tray or line is blocked.",
+          },
+          {
+            icon: "fa-bolt",
+            title: "Thermostat not responding",
+            text: "A failed thermostat, a flat battery or a wiring fault between the thermostat and the unit.",
+          },
+          {
+            icon: "fa-smog",
+            title: "Musty smell",
+            text: "Mould on the coil or in the drain tray after a long, humid summer.",
+          },
+        ],
+      },
     ],
     popular: ["ac-repair-dubai", "hvac-services-dubai", "central-ac-chiller-services-dubai", "ac-annual-maintenance-contract-dubai"],
     faqs: [
@@ -376,6 +683,14 @@ export const areas: Area[] = [
       {
         q: "Can you repair the AC in my JLT apartment?",
         a: "Yes. We repair split units and fan coil units, fix leaks and replace thermostats in JLT apartments.",
+      },
+      {
+        q: "Is my JLT apartment on district cooling?",
+        a: "If you pay cooling charges to a cooling provider separately from your DEWA bill, your building is most likely on district cooling with fan coil units. If you have an outdoor unit on the balcony, you have split AC.",
+      },
+      {
+        q: "Can you service all the AC units in our JLT office?",
+        a: "Yes. We service fan coil, cassette, ducted and split units in offices, and we can set up a maintenance contract so every unit is serviced on schedule.",
       },
     ],
   },
@@ -396,6 +711,74 @@ export const areas: Area[] = [
       "The Greens is one of Dubai's more established communities, and many of its AC systems have been running for years. Older units are more likely to develop worn motors, failing capacitors, refrigerant leaks and clogged drains.",
       "We repair these faults with quality parts and give honest advice when a component, or the whole unit, is better replaced. A thorough clean and service often brings back a surprising amount of cooling performance in older systems.",
     ],
+    extras: [
+      {
+        type: "table",
+        heading: "Repair or replace an older AC?",
+        caption: "When repairing an older AC usually makes sense and when replacement is worth considering",
+        columns: [
+          "Problem",
+          "Repair usually makes sense",
+          "Replacement worth considering",
+        ],
+        rows: [
+          [
+            "Capacitor or relay failure",
+            "Almost always: these are low-cost parts",
+            "Rarely",
+          ],
+          [
+            "Worn fan motor",
+            "When the rest of the unit is in good condition",
+            "When the unit has other faults too",
+          ],
+          [
+            "Refrigerant leak",
+            "When the leak can be found and sealed",
+            "When it keeps leaking after repair",
+          ],
+          [
+            "Compressor failure",
+            "Sometimes, on a newer unit",
+            "Often, on an older unit, because it is the most expensive part",
+          ],
+        ],
+      },
+      {
+        type: "cards",
+        heading: "Signs an older AC is wearing out",
+        items: [
+          {
+            icon: "fa-gauge-high",
+            title: "Higher bills",
+            text: "The unit runs longer for the same comfort, so electricity use creeps up.",
+          },
+          {
+            icon: "fa-fan",
+            title: "New noises",
+            text: "Humming, clicking or rattling from worn motors, bearings or loose parts.",
+          },
+          {
+            icon: "fa-snowflake",
+            title: "Ice on the pipes",
+            text: "Frost on the copper pipes or coil, often caused by low gas or poor airflow.",
+          },
+          {
+            icon: "fa-temperature-low",
+            title: "Never quite cool",
+            text: "The room never reaches the set temperature on hot afternoons.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Getting more from an established system",
+        body: [
+          "A unit that has run for many summers is not necessarily finished. Built-up dirt on the coils and blower is often the biggest reason for weak cooling, and a thorough clean, a gas check and a new capacitor or thermostat can bring it back to good working order.",
+          "When a repair would cost a large share of a new unit, we tell you so plainly and give you a price for both, so you can make the call.",
+        ],
+      },
+    ],
     popular: ["ac-repair-dubai", "ac-motor-portable-ac-repair-dubai", "ac-water-leak-repair-dubai", "ac-maintenance-dubai"],
     faqs: [
       {
@@ -409,6 +792,14 @@ export const areas: Area[] = [
       {
         q: "Do you also cover The Views?",
         a: "Yes. We serve apartments in both The Greens and The Views.",
+      },
+      {
+        q: "Can you find parts for older AC models?",
+        a: "Common parts such as capacitors, fan motors and thermostats are usually easy to get. For discontinued models we look for a compatible part, or tell you if replacing the unit makes more sense.",
+      },
+      {
+        q: "Do you work in Emirates Hills and JLT too?",
+        a: "Yes. We cover The Greens, The Views and the nearby communities, including Emirates Hills and JLT.",
       },
     ],
   },

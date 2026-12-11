@@ -519,6 +519,79 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "steps",
+        heading: "How our AC cleaning works",
+        items: [
+          {
+            title: "Check and protect",
+            text: "We run the unit first to note any leaks, noises or weak airflow, then cover the floor and furniture below the indoor unit.",
+          },
+          {
+            title: "Filters and panels",
+            text: "Filters and front panels come off and are washed. Damaged or disposable filters are replaced.",
+          },
+          {
+            title: "Coil and blower",
+            text: "The indoor coil and blower wheel are cleaned to remove the dust, grease and mould that a filter wash does not reach.",
+          },
+          {
+            title: "Drain pan and drain line",
+            text: "We clean the drain pan and flush the drain line so condensation flows away freely instead of dripping into the room.",
+          },
+          {
+            title: "Outdoor unit",
+            text: "The condenser coil outside is cleaned of sand and dust so the unit can release heat properly.",
+          },
+          {
+            title: "Test and advise",
+            text: "We switch the system back on, check the airflow and drainage, and tell you if anything else needs attention.",
+          },
+        ],
+      },
+      {
+        type: "table",
+        heading: "AC cleaning by type of unit",
+        caption: "What we clean on each type of air conditioner",
+        columns: ["Type of AC", "What we clean", "Good to know"],
+        rows: [
+          [
+            "Split AC",
+            "Filters, indoor coil, blower, drain pan, outdoor coil",
+            "The most common type in Dubai apartments and villa bedrooms.",
+          ],
+          [
+            "Ducted or concealed unit",
+            "Filters, coil, blower, drain tray, supply and return grilles",
+            "The unit sits above the false ceiling, so we need access through a ceiling panel.",
+          ],
+          [
+            "Fan coil unit (FCU)",
+            "Filter, coil, blower, drain tray",
+            "Usual in towers on district cooling, where there is no outdoor unit.",
+          ],
+          [
+            "Cassette AC",
+            "Filters, coil, drain pan, louvres",
+            "Often found in offices, shops and larger living rooms.",
+          ],
+          [
+            "Window AC",
+            "Filters, coils, fan, casing",
+            "Cleaned in place where the unit can be reached safely.",
+          ],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Filter cleaning or a full deep clean?",
+        body: [
+          "Washing the filters every few weeks in summer is worth doing yourself, but a filter only catches part of the dust. Fine dirt still reaches the coil and the blower, and mould grows in a damp drain pan. A professional clean reaches those parts, which is why it makes a much bigger difference to airflow, smell and running costs.",
+          "If your home has ducted AC, the ducts themselves collect dust as well. That is a separate job, covered by our AC duct cleaning service.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "How often should I get my AC cleaned in Dubai?",
@@ -531,6 +604,18 @@ export const services: Service[] = [
       {
         q: "Will AC cleaning make a mess in my home?",
         a: "No. Our technicians cover the area around the unit and use proper cleaning equipment to collect water and dirt, leaving your home clean.",
+      },
+      {
+        q: "How long does AC cleaning take?",
+        a: "It depends on the type and number of units and how easy they are to reach. We give you an estimate when you book, and ducted units above a ceiling take longer than wall-mounted splits.",
+      },
+      {
+        q: "Do you clean the outdoor unit too?",
+        a: "Yes. A full AC cleaning covers the outdoor condenser coil as well as the indoor unit, because a dusty condenser makes the whole system work harder.",
+      },
+      {
+        q: "Can AC cleaning help with allergies?",
+        a: "Cleaning removes dust and mould from inside the unit that would otherwise be blown back into the room, and many people notice the air feels fresher. It is not a medical treatment, so speak to a doctor about allergy symptoms.",
       },
     ],
     related: ["ac-duct-cleaning-dubai", "ac-maintenance-dubai", "ac-annual-maintenance-contract-dubai"],
@@ -865,6 +950,90 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "cards",
+        heading: "Split AC faults we repair",
+        items: [
+          {
+            icon: "fa-temperature-low",
+            title: "Weak cooling",
+            text: "Dirty coils, low gas, a failing capacitor or a faulty temperature sensor.",
+          },
+          {
+            icon: "fa-droplet",
+            title: "Water dripping indoors",
+            text: "A blocked drain line, a full drain pan or an indoor unit that is not level.",
+          },
+          {
+            icon: "fa-fan",
+            title: "Noisy fans",
+            text: "Worn fan motors, a dirty blower wheel or loose parts in the indoor or outdoor unit.",
+          },
+          {
+            icon: "fa-bolt",
+            title: "Won't start or keeps tripping",
+            text: "PCB faults, failed capacitors, loose wiring or a problem with the remote or receiver.",
+          },
+          {
+            icon: "fa-smog",
+            title: "Bad smell",
+            text: "Mould and dirt on the coil, blower or drain pan, usually fixed with a deep clean.",
+          },
+          {
+            icon: "fa-gauge-high",
+            title: "Outdoor unit overheating",
+            text: "A dusty condenser, direct sun or too little space around the unit for air to flow.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "How a split AC works",
+        body: [
+          "A split AC has two halves. The indoor unit on the wall blows room air across a cold coil, which takes the heat and moisture out of it. Refrigerant carries that heat through copper pipes to the outdoor unit, where the compressor and condenser coil release it outside.",
+          "The moisture removed from the air drips into a drain pan and runs away through a drain pipe. Most split AC problems come from one of these parts: a dirty coil, a blocked drain, a refrigerant leak or a fault in the outdoor unit's electrics.",
+        ],
+      },
+      {
+        type: "steps",
+        heading: "What a split AC service includes",
+        items: [
+          {
+            title: "Filters",
+            text: "We remove, wash and refit the filters, or replace them if they are damaged.",
+          },
+          {
+            title: "Indoor coil and blower",
+            text: "The coil and blower wheel are cleaned so air passes through freely.",
+          },
+          {
+            title: "Drain",
+            text: "We flush the drain pan and line to prevent leaks.",
+          },
+          {
+            title: "Outdoor unit",
+            text: "The condenser coil is cleaned and the fan checked.",
+          },
+          {
+            title: "Gas and electrics",
+            text: "We check the gas pressure, the electrical connections and the capacitor.",
+          },
+          {
+            title: "Test",
+            text: "The unit is run and the air temperature at the indoor unit is checked.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Outdoor unit placement in Dubai",
+        body: [
+          "Outdoor units on balconies and roofs sit in strong sun for much of the year, and they need open space around them to push hot air away. A unit boxed in behind a screen or squeezed into a corner keeps breathing its own hot air and has to work harder.",
+          "When we fit or relocate an outdoor unit, we use a secure bracket, keep the pipe run as short as the space allows, and check for leaks and correct gas pressure after the move.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "Why is my split AC leaking water inside?",
@@ -877,6 +1046,14 @@ export const services: Service[] = [
       {
         q: "How often should a split AC be serviced?",
         a: "Every 3 to 4 months in Dubai, with filters cleaned more often during peak summer.",
+      },
+      {
+        q: "Do you repair all split AC brands?",
+        a: "Yes. Our technicians work on the split AC brands commonly sold in the UAE, and we tell you if a part has to be ordered before we start.",
+      },
+      {
+        q: "Should I repair or replace an old split AC?",
+        a: "If the repair is small, repairing usually makes sense. If an older unit needs a major part such as a compressor, or keeps breaking down, replacement can cost less over time. We give you both options with prices so you can decide.",
       },
     ],
     related: ["ac-installation-dubai", "ac-repair-dubai", "ac-cleaning-dubai"],
@@ -1053,6 +1230,87 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "table",
+        heading: "Typical chiller maintenance checks",
+        caption: "Checks carried out during preventive chiller maintenance",
+        columns: ["Area", "What we check"],
+        rows: [
+          [
+            "Operating readings",
+            "Pressures and temperatures compared with normal values for the unit",
+          ],
+          [
+            "Condenser",
+            "Coil condition on air-cooled units; tube condition on water-cooled units",
+          ],
+          ["Compressor", "Noise, vibration and running current"],
+          ["Electrical panel", "Connections, contactors and starters"],
+          [
+            "Pumps, valves and strainers",
+            "Flow, leaks and blockages on the chilled-water circuit",
+          ],
+          ["Controls", "Sensors, set points and alarms"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Air-cooled and water-cooled chillers",
+        body: [
+          "Air-cooled chillers reject heat to the outside air through large condenser coils, usually on the roof. In Dubai's dust those coils foul quickly, so keeping them clean is one of the most important parts of the maintenance.",
+          "Water-cooled chillers reject heat through a condenser that is connected to a cooling tower. They depend on clean tubes and well-treated water, so checks on the water side matter as much as the chiller itself.",
+        ],
+      },
+      {
+        type: "cards",
+        heading: "Signs a chiller needs attention",
+        items: [
+          {
+            icon: "fa-gauge-high",
+            title: "Rising energy use",
+            text: "The plant runs longer and uses more power for the same cooling.",
+          },
+          {
+            icon: "fa-temperature-low",
+            title: "Uneven cooling",
+            text: "Some floors or rooms stay warm while others are fine.",
+          },
+          {
+            icon: "fa-triangle-exclamation",
+            title: "Alarms or trips",
+            text: "High or low pressure alarms, or the chiller shutting itself down.",
+          },
+          {
+            icon: "fa-fan",
+            title: "Noise and vibration",
+            text: "New or louder sounds from the compressor, fans or pumps.",
+          },
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How a chiller maintenance contract runs",
+        items: [
+          {
+            title: "Site survey",
+            text: "We record the equipment, its condition and how the building uses it.",
+          },
+          {
+            title: "Schedule",
+            text: "Visits are planned around the cooling season, with checks before the summer peak.",
+          },
+          {
+            title: "Visits",
+            text: "Each visit follows a checklist for the chiller and the connected AHUs and FCUs.",
+          },
+          {
+            title: "Report and quote",
+            text: "You get a summary of what we found, and any repairs are quoted before work starts.",
+          },
+        ],
+      },
+    ],
     faqs: [
       {
         q: "How often should a chiller be serviced?",
@@ -1065,6 +1323,14 @@ export const services: Service[] = [
       {
         q: "Do you maintain fan coil units on chilled-water systems?",
         a: "Yes. We clean and repair FCUs, valves, thermostats and drain lines in apartments and offices on chilled-water systems. See our central AC and FCU maintenance service for room-level work.",
+      },
+      {
+        q: "What are the signs a chiller needs servicing?",
+        a: "Rising energy bills, uneven cooling between floors, pressure alarms or trips, and new noises or vibration are the usual signs. Scheduled maintenance aims to catch these early.",
+      },
+      {
+        q: "Do you maintain district cooling plants?",
+        a: "No. District cooling plants are run by the cooling provider. We maintain the equipment inside your building, such as the AHUs, fan coil units, valves and controls.",
       },
     ],
     related: ["central-ac-chiller-services-dubai", "hvac-services-dubai", "ac-annual-maintenance-contract-dubai"],
@@ -1112,7 +1378,83 @@ export const services: Service[] = [
       {
         heading: "Why choose our HVAC service company",
         body: [
-          "We combine trained HVAC technicians, transparent pricing and fast response times. We explain every recommendation clearly, so you only pay for work that's actually needed.",
+          "We combine trained HVAC technicians with clear pricing. We explain every recommendation clearly, so you only pay for work that's actually needed.",
+        ],
+      },
+    ],
+    extras: [
+      {
+        type: "subsections",
+        heading: "What HVAC services cover",
+        items: [
+          {
+            title: "Cooling equipment",
+            text: "In Dubai, the H in HVAC matters far less than the AC. We service and repair split units, ducted systems, VRF systems, fan coil units and the chillers that supply them.",
+            href: "/services/central-ac-chiller-services-dubai",
+            linkText: "Central AC and FCU services.",
+          },
+          {
+            title: "Ventilation and fresh air",
+            text: "Buildings need fresh air brought in and stale air removed. We service fresh air units and exhaust fans so rooms do not feel stuffy or humid.",
+          },
+          {
+            title: "Air distribution and ductwork",
+            text: "Ducts carry cooled air to each room. Leaks, blockages and dust inside them cause weak airflow and uneven cooling.",
+            href: "/services/ac-duct-cleaning-dubai",
+            linkText: "AC duct cleaning.",
+          },
+          {
+            title: "Controls and thermostats",
+            text: "Thermostats, sensors and control panels decide when the system runs. A wrong setting or a faulty sensor can look like a cooling fault, so we check the controls on every job.",
+          },
+        ],
+      },
+      {
+        type: "table",
+        heading: "HVAC systems we work on by property",
+        caption: "Common HVAC systems in different types of property in Dubai",
+        columns: ["Property", "Systems you will often find"],
+        rows: [
+          ["Apartment", "Split units, or fan coil units on district cooling"],
+          ["Villa", "Ducted split systems, VRF systems and split units"],
+          [
+            "Office",
+            "Fan coil units, air handling units, VRF and cassette units",
+          ],
+          [
+            "Shop or restaurant",
+            "Cassette or ducted units, fresh air and kitchen exhaust",
+          ],
+          [
+            "Warehouse",
+            "Packaged units, ducted systems and ventilation fans",
+          ],
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How we handle an HVAC job",
+        items: [
+          {
+            title: "Survey",
+            text: "We look at the whole system: equipment, ducts, ventilation and controls.",
+          },
+          {
+            title: "Diagnosis",
+            text: "We find the cause of the problem, not just the symptom you noticed.",
+          },
+          {
+            title: "Quote",
+            text: "You get a clear price and an explanation of the work before we start.",
+          },
+          {
+            title: "Work and test",
+            text: "We carry out the repair or service and test the system under normal running.",
+          },
+          {
+            title: "Advice",
+            text: "We tell you what we found and what to watch for, and suggest a maintenance schedule if it would help.",
+          },
         ],
       },
     ],
@@ -1128,6 +1470,14 @@ export const services: Service[] = [
       {
         q: "Are your HVAC technicians experienced?",
         a: "Yes. Our HVAC technicians are trained on residential and commercial systems, from split units to central plant.",
+      },
+      {
+        q: "Do you service ventilation and fresh air units?",
+        a: "Yes. We service fresh air units, exhaust fans and the ductwork that connects them, as well as the cooling equipment.",
+      },
+      {
+        q: "Can you take over HVAC maintenance from another company?",
+        a: "Yes. We start with a survey of the system and its condition, then agree a maintenance plan and schedule with you.",
       },
     ],
     related: ["central-ac-chiller-services-dubai", "ac-installation-dubai", "ac-annual-maintenance-contract-dubai"],
@@ -1176,6 +1526,84 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "table",
+        heading: "Annual contract or one-off servicing?",
+        caption: "Comparison of an AC annual maintenance contract and one-off servicing",
+        columns: ["", "One-off servicing", "Annual maintenance contract"],
+        rows: [
+          [
+            "Scheduling",
+            "You remember and book each service",
+            "We plan the visits and remind you before each one",
+          ],
+          [
+            "Breakdowns",
+            "Booked like any new job",
+            "Priority response for contract customers",
+          ],
+          [
+            "Records",
+            "No history kept between visits",
+            "Service records for every unit",
+          ],
+          ["Cost", "Paid visit by visit", "An agreed yearly cost"],
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How an AMC starts",
+        items: [
+          {
+            title: "Survey",
+            text: "We list your units, their type and condition, so the plan fits your system.",
+          },
+          {
+            title: "Agree the plan",
+            text: "You choose the number of visits and what the contract covers, and we explain it in writing before you sign.",
+          },
+          {
+            title: "Schedule",
+            text: "Visits are planned across the year, with the heaviest work before summer.",
+          },
+          {
+            title: "Service visits",
+            text: "Each visit covers filters, coils, drains, gas and electrics, and we tell you what we found.",
+          },
+          {
+            title: "Review",
+            text: "At renewal we look at the year's records and adjust the plan if your needs have changed.",
+          },
+        ],
+      },
+      {
+        type: "cards",
+        heading: "Who an AMC suits",
+        items: [
+          {
+            icon: "fa-house",
+            title: "Villa owners",
+            text: "Many units across several floors, all kept on one schedule.",
+          },
+          {
+            icon: "fa-server",
+            title: "Apartment owners and tenants",
+            text: "Regular servicing without having to book each visit.",
+          },
+          {
+            icon: "fa-wrench",
+            title: "Landlords and property managers",
+            text: "One contract and clear records across several properties.",
+          },
+          {
+            icon: "fa-snowflake",
+            title: "Offices and shops",
+            text: "Cooling kept reliable during business hours.",
+          },
+        ],
+      },
+    ],
     faqs: [
       {
         q: "How many visits are included in an AC maintenance contract?",
@@ -1188,6 +1616,14 @@ export const services: Service[] = [
       {
         q: "Do you offer contracts for buildings and communities?",
         a: "Yes. We create maintenance plans for multiple units, buildings and residential communities.",
+      },
+      {
+        q: "Can tenants take out an AC maintenance contract?",
+        a: "Yes. Tenants and landlords can both take out a contract. Check your tenancy contract first to see who is responsible for AC maintenance in your home.",
+      },
+      {
+        q: "What happens if a part needs replacing during the contract?",
+        a: "We tell you what failed and the cost of the part before we replace it, unless your plan already covers that part.",
       },
     ],
     related: ["ac-maintenance-dubai", "central-ac-chiller-services-dubai", "ac-cleaning-dubai"],
@@ -1382,6 +1818,70 @@ export const services: Service[] = [
         ],
       },
     ],
+    extras: [
+      {
+        type: "table",
+        heading: "Where is the water coming from?",
+        caption: "Common AC leak locations and their usual causes",
+        columns: ["What you see", "Usual cause"],
+        rows: [
+          [
+            "Water dripping from the front or bottom of a wall unit",
+            "Blocked drain line or a full drain pan",
+          ],
+          [
+            "Water stain on the ceiling under a ducted unit",
+            "Overflowing drain tray, blocked line or a failed condensate pump",
+          ],
+          [
+            "Damp patches along the pipes on the wall",
+            "Pipes sweating because the insulation is damaged",
+          ],
+          [
+            "Ice on the pipes or coil, then dripping",
+            "Low gas or a very dirty filter freezing the coil",
+          ],
+          [
+            "Water from the drain pipe outside",
+            "Normal: this is where the condensation is meant to go",
+          ],
+        ],
+      },
+      {
+        type: "steps",
+        heading: "How we fix a leaking AC",
+        items: [
+          {
+            title: "Make it safe",
+            text: "We switch off the unit, protect the floor and check that no water has reached the electrics.",
+          },
+          {
+            title: "Find the source",
+            text: "We trace the water back to the drain, the pan, the pump, the coil or the pipework.",
+          },
+          {
+            title: "Clear and flush",
+            text: "Blocked drain lines and pans are cleaned and flushed.",
+          },
+          {
+            title: "Fix the cause",
+            text: "We replace a cracked pan or failed pump, correct the drain slope, repair insulation, or deal with low gas or a dirty filter if the coil was freezing.",
+          },
+          {
+            title: "Test",
+            text: "We run the unit and watch the drain to make sure the water flows away.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "What to do before the technician arrives",
+        body: [
+          "Switch the AC off at the remote, put a towel or bowl under the drip and move anything valuable out of the way. If water is running near a socket, light fitting or the unit's wiring, switch the AC off at the breaker as well.",
+          "Avoid opening ceiling panels or forcing the drain yourself, because a pipe that is pulled loose inside the ceiling can turn a drip into a much bigger leak.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "Is a leaking AC dangerous?",
@@ -1394,6 +1894,14 @@ export const services: Service[] = [
       {
         q: "How long does an AC leak repair take?",
         a: "Most leak repairs, such as clearing a blocked drain, take under an hour.",
+      },
+      {
+        q: "Is water dripping from the outdoor side normal?",
+        a: "Water coming out of the drain pipe outside is normal, because that is where the condensation is meant to go. Water inside the room, on the wall or through the ceiling is not.",
+      },
+      {
+        q: "Can an AC leak come back after it is fixed?",
+        a: "It can if dust and algae build up in the drain again. Cleaning the drain at every service, every 3 to 4 months, is the best way to stop leaks returning.",
       },
     ],
     related: ["ac-cleaning-dubai", "split-ac-services-dubai", "ac-repair-dubai"],
