@@ -1,7 +1,7 @@
 // Content for /areas/[slug]. Each area page has its own local angle (building
 // types, typical AC systems, climate factors) rather than swapped place names.
 
-import { getService, type Faq } from "@/lib/services";
+import { getService, type ExtraBlock, type Faq } from "@/lib/services";
 
 export type Area = {
   slug: string;
@@ -13,6 +13,7 @@ export type Area = {
   intro: string[];
   localHeading: string;
   local: string[];
+  extras?: ExtraBlock[]; // optional extra sections after the local section
   popular: string[]; // service slugs most requested in this area
   faqs: Faq[];
 };
@@ -22,18 +23,79 @@ export const areas: Area[] = [
     slug: "palm-jumeirah",
     name: "Palm Jumeirah",
     h1: "AC Repair & Maintenance in Palm Jumeirah",
-    metaTitle: "AC Repair Palm Jumeirah | AC Service & Maintenance",
+    metaTitle: "AC Repair Palm Jumeirah | Service, Cleaning & Maintenance",
     metaDescription:
-      "AC repair, AC service and maintenance on Palm Jumeirah for villas and apartments. Trained technicians, open 8 AM to 8 PM every day. Call +971 52 440 9422.",
-    keywords: ["ac services in palm", "ac maintenance palm", "ac repair in palm", "ac repair palm jumeirah"],
+      "AC repair, service and cleaning on Palm Jumeirah for frond villas and trunk apartments. Trained technicians, free quote. Call +971 52 440 9422.",
+    keywords: [
+      "ac repair palm jumeirah",
+      "palm jumeirah ac repair",
+      "ac service palm jumeirah",
+      "ac maintenance palm jumeirah",
+      "ac cleaning palm jumeirah",
+      "ac services in palm",
+    ],
     intro: [
-      "From the villas on the fronds to the apartments along the trunk, we provide AC services across Palm Jumeirah, including repairs, routine maintenance, deep cleaning and gas refills.",
-      "Our technicians understand the extra demands that a seafront location places on air conditioning, and we plan every AC maintenance visit on the Palm with that in mind.",
+      "From the villas on the fronds to the apartments along the trunk, we provide AC services across Palm Jumeirah, including AC repair, servicing, deep cleaning and gas refills. Our line is open from 8 AM to 8 PM, seven days a week.",
+      "Palm Jumeirah AC repair often comes back to the same cause: the sea. Salt air and humidity are hard on outdoor units, coils and drains, so our technicians plan every visit on Palm Island with that in mind. We explain the fault and the price before any repair starts.",
     ],
     localHeading: "Sea air and AC systems on the Palm",
     local: [
       "Salt in the sea air settles on outdoor condenser coils and speeds up corrosion of fins, pipes and electrical connections. Combined with high humidity, this means AC units on Palm Jumeirah often need more frequent coil cleaning and inspection than units inland.",
-      "During AC maintenance on the Palm, we pay particular attention to outdoor unit condition, coil cleaning and drain lines, which work hard in humid conditions. For larger villas with ducted systems, we service every zone so the whole home stays evenly cool.",
+      "Humidity also puts extra load on the condensate side of the system. Indoor units remove a lot of moisture from the air here, and a slow or blocked drain soon shows up as water dripping from a unit or a ceiling. We flush and check the drains on every service visit.",
+      "During AC maintenance on the Palm, we pay particular attention to outdoor unit condition, coil cleaning and drain lines. For larger villas with ducted systems, we service every zone so the whole home stays evenly cool.",
+    ],
+    extras: [
+      {
+        type: "text",
+        heading: "Frond villas and trunk apartments",
+        body: [
+          "Villas on the fronds usually have their own AC equipment: ducted units above the ceilings or split units, with the outdoor units on the roof or in a plant area where they take the full force of the sea air. These systems need regular coil cleaning, corrosion checks and drain maintenance.",
+          "Many apartment buildings on the trunk and the crescent use district cooling. Chilled water is supplied to the building, and each apartment has fan coil units instead of its own outdoor unit. Our work there is inside the apartment: cleaning the coils and filters, clearing drains and checking valves and thermostats. The central plant itself is looked after by the building management or the cooling provider.",
+        ],
+      },
+      {
+        type: "subsections",
+        heading: "AC services on Palm Jumeirah",
+        items: [
+          {
+            title: "AC cleaning in Palm Jumeirah",
+            text: "A deep clean of split units, ducted units and fan coil units removes dust, mould and the salty grime that builds up on coils near the water, so air flows freely and the system cools properly again.",
+            href: "/services/ac-cleaning-dubai",
+            linkText: "See our AC cleaning service.",
+          },
+          {
+            title: "AC repair",
+            text: "Weak cooling, water leaks, noise, tripping and units that won't start. We find the fault, explain it and agree the price with you before we repair anything.",
+            href: "/services/ac-repair-dubai",
+            linkText: "Read more about AC repair in Dubai.",
+          },
+          {
+            title: "AC service and maintenance",
+            text: "Each visit covers filters, coils, drains, gas pressure and electrics, and we test every unit. Near the sea we also look closely at outdoor coils, fins and connections for early signs of corrosion.",
+            href: "/services/ac-maintenance-dubai",
+            linkText: "See what our AC maintenance includes.",
+          },
+          {
+            title: "Annual maintenance contract",
+            text: "With a contract we schedule your services across the year, remind you before each visit and prioritise your calls if something goes wrong. What it covers depends on your system and is agreed with you first.",
+            href: "/services/ac-annual-maintenance-contract-dubai",
+            linkText: "Compare AMC options.",
+          },
+          {
+            title: "Central AC and fan coil units",
+            text: "We service and repair ducted central AC in villas and the fan coil units in district-cooled apartments, including thermostats, valves and drain trays.",
+            href: "/services/central-ac-chiller-services-dubai",
+            linkText: "See central AC services.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "AC service prices on Palm Jumeirah",
+        body: [
+          "What you pay depends on the type and number of units, how easy they are to reach, the condition of the coils and whether any parts are needed. We give you a clear quote before work starts. Our guide to AC service and repair costs in Dubai explains what affects the price.",
+        ],
+      },
     ],
     popular: ["ac-maintenance-dubai", "ac-cleaning-dubai", "ac-repair-dubai", "central-ac-chiller-services-dubai"],
     faqs: [
@@ -48,6 +110,18 @@ export const areas: Area[] = [
       {
         q: "Why do AC units on the Palm need more maintenance?",
         a: "Salt air and humidity speed up corrosion and dirt build-up on outdoor coils. More frequent cleaning and checks help prevent breakdowns and extend the life of your units.",
+      },
+      {
+        q: "How often should I service my AC near the sea?",
+        a: "We recommend a full service every 3 to 4 months, as for the rest of Dubai. For villas by the water, we also check the outdoor coils for salt build-up and corrosion at each visit, and filters may need cleaning more often when the AC runs all day.",
+      },
+      {
+        q: "Can you clean the AC in a district-cooled apartment on the Palm?",
+        a: "Yes. In district-cooled buildings we clean and service the fan coil units inside your apartment, including the coils, filters, blower and drain. Problems with the chilled-water supply itself are handled by the building management.",
+      },
+      {
+        q: "How much does AC repair cost on Palm Jumeirah?",
+        a: "It depends on the fault, the type of system and whether parts are needed. We check the unit first and tell you the price before any repair starts, and the quote is free.",
       },
     ],
   },
@@ -208,7 +282,7 @@ export const areas: Area[] = [
     intro: [
       "We offer AC repair and maintenance throughout Dubai Hills Estate, serving both the villa neighbourhoods and the apartment buildings across the community.",
       "Our technicians handle everything from routine servicing to diagnosing faults in modern systems with smart thermostats and multiple cooling zones.",
-      "This page covers Dubai Hills Estate. If your home is in Damac Hills, a different community, see our Damac Hills page.",
+      "This page covers Dubai Hills Estate. If your home is in Damac Hills, a different community, see our Damac Hills page. For the gated villa community near JLT, see our Emirates Hills page.",
     ],
     localHeading: "Modern systems, multiple zones",
     local: [
@@ -335,6 +409,129 @@ export const areas: Area[] = [
       {
         q: "Do you also cover The Views?",
         a: "Yes. We serve apartments in both The Greens and The Views.",
+      },
+    ],
+  },
+  {
+    slug: "emirates-hills",
+    name: "Emirates Hills",
+    h1: "AC Repair & Maintenance in Emirates Hills",
+    metaTitle: "AC Repair Emirates Hills | Villa AC Service & Maintenance",
+    metaDescription:
+      "AC repair, servicing and cleaning for villas in Emirates Hills. Central, ducted and VRF systems handled by trained technicians. Call +971 52 440 9422.",
+    keywords: [
+      "ac repair emirates hills",
+      "ac repair in emirates hills",
+      "emirates hills ac repair",
+      "ac maintenance emirates hills",
+      "ac cleaning emirates hills",
+    ],
+    intro: [
+      "We provide AC repair, servicing and cleaning for villas across Emirates Hills, the gated community of large private homes close to JLT and The Meadows. Whether one wing of the house has stopped cooling or you want every unit serviced before summer, our technicians come to you between 8 AM and 8 PM, seven days a week.",
+      "Homes in Emirates Hill are often custom-built, so no two AC set-ups are quite the same. We look at how your system is laid out before recommending any work, and we explain the fault and the price before a repair starts.",
+    ],
+    localHeading: "AC systems in Emirates Hills villas",
+    local: [
+      "A large villa needs more cooling than a few wall units can give. Homes here commonly use ducted systems with several indoor units hidden above the ceilings, VRF systems that run many indoor units from shared outdoor units, or a mix of these with split units in annexes, staff quarters and majlis rooms. Basements, gyms and cinema rooms often have their own units too.",
+      "Because the system is spread across many rooms and floors, a problem in one place can show up somewhere else. A warm bedroom upstairs may come from a clogged filter, a stuck damper, a faulty thermostat or low gas in one circuit, so we check the whole system rather than only the unit that was reported.",
+    ],
+    extras: [
+      {
+        type: "subsections",
+        heading: "AC services in Emirates Hills",
+        items: [
+          {
+            title: "AC repair",
+            text: "Weak cooling, leaks, noisy units and systems that trip or refuse to start. We trace the fault, explain it in plain terms and agree the price with you before fixing it.",
+            href: "/services/ac-repair-dubai",
+            linkText: "More about AC repair in Dubai.",
+          },
+          {
+            title: "AC service and maintenance",
+            text: "A full service cleans the filters and coils, clears the drains, checks the gas and electrics and tests each unit. In a large villa we work through every indoor unit, not only the main living areas.",
+            href: "/services/ac-maintenance-dubai",
+            linkText: "See what a service includes.",
+          },
+          {
+            title: "AC cleaning",
+            text: "Deep cleaning of indoor units, blowers and coils removes the dust and mould that collect over a long cooling season and can affect the air in your home.",
+            href: "/services/ac-cleaning-dubai",
+            linkText: "Our AC cleaning service.",
+          },
+          {
+            title: "AC duct cleaning",
+            text: "In ducted homes, dust settles inside the ductwork and around the grilles. Cleaning the ducts helps keep the airflow even from room to room.",
+            href: "/services/ac-duct-cleaning-dubai",
+            linkText: "Read about duct cleaning.",
+          },
+          {
+            title: "Central AC and VRF systems",
+            text: "We service and repair ducted central AC, VRF systems and the chilled-water fan coil units found in some larger homes, including thermostats, dampers and controls.",
+            href: "/services/central-ac-chiller-services-dubai",
+            linkText: "See central AC services.",
+          },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Annual maintenance for large villas",
+        body: [
+          "With many indoor units to look after, a villa is easier to keep on schedule with an annual maintenance contract. We plan the services across the year, remind you before each visit and prioritise your calls if something goes wrong between visits.",
+          "The number of visits and what is covered depend on the size and type of your system, and we agree them with you before you sign anything.",
+        ],
+      },
+      {
+        type: "cards",
+        heading: "Common AC problems in Emirates Hills villas",
+        items: [
+          { icon: "fa-temperature-low", title: "One floor or zone not cooling", text: "Often a dirty filter, a stuck damper, a thermostat fault or low gas in that part of the system." },
+          { icon: "fa-droplet", title: "Water from ceiling units", text: "Usually a blocked drain line or an overflowing drain tray above the false ceiling." },
+          { icon: "fa-fan", title: "Noise and vibration", text: "Worn fan motors, loose panels or debris in the outdoor units." },
+          { icon: "fa-smog", title: "Dust and musty smells", text: "Dirty coils, blowers and ducts after months of heavy use." },
+          { icon: "fa-bolt", title: "Tripping or not starting", text: "Electrical faults, failed capacitors or problems with the controller." },
+          { icon: "fa-gauge-high", title: "High electricity bills", text: "Dirty coils and filters make the system run longer to reach the set temperature." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Areas we cover around Emirates Hills",
+        body: [
+          "We cover every part of Emirates Hills and the neighbouring communities, including The Meadows, The Springs, The Lakes and Jumeirah Islands, as well as JLT and Dubai Marina nearby. Call or WhatsApp us from 8 AM to 8 PM, any day of the week.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "AC service cost in Emirates Hills",
+        body: [
+          "The price depends on how many units the villa has, the type of system, access to units above the ceilings and whether parts are needed. You get a clear quote before any work starts. For what affects the price, see our guide to AC service and repair costs in Dubai.",
+        ],
+      },
+    ],
+    popular: ["ac-repair-dubai", "ac-maintenance-dubai", "central-ac-chiller-services-dubai", "ac-annual-maintenance-contract-dubai"],
+    faqs: [
+      {
+        q: "Do you offer emergency AC repair in Emirates Hills?",
+        a: "Yes. Our line is open from 8 AM to 8 PM, seven days a week, so you can call or WhatsApp us in those hours for an emergency AC technician in Emirates Hills. We explain the fault and the price before any repair starts.",
+      },
+      {
+        q: "Can you service ducted and VRF systems in large villas?",
+        a: "Yes. We service and repair ducted central AC, VRF systems and split units, and we work through every indoor unit in the villa, including annexes and basements.",
+      },
+      {
+        q: "How often should a villa AC be serviced?",
+        a: "We recommend a full service every 3 to 4 months because of Dubai's heat and dust. Filters in rooms that are cooled all day may need cleaning more often.",
+      },
+      {
+        q: "Do you also cover The Meadows, The Springs and Jumeirah Islands?",
+        a: "Yes. We cover Emirates Hills and the neighbouring communities, including The Meadows, The Springs, The Lakes and Jumeirah Islands.",
+      },
+      {
+        q: "Is Emirates Hills the same as Dubai Hills Estate?",
+        a: "No. Emirates Hills is the gated villa community near JLT and Dubai Marina, while Dubai Hills Estate is a separate, newer community further inland. We serve both, and each has its own page.",
+      },
+      {
+        q: "How much does AC servicing cost in Emirates Hills?",
+        a: "It depends on the number and type of units in your villa and whether any parts are needed. We give you a free quote and agree the price before work starts.",
       },
     ],
   },

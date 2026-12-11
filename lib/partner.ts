@@ -79,6 +79,7 @@ export const areaPartnerNotes: Record<string, PartnerNote> = {
   "arabian-ranches": villaNote,
   "damac-hills": villaNote,
   "dubai-hills": villaNote,
+  "emirates-hills": villaNote,
   "downtown-dubai": apartmentNote,
   "dubai-marina": apartmentNote,
   jvc: apartmentNote,

@@ -88,6 +88,24 @@ export default function ServiceExtras({
             </div>
           )}
 
+          {block.type === "subsections" &&
+            block.items.map((item) => (
+              <div className="detail-subsection" key={item.title}>
+                <h3 className="step-list_title">{item.title}</h3>
+                <p>
+                  {link(item.text)}
+                  {item.href && (
+                    <>
+                      {" "}
+                      <a href={item.href} className="inline-link">
+                        {item.linkText ?? item.title}
+                      </a>
+                    </>
+                  )}
+                </p>
+              </div>
+            ))}
+
           {block.type === "text" && block.body.map((p, i) => <p key={i}>{textLink(p)}</p>)}
         </section>
       ))}

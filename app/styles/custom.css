@@ -2043,3 +2043,11 @@ summary:focus-visible {
 .copyright-text a:hover {
   color: #fff;
 }
+
+.detail-subsection {
+  margin-top: 18px;
+}
+
+.detail-subsection .step-list_title {
+  margin-bottom: 6px;
+}

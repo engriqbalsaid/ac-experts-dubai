@@ -6,6 +6,7 @@ import JsonLd, { BUSINESS_ID, faqSchema } from "@/components/JsonLd";
 import PageBanner from "@/components/PageBanner";
 import PartnerNote from "@/components/PartnerNote";
 import ServiceCard from "@/components/ServiceCard";
+import ServiceExtras from "@/components/ServiceExtras";
 import Sidebar from "@/components/Sidebar";
 import { SectionTitle } from "@/components/ui";
 import { areas, getArea, getAreaPhoto } from "@/lib/areas";
@@ -39,7 +40,7 @@ export default async function AreaPage({ params }: PageProps<"/areas/[slug]">) {
 
   const path = `/areas/${area.slug}`;
   const popular = area.popular.map(getService).filter((s) => s !== undefined);
-  const link = createLinker(path);
+  const link = createLinker(path, area.extras ? 10 : undefined);
   const partnerNote = areaPartnerNotes[area.slug];
   const photo = getAreaPhoto(area);
 
@@ -95,6 +96,8 @@ export default async function AreaPage({ params }: PageProps<"/areas/[slug]">) {
                 {area.local.map((p, i) => (
                   <p key={i}>{link(p)}</p>
                 ))}
+
+                {area.extras && <ServiceExtras blocks={area.extras} link={link} />}
 
                 <h2 className="detail-title">AC services available in {area.name}</h2>
                 <div className="checklist detail-checklist">

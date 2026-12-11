@@ -14,7 +14,13 @@ export type ExtraBlock =
       intro?: string;
       images: { src: string; alt: string; caption: string; width: number; height: number }[];
     }
-  | { type: "text"; heading: string; body: string[] };
+  | { type: "text"; heading: string; body: string[] }
+  | {
+      type: "subsections";
+      heading: string;
+      intro?: string;
+      items: { title: string; text: string; href?: string; linkText?: string }[];
+    };
 
 export type Service = {
   slug: string;
