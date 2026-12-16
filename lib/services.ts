@@ -1926,9 +1926,11 @@ export const services: Service[] = [
     image: { ...img.about, alt: "Technician repairing an air conditioner fan motor" },
     cardText: "Fan motor, compressor and portable AC repairs with quality replacement parts.",
     intro: [
-      "Motors are the moving heart of every air conditioner. When an indoor blower motor, outdoor fan motor or compressor fails, cooling stops. Our technicians diagnose motor faults accurately and repair or replace them with quality parts.",
-      "We also offer portable AC fixing, so the units many people use in rented apartments or offices get back to cooling quickly, alongside repairs for window and split units.",
+      "We repair portable air conditioners in Dubai homes and offices: units that stop cooling, leak water, fill their tank too fast, rattle or will not switch on. Many people rely on a portable AC in a rented apartment, a home office or a room the main system does not reach, so we aim to get it cooling again quickly.",
+      "We also repair AC motors in split, window and portable units. When an indoor blower motor, outdoor fan motor or compressor fails, cooling stops. Our technicians diagnose motor faults accurately and repair or replace them with quality parts.",
     ],
+    quickAnswer:
+      "Portable air conditioner repair in Dubai: we diagnose why the unit is not cooling, leaking or noisy, from a blocked filter or exhaust hose to a failed fan motor, capacitor or float switch, and tell you the price before any repair. If replacing the unit makes more sense, we say so.",
     includesTitle: "What we repair",
     includes: [
       "Indoor blower and fan motor repair",
@@ -1981,6 +1983,14 @@ export const services: Service[] = [
       {
         q: "How much does portable AC repair cost?",
         a: "It depends on the fault and whether a part is needed. We diagnose first and give you the price before repairing anything.",
+      },
+      {
+        q: "How much does AC motor repair cost?",
+        a: "It depends on which motor has failed and on the part. A capacitor fault costs much less than a new fan motor, and a compressor is the most expensive. We test the motor first and give you the price before any work starts.",
+      },
+      {
+        q: "Do you repair portable ACs at home?",
+        a: "Yes. A technician comes to your home or office, diagnoses the portable unit and repairs it on site where the part is available.",
       },
       {
         q: "Is it worth repairing an AC motor?",
