@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
+import { seoOverride } from "@/lib/seo-overrides";
 
 // Fallback share image for pages without a photo of their own.
 const DEFAULT_IMAGE = {
@@ -26,6 +27,10 @@ export function pageMetadata({
   keywords?: string[];
   image?: ShareImage;
 }): Metadata {
+  // an approved change from the SEO dashboard replaces the page's own title and description
+  const override = seoOverride(path);
+  title = override?.title ?? title;
+  description = override?.description ?? description;
   const ogImage = { url: image.src, alt: image.alt, width: image.width, height: image.height };
   return {
     title,
