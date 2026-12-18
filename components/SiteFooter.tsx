@@ -106,15 +106,15 @@ export default function SiteFooter() {
           </div>
         </div>
         <div className="shape-mockup" data-top="0%" data-left="0%" style={{ top: "0%", left: "0%" }}>
-          <img src="/assets/img/shape/footer_shape_1.png" {...imgSize("/assets/img/shape/footer_shape_1.png")} alt="" loading="lazy" />
+          <img src="/assets/img/shape/footer_shape_1.png" {...imgSize("/assets/img/shape/footer_shape_1.png")} alt="Decorative footer graphic" loading="lazy" />
         </div>
         <div className="shape-mockup" data-bottom="0%" data-right="0%" style={{ bottom: "0%", right: "0%" }}>
-          <img src="/assets/img/shape/footer_shape_2.png" {...imgSize("/assets/img/shape/footer_shape_2.png")} alt="" loading="lazy" />
+          <img src="/assets/img/shape/footer_shape_2.png" {...imgSize("/assets/img/shape/footer_shape_2.png")} alt="Decorative footer graphic" loading="lazy" />
         </div>
       </footer>
 
       <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="whatsapp-button" aria-label="Chat with us on WhatsApp">
-        <img src="/assets/img/icon/whatsapp-100.webp" alt="" width={50} height={50} />
+        <img src="/assets/img/icon/whatsapp-100.webp" alt="WhatsApp" width={50} height={50} />
       </a>
 
       <a href={site.phoneHref} className="call-button" aria-label={`Call us on ${site.phone}`}>
