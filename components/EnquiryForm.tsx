@@ -46,7 +46,7 @@ export default function EnquiryForm({
           <label htmlFor={`${id}-name`}>
             Full name <span className="req">*</span>
           </label>
-          <input type="text" id={`${id}-name`} name="name" className="field-input" placeholder="e.g. Ahmed Khan" autoComplete="name" required />
+          <input type="text" id={`${id}-name`} name="name" className="field-input" placeholder="e.g. John" autoComplete="name" required />
         </div>
         <div className="col-md-6 field">
           <label htmlFor={`${id}-phone`}>
