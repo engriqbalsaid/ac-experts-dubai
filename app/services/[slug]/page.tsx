@@ -34,6 +34,14 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
   });
 }
 
+// On the main service pages the area links name the service too ("AC repair in JLT"),
+// since every area page covers repair, servicing and cleaning in that area.
+const areaAnchor: Record<string, string> = {
+  "ac-repair-dubai": "AC repair in",
+  "ac-maintenance-dubai": "AC service in",
+  "ac-cleaning-dubai": "AC cleaning in",
+};
+
 export default async function ServicePage({ params }: PageProps<"/services/[slug]">) {
   const service = getService((await params).slug);
   if (!service) notFound();
@@ -160,7 +168,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
                 <ul className="menu">
                   {areas.map((a) => (
                     <li key={a.slug}>
-                      <a href={`/areas/${a.slug}`}>{a.name}</a>
+                      <a href={`/areas/${a.slug}`}>{areaAnchor[service.slug] ? `${areaAnchor[service.slug]} ${a.name}` : a.name}</a>
                     </li>
                   ))}
                 </ul>

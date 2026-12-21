@@ -797,7 +797,7 @@ export const services: Service[] = [
     cardText: "Leak detection and correct refrigerant gas refill to bring back cold air.",
     intro: [
       "If your AC runs but the air isn't cold, low refrigerant gas is one of the most common causes. Our AC gas filling service checks your system's pressure, finds out why the gas is low and refills it to the manufacturer's specification.",
-      "We provide home AC gas refill for split, window and ducted units, and gas charging for commercial systems across Dubai.",
+      "We provide home AC gas refill and air conditioner gas filling for split, window and ducted units, and gas charging for commercial systems across Dubai.",
     ],
     quickAnswer:
       "An AC gas refill restores the refrigerant your air conditioner needs to cool. Because an AC is a sealed system, low gas almost always means a leak, so a proper gas refill starts with a pressure check and leak test, then the leak is repaired, the system is vacuumed and recharged with the correct refrigerant, and the cooling is tested.",
@@ -1062,15 +1062,16 @@ export const services: Service[] = [
     slug: "central-ac-chiller-services-dubai",
     name: "Central AC & FCU",
     h1: "Central AC & FCU Maintenance in Dubai",
-    metaTitle: "Central AC & FCU Maintenance Dubai | Central AC Repair",
+    metaTitle: "Central AC Maintenance, Repair & Replacement Dubai | FCU",
     metaDescription:
-      "Central AC maintenance and repair in Dubai: ducted systems, AHUs and FCU maintenance for villas, apartments and buildings, by trained technicians. Free quote.",
+      "Central AC maintenance, repair and replacement in Dubai: ducted systems, AHUs and FCUs for villas, offices and buildings. Free quote before any work.",
     keywords: [
       "central ac maintenance",
       "fcu maintenance dubai",
       "air central air conditioning",
       "central ac repair dubai",
       "ducted ac maintenance dubai",
+      "central ac replacement dubai",
     ],
     icon: "feature_card_1.svg",
     image: { ...img.hero2, alt: "Technician maintaining a central air conditioning system" },
@@ -1151,6 +1152,14 @@ export const services: Service[] = [
           "The fan coil units in your rooms are what we maintain in apartments and offices. The chiller plant that cools the building's water is a separate system: see our chiller maintenance service. For a building-wide schedule, ask about an annual maintenance contract.",
         ],
       },
+      {
+        type: "text",
+        heading: "Central AC replacement: when repair no longer makes sense",
+        body: [
+          "A ducted unit, AHU or fan coil unit that keeps breaking down, or needs a major part such as a compressor or coil late in its life, can cost more to keep repairing than to replace. After inspecting the system we give you the repair price and, where replacement is the better option, a quote for the new equipment and its installation, so you can compare the two.",
+          "For offices, shops and other commercial buildings, we agree the order of the work with you before it starts, so the disruption to the people using the space is kept as low as the layout allows. In apartments on district cooling, replacing a fan coil unit is work inside the apartment; the building's chilled-water supply is not affected.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -1176,6 +1185,10 @@ export const services: Service[] = [
       {
         q: "Can you maintain fan coil units in apartments with district cooling?",
         a: "Yes. We clean and repair FCUs, thermostats, valves and drain lines in apartments and offices connected to chilled-water systems.",
+      },
+      {
+        q: "Do you replace central AC units and fan coil units?",
+        a: "Yes. When a ducted unit, AHU or FCU is beyond economical repair, we quote for the replacement and install it. We show you the repair price alongside the replacement price, so you can choose.",
       },
       {
         q: "Do you offer maintenance contracts for buildings?",
@@ -1632,7 +1645,7 @@ export const services: Service[] = [
     slug: "emergency-ac-repair-dubai",
     name: "Emergency AC Repair",
     h1: "Emergency AC Repair in Dubai",
-    metaTitle: "Emergency AC Repair Dubai | 8 AM to 8 PM, 7 Days",
+    metaTitle: "Emergency AC Repair & Service Dubai | 8 AM to 8 PM, 7 Days",
     metaDescription:
       "Emergency AC repair in Dubai, 8 AM to 8 PM, seven days a week. AC stopped, leaking or tripping? Call or WhatsApp +971 52 440 9422 for a technician.",
     keywords: [
@@ -1652,10 +1665,10 @@ export const services: Service[] = [
     cardText: "Urgent help from 8 AM to 8 PM every day when your AC breaks down and you can't wait for cooling.",
     intro: [
       "An AC breakdown in Dubai's summer isn't just uncomfortable, it can be a real risk for children, elderly family members, pets and sensitive equipment. Our emergency AC repair service is built for exactly these moments, and our line is open from 8 AM to 8 PM, seven days a week.",
-      "Call or WhatsApp us and an emergency AC technician will be arranged as quickly as possible, equipped to diagnose and fix the most common breakdowns on the first visit.",
+      "Call or WhatsApp us for emergency air conditioner repair and an emergency AC technician will be arranged as quickly as possible, equipped to diagnose and fix the most common breakdowns on the first visit.",
     ],
     quickAnswer:
-      "For emergency AC repair in Dubai, call or WhatsApp +971 52 440 9422 at any hour. Tell us what the AC is doing, and switch it off at the isolator if it smells of burning or keeps tripping the breaker. An emergency AC technician is arranged, and we explain the fault and the price before any repair starts.",
+      "For emergency AC repair in Dubai, call or WhatsApp +971 52 440 9422 between 8 AM and 8 PM, any day of the week. Tell us what the AC is doing, and switch it off at the isolator if it smells of burning or keeps tripping the breaker. An emergency AC technician is arranged, and we explain the fault and the price before any repair starts.",
     includesTitle: "Emergencies we handle",
     includes: [
       "AC completely stopped working",
