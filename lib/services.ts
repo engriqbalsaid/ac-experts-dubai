@@ -1210,6 +1210,7 @@ export const services: Service[] = [
       "chiller maintenance contract in dubai",
       "commercial chiller maintenance dubai",
       "chiller maintenance company in dubai",
+      "chilled water pump maintenance dubai",
     ],
     icon: "feature_card_1.svg",
     image: { ...img.hero3, alt: "AC technician servicing an indoor unit" },
@@ -1240,6 +1241,14 @@ export const services: Service[] = [
         heading: "Chiller maintenance contracts for buildings",
         body: [
           "For property managers and building owners, a maintenance contract puts chiller servicing on a fixed schedule, with visits planned around the cooling season. We agree the scope and visit frequency with you before the contract starts.",
+          "A chiller maintenance contract usually sets out which equipment is covered (the chiller, the chilled-water pumps, valves and strainers, and the AHUs and FCUs on the system), how many visits there are and when, what is checked on each visit, and how repairs found during a visit are quoted. Ask for that scope in writing so you can compare contracts fairly.",
+        ],
+      },
+      {
+        heading: "Chilled water pump maintenance",
+        body: [
+          "The chilled-water pumps move cooled water from the chiller to the AHUs and fan coil units around the building. If a pump loses flow, the floors furthest from the plant are usually the first to feel warm, even when the chiller itself is running normally.",
+          "During maintenance we check each pump's running current, listen for bearing noise and vibration, look for leaks at the seals and joints, and clean the strainers that protect the pump from debris. We also check that the valves on the circuit open and close as they should, because a stuck valve can look like a pump fault.",
         ],
       },
     ],
@@ -1340,6 +1349,14 @@ export const services: Service[] = [
       {
         q: "What are the signs a chiller needs servicing?",
         a: "Rising energy bills, uneven cooling between floors, pressure alarms or trips, and new noises or vibration are the usual signs. Scheduled maintenance aims to catch these early.",
+      },
+      {
+        q: "What does a chiller maintenance contract include?",
+        a: "It normally covers scheduled inspections of the chiller, the chilled-water pumps, valves and strainers, and the AHUs and FCUs on the system, with a report after each visit. Repairs found during a visit are quoted before any work starts. We agree the equipment, the number of visits and the checklist with you before the contract begins.",
+      },
+      {
+        q: "Do you maintain chilled water pumps?",
+        a: "Yes, as part of chiller maintenance. We check running current, noise and vibration, seal leaks and strainers, and repair pumps, valves and strainers on the chilled-water circuit.",
       },
       {
         q: "Do you maintain district cooling plants?",
