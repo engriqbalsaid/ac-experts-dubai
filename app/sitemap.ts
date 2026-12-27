@@ -20,6 +20,7 @@ const CHANGED: Record<string, string> = {
   "/services/ac-repair-dubai": "2026-12-21",
   "/services/ac-maintenance-dubai": "2026-12-21",
   "/services/ac-cleaning-dubai": "2026-12-21",
+  "/services/chiller-maintenance-dubai": "2026-12-27",
 };
 
 const lastChanged = (path: string) =>
